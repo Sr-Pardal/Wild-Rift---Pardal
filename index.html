@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pardal Wild Rift — Análise Tática</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <div class="home" id="telaHome">
+    <div class="hero-banner">
+      <div class="hero-overlay">
+        <h1 class="titulo-pardal">PARDAL <span>WILD RIFT</span></h1>
+        <p class="sub" id="contadorBase">Carregando base de campeões...</p>
+        <input type="text" class="busca" id="buscaHome" placeholder="Pesquisar entre todos os campeões...">
+      </div>
+    </div>
+
+    <div class="roles" id="rotasBar">
+      <button class="ativo" data-r="ALL">Todas as Rotas</button>
+      <button data-r="BARON">Barão</button>
+      <button data-r="JUNGLE">Selva</button>
+      <button data-r="MID">Meio</button>
+      <button data-r="DUO">Duo</button>
+      <button data-r="SUPPORT">Suporte</button>
+    </div>
+
+    <div class="grid" id="gradeHome"></div>
+  </div>
+
+  <div class="detalhe" id="telaDetalhe">
+    <button class="voltar" id="btnVoltar">← Voltar para Todos os Campeões</button>
+    <div class="topo-heroi" id="topoHeroi"></div>
+    <div class="secao">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="margin:0;">Habilidades (Passiva, Q, W, E, R)</h2>
+        <button type="button" id="btnToggleSkills" style="background:#0f1b33;color:#f59e0b;border:none;padding:6px 12px;border-radius:5px;font-weight:700;cursor:pointer;font-size:0.8rem;">Esconder Habilidades</button>
+      </div>
+      <div id="listaSkills"></div>
+    </div>
+    <div id="areaTatica"></div>
+  </div>
+
+  <!-- Camada de Tags -->
+  <script src="tags/tags_riot.js"></script>
+  <script src="tags/tags_leitor_skills.js"></script>
+  <script src="tags/tags_itens.js"></script>
+  <script src="tags/tags_runas.js"></script>
+
+  <!-- Camada de Motor Tático -->
+  <script src="motor/motor_composicao.js"></script>
+  <script src="motor/motor_ameacas.js"></script>
+  <script src="motor/motor_veredito.js"></script>
+
+  <!-- Controlador Principal -->
+  <script src="app.js"></script>
+</body>
+</html>
