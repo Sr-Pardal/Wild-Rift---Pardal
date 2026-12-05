@@ -1,0 +1,1899 @@
+[
+  {
+    "id": "Amplifying Tome",
+    "nomeEn": "Amplifying Tome",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Amplifying Tome ✎Stats+20 ability powerRecipeCost 500Sell 350ID2104Builds into Aether Wisp Bandleglass Mirror Blasting Wand Boots of Mana Cryptbloom Fated Ashes Fiendish Codex Guinsoo's Rageblade Haunting Guise Hextech Alternator Hextech Rocketbelt Horizon Focus Lich Bane Lost Chapter Mejai's Soulstealer Morellonomicon Needlessly Large Rod Oblivion Orb Rylai's Crystal Scepter Seeker's Armguard Verdant Barrier Void AmethystMenu Magical"
+  },
+  {
+    "id": "Brawler's Gloves",
+    "nomeEn": "Brawler's Gloves",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Brawler's Gloves ✎Stats+10% critical strike chanceRecipeCost 500Sell 350ID1051Builds into Atma's Reckoning Essence Reaver Immortal Shieldbow Infinity Edge Mortal Reminder Noonquiver Rite of Ruin Stormrazor ZealMenu Physical"
+  },
+  {
+    "id": "Cloth Armor",
+    "nomeEn": "Cloth Armor",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Cloth Armor ✎Stats+20 armorRecipeCost 500Sell 350ID1029Builds into Bramble Vest Chain Vest Glacial Shroud Locket of the Iron Solari Radiant Virtue Seeker's Armguard Warden's Mail Yordle Trap Zeke's ConvergenceMenu Defense"
+  },
+  {
+    "id": "Dagger",
+    "nomeEn": "Dagger",
+    "precoTotal": 400,
+    "status": [],
+    "passivaEn": "Dagger ✎Stats+12% attack speedRecipeCost 400Sell 280ID1042Builds into Berserker's Greaves Experimental Hexplate Hearthbound Axe Kircheis Shard Navori Quickblades Phantom Dancer Recurve Bow Stridebreaker Wit's End ZealMenu Physical"
+  },
+  {
+    "id": "Long Sword",
+    "nomeEn": "Long Sword",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Long Sword ✎Stats+12 attack damageRecipeCost 500Sell 350ID2201Builds into B. F. Sword Black Cleaver Caulfield's Warhammer Edge of Night Executioner's Calling Galeforce Hearthbound Axe Hexdrinker Hexoptics C44 Immortal Shieldbow Jaurim's Fist Kraken Slayer Last Whisper Mercurial Scimitar Noonquiver Phage Pickaxe Serrated Dirk Spectral Cutlass Vampiric ScepterMenu Physical"
+  },
+  {
+    "id": "Null-Magic Mantle",
+    "nomeEn": "Null-Magic Mantle",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Null-Magic Mantle ✎Stats+20 magic resistanceRecipeCost 500Sell 350ID1033Builds into Hexdrinker Locket of the Iron Solari Negatron Cloak Quicksilver Sash Radiant Virtue Spectre's Cowl Verdant Barrier Yordle Trap Zeke's ConvergenceMenu Defense"
+  },
+  {
+    "id": "Relic Shield",
+    "nomeEn": "Relic Shield",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Relic Shield ✎Stats+125 healthPassiveUnique – Sentry: You deal 1 bonus damage against  Warding Totem revealed by  Sweeping Lens,  Control Ward, or  Scryer's Bloom.Unique – Restraint: You earn 50% reduced gold from killing  minions and  monsters. Killing  minions will also grant  100% kill gold to the nearby ally.Unique – Tribute: Generates a charge every 30 seconds, up to 3 charges. Consuming a charge grants  65 and  heals for 20 – 80 (based on missing health), and grants 1 permanent stack of Tribute to the nearest allied champion. Certain activities near an allied champion will consume charges:Damaging attacks and abilities against enemy  champions and  turrets.Attacking a minion below 65% health. This also  executes them.When a nearby minion is killed while you have 3 charges. This also grants  100% kill gold to the nearby ally.Unique – Quest: Earn  750 using Quest items to upgrade to  Bulwark of the Mountain.LimitationsLimited to 1 Quest item. Tribute charges are disabled while near allies with Quest items.RecipeCost 500Sell 350ID2107Builds into Bulwark of the MountainMenu Support"
+  },
+  {
+    "id": "Ring of Revelation",
+    "nomeEn": "Ring of Revelation",
+    "precoTotal": 300,
+    "status": [],
+    "passivaEn": "Ring of Revelation ✎Stats+5 ability hasteRecipeCost 300Sell 210ID2113Builds into Awakened Soulstealer Bami's Cinder Bandleglass Mirror Goredrinker Ionian Boots of Lucidity Lost Chapter SheenMenu Magical"
+  },
+  {
+    "id": "Ruby Crystal",
+    "nomeEn": "Ruby Crystal",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Ruby Crystal ✎Stats+150 healthRecipeCost 500Sell 350ID1028Builds into Bami's Cinder Catalyst of Aeons Dead Man's Plate Gargoyle Stoneplate Giant's Belt Haunting Guise Heartsteel Jaurim's Fist Kindlegem Mercury's Treads Oceanid's Trident Plated Steelcaps Titanic Hydra Unending Despair Whispering Circlet Winged MoonplateMenu Defense"
+  },
+  {
+    "id": "Spectral Sickle",
+    "nomeEn": "Spectral Sickle",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Spectral Sickle ✎PassiveUnique – Sentry: You deal 1 bonus damage against  Warding Totem revealed by  Sweeping Lens,  Control Ward, or  Scryer's Bloom.Unique – Versatile: Gain 10 attack damage or 20 ability power (Adaptive).Unique – Restraint: You earn 50% reduced gold from killing  minions and  monsters. Killing  minions will also grant  100% kill gold to the nearby ally.Unique – Tribute: Generates a charge every 30 seconds, up to 3 charges. Consuming a charge grants  65 and  heals for 20 – 80 (based on missing health), and grants 1 permanent stack of Tribute to the nearest allied champion. Certain activities near an allied champion will consume charges:Damaging attacks and abilities against enemy  champions and  turrets.Attacking a minion below 65% health. This also  executes them.When a nearby minion is killed while you have 3 charges. This also grants  100% kill gold to the nearby ally.Unique – Quest: Earn  750 using Quest items to upgrade to  Black Mist Scythe.LimitationsLimited to 1 Quest item. Tribute charges are disabled while near allies with Quest items.RecipeCost 500Sell 350ID2111Builds into Black Mist ScytheMenu Support"
+  },
+  {
+    "id": "Tear of the Goddess",
+    "nomeEn": "Tear of the Goddess",
+    "precoTotal": 400,
+    "status": [],
+    "passivaEn": "Tear of the Goddess ✎Stats+200 manaPassiveUnique – Awe: Refunds 10% of mana spent.Unique – Mana Charge: Generates a charge every 3.3 seconds, up to 3 charges. Each mana expenditure consumes a charge and grants +16 mana, stacking up to 700 mana.LimitationsLimited to 1 Tear of the Goddess item.RecipeCost 400Sell 280ID2121Builds into Archangel's Staff Manamune Whispering Circlet Winter's ApproachMenu Magical"
+  },
+  {
+    "id": "Aether Wisp",
+    "nomeEn": "Aether Wisp",
+    "precoTotal": 950,
+    "status": [],
+    "passivaEn": "Aether Wisp ✎Stats+35 ability power+4% movement speedRecipe +  450Cost 950Sell 665ID2105Builds into Ardent Censer Cosmic Drive Lich Bane Perplexity Shurelya's Battlesong Statikk Shiv StormsurgeMenu Physical Support Magical"
+  },
+  {
+    "id": "B. F. Sword",
+    "nomeEn": "B. F. Sword",
+    "precoTotal": 1500,
+    "status": [],
+    "passivaEn": "B. F. Sword ✎Stats+40 attack damageRecipe +  +  500Cost 1500Sell 1050ID2224Builds into Bloodthirster Endless Hunger Guardian Angel Infinity Edge Sterak's Gage Stormrazor Yun Tal WildarrowsMenu Physical"
+  },
+  {
+    "id": "Bami's Cinder",
+    "nomeEn": "Bami's Cinder",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Bami's Cinder ✎Stats+5 ability haste+250 healthPassiveUnique – Immolate: While in combat, deal 10 – 20 (based on level) magic damage per second to nearby enemies, increased to 115% against  minions and  monsters.LimitationsLimited to 1 Immolate item.Recipe +  +  400Cost 1200Sell 840ID2307Builds into Hollow Radiance Sunfire AegisMenu Defense"
+  },
+  {
+    "id": "Bandleglass Mirror",
+    "nomeEn": "Bandleglass Mirror",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Bandleglass Mirror ✎Stats+20 ability power+10 ability haste+50% base mana regenerationRecipe +  +  100Cost 900Sell 630ID2189Builds into Echoes of Helia Harmonic Echo Imperial Mandate Shurelya's BattlesongMenu Support Magical"
+  },
+  {
+    "id": "Blasting Wand",
+    "nomeEn": "Blasting Wand",
+    "precoTotal": 800,
+    "status": [],
+    "passivaEn": "Blasting Wand ✎Stats+40 ability powerRecipe +  300Cost 800Sell 560ID2125Builds into Actualizer Awakened Soulstealer Banshee's Veil Dusk and Dawn Imperial Mandate Malignance Nashor's Tooth Oceanid's Trident Perplexity Rod of Ages Rylai's Crystal ScepterMenu Support Magical"
+  },
+  {
+    "id": "Bramble Vest",
+    "nomeEn": "Bramble Vest",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Bramble Vest ✎Stats+30 armorPassiveUnique – Thorns: When struck by a basic attack, you deal 4 (+ 6% bonus armor) magic damage to the attacker and, if they are a  champion, inflict 40%  Grievous Wounds for 3 seconds.LimitationsLimited to 1 Thorns item.Recipe +  500Cost 1000Sell 700ID2325Builds into ThornmailMenu Defense"
+  },
+  {
+    "id": "Catalyst of Aeons",
+    "nomeEn": "Catalyst of Aeons",
+    "precoTotal": 1100,
+    "status": [],
+    "passivaEn": "Catalyst of Aeons ✎Stats+200 health+300 manaPassiveUnique – Eternity: You restore mana equal to 15% of incoming damage taken from champions, and  heal for 20% of mana spent, up to 15 health per cast. Toggled abilities can only heal for up to 15 per second.LimitationsLimited to 1 Eternity item.Recipe +  600Cost 1100Sell 770ID2126Builds into Rod of AgesMenu Defense Support"
+  },
+  {
+    "id": "Caulfield's Warhammer",
+    "nomeEn": "Caulfield's Warhammer",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Caulfield's Warhammer ✎Stats+25 attack damage+10 ability hasteRecipe +  +  200Cost 1200Sell 840ID2207Builds into Axiom Arc Chempunk Chainsword Death's Dance Duskblade of Draktharr Eclipse Essence Reaver Hellfire Hatchet Hubris Manamune Profane Hydra Serpent's Fang Serylda's Grudge Sundered Sky Youmuu's GhostbladeMenu Physical"
+  },
+  {
+    "id": "Chain Vest",
+    "nomeEn": "Chain Vest",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Chain Vest ✎Stats+40 armorRecipe +  400Cost 900Sell 630ID2305Builds into Amaranth's Twinguard Dawnshroud Dead Man's Plate Death's Dance Gargoyle Stoneplate Guardian Angel Knight's Vow Mogul's Mail Sunfire Aegis Thornmail Unending DespairMenu Defense Support"
+  },
+  {
+    "id": "Executioner's Calling",
+    "nomeEn": "Executioner's Calling",
+    "precoTotal": 800,
+    "status": [],
+    "passivaEn": "Executioner's Calling ✎Stats+15 attack damagePassiveUnique – Crippling Blow: Physical damage inflicts 40%  Grievous Wounds on enemy champions for 3 seconds.Recipe +  300Cost 800Sell 560ID2229Builds into Chempunk Chainsword Mortal ReminderMenu Physical"
+  },
+  {
+    "id": "Fated Ashes",
+    "nomeEn": "Fated Ashes",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Fated Ashes ✎Stats+40 ability powerPassiveUnique – Inflame: Dealing ability damage burns enemies, causing them to take 5 magic damage over 3 seconds. Deal an additional 15 magic damage against monstersRecipe +  400Cost 900Sell 630ID2138Builds into Blackfire Torch Liandry's TormentMenu Magical"
+  },
+  {
+    "id": "Fiendish Codex",
+    "nomeEn": "Fiendish Codex",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Fiendish Codex ✎Stats+25 ability power+10 ability hasteRecipe +  400Cost 900Sell 630ID2108Builds into Archangel's Staff Awakened Soulstealer Bloodletter's Curse Cosmic Drive Cryptbloom Horizon Focus Nashor's Tooth Oceanid's Trident Redemption Riftmaker Rite of Ruin Staff of Flowing WatersMenu Support Magical"
+  },
+  {
+    "id": "Forbidden Idol",
+    "nomeEn": "Forbidden Idol",
+    "precoTotal": 700,
+    "status": [],
+    "passivaEn": "Forbidden Idol ✎Stats+6% heal and shield power+25% base mana regenerationRecipeCost 700Sell 490ID2120Builds into Ardent Censer Mikael's Blessing Redemption Staff of Flowing Waters Whispering CircletMenu Support Magical"
+  },
+  {
+    "id": "Giant's Belt",
+    "nomeEn": "Giant's Belt",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Giant's Belt ✎Stats+300 healthRecipe +  500Cost 1000Sell 700ID2322Builds into Amaranth's Twinguard Atma's Reckoning Heartsteel Mantle of the Twelfth Hour Mogul's Mail Radiant Virtue Randuin's Omen Rylai's Crystal Scepter Warmog's Armor Winter's ApproachMenu Defense Support"
+  },
+  {
+    "id": "Glacial Shroud",
+    "nomeEn": "Glacial Shroud",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Glacial Shroud ✎Stats+10 ability haste+20 armor+150 manaRecipe +  500Cost 1000Sell 700ID2128Builds into Frozen Heart Iceborn GauntletMenu Defense Support"
+  },
+  {
+    "id": "Haunting Guise",
+    "nomeEn": "Haunting Guise",
+    "precoTotal": 1300,
+    "status": [],
+    "passivaEn": "Haunting Guise ✎Stats+30 ability power+100 healthPassiveUnique – Madness: For each second in combat with enemy champions, deal 2% increased damage, stacking up to 3 times for a total of 6%.Recipe +  +  300Cost 1300Sell 910ID2123Builds into Bloodletter's Curse Liandry's Torment RiftmakerMenu Support Magical"
+  },
+  {
+    "id": "Hearthbound Axe",
+    "nomeEn": "Hearthbound Axe",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Hearthbound Axe ✎Stats+20 attack damage+15% attack speedRecipe +  +  300Cost 1200Sell 840ID2210Builds into Kraken Slayer Soul Weep Terminus Trinity ForceMenu Physical"
+  },
+  {
+    "id": "Hexdrinker",
+    "nomeEn": "Hexdrinker",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Hexdrinker ✎Stats+20 attack damage+20 magic resistanceRecipe +  +  200Cost 1200Sell 840ID2226Builds into Maw of MalmortiusMenu Defense"
+  },
+  {
+    "id": "Hextech Alternator",
+    "nomeEn": "Hextech Alternator",
+    "precoTotal": 1100,
+    "status": [],
+    "passivaEn": "Hextech Alternator ✎Stats+45 ability powerPassiveUnique – Revved: Your damaging abilities and empowered attacks against champions deal 25 – 60 (based on level) magic damage (20 second cooldown).Recipe +  600Cost 1100Sell 770ID2160Builds into Hextech Rocketbelt Infinity Orb Luden's Echo StormsurgeMenu Magical"
+  },
+  {
+    "id": "Jaurim's Fist",
+    "nomeEn": "Jaurim's Fist",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Jaurim's Fist ✎Stats+15 attack damage+200 healthRecipe +  +  200Cost 1200Sell 840ID2326Builds into Divine Sunderer Edge of Night Experimental Hexplate Goredrinker Hullbreaker Overlord's Bloodmail Spear of Shojin Sterak's Gage Stridebreaker Sundered Sky Titanic HydraMenu Defense"
+  },
+  {
+    "id": "Kindlegem",
+    "nomeEn": "Kindlegem",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Kindlegem ✎Stats+10 ability haste+175 healthRecipe +  500Cost 1000Sell 700ID2306Builds into Abyssal Mask Black Cleaver Cosmic Drive Divine Sunderer Dusk and Dawn Echoes of Helia Harmonic Echo Heartsteel Hextech Rocketbelt Iceborn Gauntlet Knight's Vow Locket of the Iron Solari Mantle of the Twelfth Hour Mikael's Blessing Morellonomicon Psychic Projector Warmog's Armor Winter's Approach Yordle Trap Zeke's ConvergenceMenu Defense Support"
+  },
+  {
+    "id": "Kircheis Shard",
+    "nomeEn": "Kircheis Shard",
+    "precoTotal": 800,
+    "status": [],
+    "passivaEn": "Kircheis Shard ✎Stats+20% attack speedPassiveUnique – Jolt: deal 40 bonus magic damage to enemy champions. attacks reduce Jolt cooldown by 1 second (25 second cooldown).Recipe +  400Cost 800Sell 560ID2231Builds into Fiendhunter Bolts Rapid Firecannon Runaan's Hurricane Statikk Shiv Stormrazor Yun Tal WildarrowsMenu Physical"
+  },
+  {
+    "id": "Last Whisper",
+    "nomeEn": "Last Whisper",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Last Whisper ✎Stats+15 attack damage+15% armor penetrationLimitationsLimited to 1 Anti-armor item.Recipe +  700Cost 1200Sell 840ID2225Builds into Lord Dominik's Regards Mortal Reminder Serylda's GrudgeMenu Physical"
+  },
+  {
+    "id": "Lost Chapter",
+    "nomeEn": "Lost Chapter",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Lost Chapter ✎Stats+35 ability power+10 ability haste+200 manaPassiveUnique – Enlighten: Leveling up restores 20% max mana over 3 secondsRecipe +  +  400Cost 1200Sell 840ID2127Builds into Actualizer Archangel's Staff Blackfire Torch Dawncore Luden's Echo MalignanceMenu Support Magical"
+  },
+  {
+    "id": "Mejai's Soulstealer",
+    "nomeEn": "Mejai's Soulstealer",
+    "precoTotal": 1800,
+    "status": [],
+    "passivaEn": "Mejai's Soulstealer ✎Stats+25 ability power+70 healthPassiveUnique – Glory: Generate ( 3 /  4) stacks for each champion kill and 2 stacks for each assist, stacking up to 30. Lose 10 stacks on death.Unique – Fear: For each stack of Glory you gain 5 ability power, up to 150. You also gain 10% bonus move speed while you have at least 10 stacks.Recipe +  1300Cost 1800Sell 1260ID2171Menu Magical"
+  },
+  {
+    "id": "Needlessly Large Rod",
+    "nomeEn": "Needlessly Large Rod",
+    "precoTotal": 1400,
+    "status": [],
+    "passivaEn": "Needlessly Large Rod ✎Stats+65 ability powerRecipe +  900Cost 1400Sell 980ID2124Builds into Infinity Orb Psychic Projector Rabadon's Deathcap Void Staff Zhonya's HourglassMenu Magical"
+  },
+  {
+    "id": "Negatron Cloak",
+    "nomeEn": "Negatron Cloak",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Negatron Cloak ✎Stats+40 magic resistanceRecipe +  400Cost 900Sell 630ID2309Builds into Abyssal Mask Amaranth's Twinguard Gargoyle Stoneplate Hollow Radiance Kaenic Rookern Unending Despair Wit's EndMenu Defense"
+  },
+  {
+    "id": "Noonquiver",
+    "nomeEn": "Noonquiver",
+    "precoTotal": 1300,
+    "status": [],
+    "passivaEn": "Noonquiver ✎Stats+25 attack damage+15% critical strike chanceRecipe +  +  300Cost 1300Sell 910ID2233Builds into Edge of Durand Galeforce Hexoptics C44 Immortal Shieldbow Lord Dominik's Regards Soul Weep The CollectorMenu Physical"
+  },
+  {
+    "id": "Oblivion Orb",
+    "nomeEn": "Oblivion Orb",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Oblivion Orb ✎Stats+35 ability powerPassiveUnique – Grievous Wounds: Dealing magic damage to enemy champions inflicts 40%  Grievous Wounds for 3 seconds.Recipe +  400Cost 900Sell 630ID2153Builds into MorellonomiconMenu Support Magical"
+  },
+  {
+    "id": "Phage",
+    "nomeEn": "Phage",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Phage ✎Stats+15 attack damage+150 healthPassiveUnique – Rage: Basic attacks  on-hit grant +( 20 /  10) bonus move speed for 2 seconds. Killing a unit grants +( 60 /  30) bonus move speed. Bonuses do not stack.Recipe +  500Cost 1000Sell 700ID2227Builds into Black Cleaver Experimental Hexplate Goredrinker Stridebreaker Trinity ForceMenu Physical"
+  },
+  {
+    "id": "Pickaxe",
+    "nomeEn": "Pickaxe",
+    "precoTotal": 800,
+    "status": [],
+    "passivaEn": "Pickaxe ✎Stats+20 attack damageRecipe +  300Cost 800Sell 560ID2235Builds into Blade of the Ruined King Death's Dance Galeforce Guinsoo's Rageblade Hexoptics C44 Infinity Edge Statikk Shiv Titanic HydraMenu Physical"
+  },
+  {
+    "id": "Quicksilver Sash",
+    "nomeEn": "Quicksilver Sash",
+    "precoTotal": 1100,
+    "status": [],
+    "passivaEn": "Quicksilver Sash ✎Stats+30 magic resistanceActiveUnique – Quicksilver:  Cleanse all  crowd control (except  Airborne) effects, and gain  Cc-immunity for 0.25 seconds (60 second cooldown).PassiveUnique – Perseverance: After Quicksilver ends, gain  30% Tenacity and  30% slow resist for 1.5 seconds.LimitationsLimited to 1 Active item.Recipe +  600Cost 1100Sell 770ID2295Builds into Mercurial ScimitarMenu Defense"
+  },
+  {
+    "id": "Recurve Bow",
+    "nomeEn": "Recurve Bow",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Recurve Bow ✎Stats+20% attack speedPassiveUnique – Reinforced: Basic attacks deal 15 bonus physical damage  on-hit.Recipe +  500Cost 900Sell 630ID2206Builds into Blade of the Ruined King Guinsoo's Rageblade Kraken Slayer Nashor's Tooth Terminus Wit's EndMenu Physical"
+  },
+  {
+    "id": "Seeker's Armguard",
+    "nomeEn": "Seeker's Armguard",
+    "precoTotal": 1400,
+    "status": [],
+    "passivaEn": "Seeker's Armguard ✎Stats+35 ability power+20 armorActiveUnique – Stasis: Enter  stasis for 2.5 seconds (150 second cooldown).Stasis: The target becomes  invulnerable and  untargetable while losing control of their movement, attacks, abilities, items, and spells.LimitationsLimited to 1 Active item.Recipe +  +  400Cost 1400Sell 980ID2130Builds into Zhonya's HourglassMenu Magical"
+  },
+  {
+    "id": "Serrated Dirk",
+    "nomeEn": "Serrated Dirk",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Serrated Dirk ✎Stats+20 attack damage+10 armor penetrationRecipe +  500Cost 1000Sell 700ID2209Builds into Axiom Arc Duskblade of Draktharr Edge of Night Hellfire Hatchet Hubris Profane Hydra Serpent's Fang Spectral Cutlass The Collector Youmuu's GhostbladeMenu Physical"
+  },
+  {
+    "id": "Sheen",
+    "nomeEn": "Sheen",
+    "precoTotal": 800,
+    "status": [],
+    "passivaEn": "Sheen ✎Stats+10 ability hastePassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals bonus physical damage  on-hit equal to 100% base AD (1.5 (post-effect) second cooldown).The damage is reduced to 50% against structures.LimitationsLimited to 1 Spellblade item.Recipe +  500Cost 800Sell 560ID2122Builds into Divine Sunderer Dusk and Dawn Essence Reaver Iceborn Gauntlet Lich Bane Trinity ForceMenu Defense Physical Magical"
+  },
+  {
+    "id": "Spectre's Cowl",
+    "nomeEn": "Spectre's Cowl",
+    "precoTotal": 1100,
+    "status": [],
+    "passivaEn": "Spectre's Cowl ✎Stats+20 magic resistance+175 healthPassiveUnique – Spectral Visit: Grants 150% base health regen for 10 seconds after taking damage from an enemy champion.Recipe +  600Cost 1100Sell 770ID2324Builds into Dawnshroud Force of Nature Kaenic RookernMenu Defense Support"
+  },
+  {
+    "id": "Vampiric Scepter",
+    "nomeEn": "Vampiric Scepter",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Vampiric Scepter ✎Stats+20 attack damage+8% life stealRecipe +  700Cost 1200Sell 840ID2221Builds into Blade of the Ruined King Bloodthirster Endless Hunger Mercurial ScimitarMenu Physical"
+  },
+  {
+    "id": "Verdant Barrier",
+    "nomeEn": "Verdant Barrier",
+    "precoTotal": 1600,
+    "status": [],
+    "passivaEn": "Verdant Barrier ✎Stats+40 ability power+25 magic resistancePassiveUnique – Annul: Grants a  spell shield that blocks the next enemy champion ability (65 second cooldown).LimitationsLimited to 1 Annul item.Recipe +  +  600Cost 1600Sell 1120ID2140Builds into Banshee's VeilMenu Defense Magical"
+  },
+  {
+    "id": "Void Amethyst",
+    "nomeEn": "Void Amethyst",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Void Amethyst ✎Stats+20 ability power+10% magic penetrationLimitationsLimited to 1 Anti-magic resist item.Recipe +  500Cost 1000Sell 700ID2129Builds into Void Staff CryptbloomMenu Magical"
+  },
+  {
+    "id": "Warden's Mail",
+    "nomeEn": "Warden's Mail",
+    "precoTotal": 1050,
+    "status": [],
+    "passivaEn": "Warden's Mail ✎Stats+35 armorPassiveUnique – Cold Steel: When struck by a basic attack,  cripple the attacker's attack speed by 15% for 1.5 seconds.Recipe +  550Cost 1050Sell 735ID2323Builds into Frozen Heart Randuin's OmenMenu Defense Support"
+  },
+  {
+    "id": "Winged Moonplate",
+    "nomeEn": "Winged Moonplate",
+    "precoTotal": 900,
+    "status": [],
+    "passivaEn": "Winged Moonplate ✎Stats+150 health+4% movement speedRecipe +  400Cost 900Sell 630ID2327Builds into Dead Man's Plate Force of NatureMenu Magical"
+  },
+  {
+    "id": "Zeal",
+    "nomeEn": "Zeal",
+    "precoTotal": 1400,
+    "status": [],
+    "passivaEn": "Zeal ✎Stats+15% attack speed+15% critical strike chance+4% movement speedRecipe +  +  500Cost 1400Sell 980ID2222Builds into Fiendhunter Bolts Navori Quickblades Phantom Dancer Rapid Firecannon Runaan's HurricaneMenu Physical"
+  },
+  {
+    "id": "Abyssal Mask",
+    "nomeEn": "Abyssal Mask",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Abyssal Mask ✎Stats+10 ability haste+45 magic resistance+350 healthPassiveUnique – Unmake: Magic damage against enemy champions within 650 units of you is increased by 12%.LimitationsLimited to 1 Abyssal Mask.Recipe +  +  500Cost 2400Sell 1680ID2704Menu Defense"
+  },
+  {
+    "id": "Amaranth's Twinguard",
+    "nomeEn": "Amaranth's Twinguard",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Amaranth's Twinguard ✎Stats+50 armor+50 magic resistance+300 healthPassiveUnique – Endurance: Gain a stack of endurance for each second in combat with enemy champions, stacking up to 5 times. At maximum stacks, you gain  20% size,  20% tenacity, and 30% bonus  armor and  magic resist until the end of combat.LimitationsLimited to 1 Amaranth's Twinguard.Recipe +  +  +  400Cost 3200Sell 2240ID2362Menu Defense"
+  },
+  {
+    "id": "Archangel's Staff",
+    "nomeEn": "Archangel's Staff",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Archangel's Staff ✎Stats+60 ability power+25 ability haste+500 manaPassiveUnique – Awe: Grants bonus ability power equal to 1% maximum mana. Refunds 25% of mana spent.Unique – Mana Charge: Generates a charge every 3.3 seconds, up to 3 charges. Each mana expenditure consumes a charge and grants +14 mana, stacking up to 700 mana.Transforms into  Seraph's Embrace at +700 mana.LimitationsLimited to 1 Tear of the Goddess item.Limited to 1 Lifeline item.Recipe +  +  +  500Cost 3000Sell 2100ID2142Builds into Seraph's EmbraceMenu Magical"
+  },
+  {
+    "id": "Ardent Censer",
+    "nomeEn": "Ardent Censer",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Ardent Censer ✎Stats+50 ability power+8% heal and shield power+50% base mana regeneration+4% movement speedPassiveUnique – Censer: when you  heal or  shield an allied champion other than yourself, for the next 6 seconds, you and the ally gain 30% bonus attack speed and deal 25 bonus magic damage whenever you attackLimitationsLimited to 1 Ardent Censer.Recipe +  +  750Cost 2400Sell 1680ID2352Menu Support Magical"
+  },
+  {
+    "id": "Banshee's Veil",
+    "nomeEn": "Banshee's Veil",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Banshee's Veil ✎Stats+105 ability power+40 magic resistancePassiveUnique – Annul: Grants a  spell shield that blocks the next enemy champion ability (30 second cooldown).LimitationsLimited to 1 Annul item.Recipe +  +  600Cost 3000Sell 2100ID2162Menu Defense Magical"
+  },
+  {
+    "id": "Black Cleaver",
+    "nomeEn": "Black Cleaver",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Black Cleaver ✎Stats+40 attack damage+20 ability haste+400 healthPassiveUnique – Sunder: Dealing physical damage to an enemy champion inflicts 6% armor reduction for 6 seconds, refreshing on subsequent hits and stacking up to 5 times for 30% reduction.Unique – Chase: Basic attacks  on-hit grant ( 20 /  10) bonus move speed for 2 seconds. You also gain ( 40 /  20) bonus move speed toward enemies with maximum stacks of Sunder.LimitationsLimited to 1 Anti-armor item.Recipe +  +  +  500Cost 3000Sell 2100ID2289Menu Physical"
+  },
+  {
+    "id": "Black Mist Scythe",
+    "nomeEn": "Black Mist Scythe",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Black Mist Scythe ✎Stats+10 ability hastePassiveUnique – Sentry: You deal 2 bonus damage against  Warding Totem revealed by  Sweeping Lens,  Control Ward, or  Scryer's Bloom.Unique – Versatile: Gain 14 bonus attack damage or 28 ability power (Adaptive).Unique – Soulcast: Generates a stack every 60 seconds, granting  60, 25 bonus health, and 2 bonus attack damage or 4 ability power (Adaptive).This stacks up to 10 times for  750, 250 bonus health, and 20 bonus attack damage or 40 ability power (Adaptive).Unique – Tribute: The ally with the most Tribute stacks is deemed the Perfect Partner. You gain 10% bonus move speed out of combat while facing Perfect Partner, increased to 30% while over 2500-range.LimitationsLimited to 1 Quest item.Recipe +  0Cost 500Sell 350ID2164Menu Support"
+  },
+  {
+    "id": "Blackfire Torch",
+    "nomeEn": "Blackfire Torch",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Blackfire Torch ✎Stats+80 ability power+20 ability haste+500 manaPassiveUnique – Baleful Blaze: Dealing ability damage burns enemies, causing them to take「 10 (+1% AP) bonus magic damage every 0.5 seconds over 3 seconds. bonus magic damage is increased to 20 against monsters. 」「 60 (+ 6% AP) total magic damage over 3 seconds, total magic damage is increased to 120 against monsters. 」Unique – Blackfire: For each champion, and epic monster afflicted with your Baleful Blaze, increase your ability power by 4%.LimitationsLimited to 1 Blackfire Torch.Recipe +  +  700Cost 2800Sell 1960ID2804Menu Magical"
+  },
+  {
+    "id": "Blade of the Ruined King",
+    "nomeEn": "Blade of the Ruined King",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Blade of the Ruined King ✎Stats+40 attack damage+12% life steal+30% attack speedPassiveUnique – Ruined Strikes: Basic attacks deal bonus physical damage  on-hit equal to ( 8% /  6%) target's current health, with a minimum of 15 against all units, and a maximum of 100 against  monsters.Unique – Drain: Hitting a champion with 3 basic attacks or abilities within 2 seconds  slows the target by 30% for 1.5 seconds (30 second cooldown).LimitationsLimited to 1 Blade of the Ruined King.Recipe +  +  +  200Cost 3100Sell 2170ID2242Menu Physical"
+  },
+  {
+    "id": "Bloodletter's Curse",
+    "nomeEn": "Bloodletter's Curse",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Bloodletter's Curse ✎Stats+65 ability power+15 ability haste+350 healthPassiveUnique – Vile Decay: Dealing magic damage to an enemy champion with abilities applies a stack of Vile Decay to them for 6 seconds, stacking up to 4 times and up to once per basic attack or ability per cast instance every 0.3 seconds. Each stack inflicts 7.5% magic resistance reduction, up to 30% at 4 stacks.LimitationsLimited to 1 Anti-magic resist item.Recipe +  +  700Cost 2900Sell 2030ID2963Menu Magical"
+  },
+  {
+    "id": "Bloodthirster",
+    "nomeEn": "Bloodthirster",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Bloodthirster ✎Stats+75 attack damage+15% life stealPassiveUnique – Ichorshield: Convert excess healing from your lifesteal to a  shield that absorbs up to 165 – 345 (based on level) damageLimitationsLimited to 1 Bloodthirster.Recipe +  +  500Cost 3200Sell 2240ID2243Menu Physical"
+  },
+  {
+    "id": "Bulwark of the Mountain",
+    "nomeEn": "Bulwark of the Mountain",
+    "precoTotal": 500,
+    "status": [],
+    "passivaEn": "Bulwark of the Mountain ✎Stats+10 ability haste+175 healthPassiveUnique – Sentry: You deal 2 bonus damage against  Warding Totem revealed by  Sweeping Lens,  Control Ward, or  Scryer's Bloom.Unique – Soulcast: Generates a stack every 60 seconds, granting  60, 25 bonus health, and 2 bonus attack damage or 4 ability power (Adaptive).This stacks up to 10 times for  750, 250 bonus health, and 20 bonus attack damage or 40 ability power (Adaptive).Unique – Tribute: The ally with the most Tribute stacks is deemed the Perfect Partner. You gain 10% bonus move speed out of combat while facing Perfect Partner, increased to 30% while over 2500-range.LimitationsLimited to 1 Quest item.Recipe +  0Cost 500Sell 350ID2165Menu Support"
+  },
+  {
+    "id": "Chempunk Chainsword",
+    "nomeEn": "Chempunk Chainsword",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Chempunk Chainsword ✎Stats+45 attack damage+15 ability haste+400 healthPassiveUnique – Punishment: Dealing physical damage to enemy champions inflicts 50%  Grievous Wounds for 3 seconds.LimitationsLimited to 1 Chempunk Chainsword.Recipe +  +  800Cost 2800Sell 1960ID2252Menu Physical"
+  },
+  {
+    "id": "Cosmic Drive",
+    "nomeEn": "Cosmic Drive",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Cosmic Drive ✎Stats+70 ability power+25 ability haste+300 health+4% movement speedPassiveUnique – Spelldance: Dealing magic or true damage to champions grants 30 bonus move speed  for 4 seconds.LimitationsLimited to 1 Cosmic Drive.Recipe +  +  +  150Cost 3000Sell 2100ID2167Menu Magical"
+  },
+  {
+    "id": "Cryptbloom",
+    "nomeEn": "Cryptbloom",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Cryptbloom ✎Stats+75 ability power+20 ability haste+30% magic penetrationPassiveUnique – Life from Death: When a champion that you damaged within 3 seconds dies, a nova spread from their corpse that restores 100 (+ 20% AP) health to allies (60 second cooldown).LimitationsLimited to 1 Anti-magic resist item.Recipe +  +  +  600Cost 3000Sell 2100ID2187Menu Magical"
+  },
+  {
+    "id": "Dawnshroud",
+    "nomeEn": "Dawnshroud",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Dawnshroud ✎Stats+50 armor+30 magic resistance+250 healthPassiveUnique – Dawnbringer: If you are within  400 units of an enemy champion when you  immobilize an enemy champion or are immobilized by enemy champions, you deal 40 (+ 2.5% bonus health) magic damage to nearby enemy champions and  reveal them for 3 seconds. For the same duration, you gain 20% bonus  armor and  magic resist (3 second cooldown).LimitationsLimited to 1 Dawnshroud.Recipe +  +  700Cost 2700Sell 1890ID2361Menu Defense Support"
+  },
+  {
+    "id": "Dead Man's Plate",
+    "nomeEn": "Dead Man's Plate",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Dead Man's Plate ✎Stats+70 armor+350 health+4% movement speedPassiveUnique – Momentum: Your movement generates stacks of  Momentum, which is all expended by basic attacks and decays while movement is  impaired.Each stack grants 0.4 bonus move speed, stacking up to 100 times for 40 bonus move speed.Unique – Crushing Blow: Your basic attacks deal bonus magic damage equal to expended Momentum.  Melee basic attacks that expend maximum Momentum also  slow by 75% for 1 second.LimitationsLimited to 1 Momentum item.Recipe +  +  +  500Cost 2800Sell 1960ID2346Menu Defense"
+  },
+  {
+    "id": "Death's Dance",
+    "nomeEn": "Death's Dance",
+    "precoTotal": 3300,
+    "status": [],
+    "passivaEn": "Death's Dance ✎Stats+50 attack damage+15 ability haste+45 armorPassiveUnique – Cauterize: ( 30% /  12%) of physical and magic damage taken from champions is instead dealt as true damage over 3 seconds, dealing a portion of the stored damage every second.Unique – Defy: Champion  takedowns remove Cauterize's remaining stored damage and  heal you for 90% bonus AD over 2 seconds.LimitationsLimited to 1 Death's Dance.Recipe +  +  +  400Cost 3300Sell 2310ID2257Menu Physical"
+  },
+  {
+    "id": "Diadem of Songs",
+    "nomeEn": "Diadem of Songs",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Diadem of Songs ✎Stats+6% heal and shield power+200 health+1200 mana+50% base mana regenerationPassiveUnique – Harmony: Grants heal and shield power equal to 0.25% maximum mana.  Refunds 25% of mana spent.Unique – Diadem: While you or an ally you have Healed or shielded in the last 3 seconds is in combat with enemy champion, each second, heal the nearest and most wounded allied champion within 800 units for 0.8% of your maximum mana.LimitationsLimited to 1 Tear of the Goddess item.Recipe +  0Cost 2400Sell 1680ID2119Menu Magic Support"
+  },
+  {
+    "id": "Divine Sunderer",
+    "nomeEn": "Divine Sunderer",
+    "precoTotal": 3330,
+    "status": [],
+    "passivaEn": "Divine Sunderer ✎Stats+25 attack damage+25 ability haste+425 healthPassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals bonus physical damage  on-hit equal to ( 10% /  7%) target's maximum health, with a minimum damage equal to 125% base AD and a maximum damage against  monsters equal to 225% base AD (1.5 (post-effect) second cooldown).Against  champions, you also  heal for ( 6% /  2.5%) target's maximum health, with a minimum heal equal to ( 90% /  50%) base AD.The damage is reduced by 50% against structures.LimitationsLimited to 1 Spellblade item.Recipe +  +  +  330Cost 3330Sell 2331ID2272Menu Physical"
+  },
+  {
+    "id": "Dusk and Dawn",
+    "nomeEn": "Dusk and Dawn",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Dusk and Dawn ✎Stats+60 ability power+20 ability haste+20% attack speed+300 healthPassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals 75% base AD (+ 10% AP) bonus magic damage and  heals you for 10% AP (+ 3% bonus health) on-hit, and applies  on-hit effects to the target again after a 0.2-second delay, starts after using the empowered attack) (1.5 (post-effect) second cooldown).The damage is reduced to 50% against structures.LimitationsLimited to 1 Spellblade item.Recipe +  +  +  500Cost 3100Sell 2170ID2185Menu Defense Support"
+  },
+  {
+    "id": "Duskblade of Draktharr",
+    "nomeEn": "Duskblade of Draktharr",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Duskblade of Draktharr ✎Stats+55 attack damage+10 ability haste+18 armor penetrationPassiveUnique – Nightstalker: Your next basic attack against an enemy champion deals 60 – 160 (based on level) bonus physical damage and  slows by 99% for 0.35 seconds (10 second cooldown).Scoring a champion  takedown will  reset the cooldown.LimitationsLimited to 1 Duskblade of Draktharr.Recipe +  +  800Cost 3000Sell 2100ID2256Menu Physical"
+  },
+  {
+    "id": "Echoes of Helia",
+    "nomeEn": "Echoes of Helia",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Echoes of Helia ✎Stats+40 ability power+20 ability haste+200 health+50% base mana regenerationPassiveUnique – Soul Siphon: Gain 30% of pre-mitigation damage dealt to champions as Soul Charges, up to 80 – 250 (based on level).  Healing or  shielding an allied champion (excluding yourself) consumes all charges to heal them equal to the consumed amountLimitationsLimited to 1 Echoes of Helia.Recipe +  +  500Cost 2400Sell 1680ID2188Menu Support Magical"
+  },
+  {
+    "id": "Eclipse",
+    "nomeEn": "Eclipse",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Eclipse ✎Stats+60 attack damage+20 ability hastePassiveUnique – Ever Rising Moon: Hitting an enemy champion will inflict a stack for 1.8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will consume them all to deal bonus physical damage equal to ( 6% /  3%) target's maximum health and grant you a  shield equal to ( 140 /  70) (+ ( 35% /  18%) bonus AD) lasting 2 seconds (6 second cooldown).Hits include damaging basic attacks, abilities, item effects, and spells, as well as inflicting crowd control and damage over time effects.LimitationsLimited to 1 Eclipse.Recipe +  +  600Cost 3000Sell 2100ID2286Menu Physical"
+  },
+  {
+    "id": "Edge of Night",
+    "nomeEn": "Edge of Night",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Edge of Night ✎Stats+50 attack damage+12 armor penetration+250 healthPassiveUnique – Annul: Grants a  spell shield that blocks the next enemy ability.LimitationsLimited to 1 Annul item.Recipe +  +  +  300Cost 3000Sell 2100ID2161Menu Physical"
+  },
+  {
+    "id": "Essence Reaver",
+    "nomeEn": "Essence Reaver",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Essence Reaver ✎Stats+55 attack damage+20 ability haste+25% critical strike chancePassiveUnique – Spellblade: Using an ability causes your next attack to deal 135% base AD (+ 0 – 80 based on critical strike chance) bonus physical damage and restores mana equal to「 50% of that amount 」「 67.5% base AD (+ 0 – 25 based on critical strike chance) 」 (1.5 second cooldown).LimitationsLimited to 1 Spellblade item.Recipe +  +  +  500Cost 3000Sell 2100ID2267Menu Physical"
+  },
+  {
+    "id": "Experimental Hexplate",
+    "nomeEn": "Experimental Hexplate",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Experimental Hexplate ✎Stats+35 attack damage+20% attack speed+400 healthPassiveUnique – Hexcharged: +20 ultimate haste.Unique – Overdrive: Upon casting your ultimate ability, enter Overdrive to gain 40% bonus attack speed and 20% bonus move speed for 8 seconds (30 second cooldown).LimitationsLimited to 1 Experimental Hexplate.Recipe +  +  +  400Cost 3000Sell 2100ID2806Menu Physical"
+  },
+  {
+    "id": "Fiendhunter Bolts",
+    "nomeEn": "Fiendhunter Bolts",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Fiendhunter Bolts ✎Stats+45% attack speed+25% critical strike chance+4% movement speedPassiveUnique – Night Vigil: +20  ultimate haste.Unique – Opening Barrage: After casting your ultimate ability, your next 3 basic attacks on-attack within 8 seconds gain 50% bonus attack speed and are empowered to  critically strike for「 (70% +  25.5%) bonus damage. 」「  85% total critical damage. 」If an attack would have already critically struck, it instead critically strikes for「 (100% +  30%) bonus damage 」「  100% total critical damage 」and deals bonus true damage equal to 17.5% of the triggering attack's damage pre-mitigation (45 second cooldown).LimitationsLimited to 1 Fiendhunter Bolts.Recipe +  +  450Cost 2650Sell 1855ID2239Menu Physical"
+  },
+  {
+    "id": "Fimbulwinter",
+    "nomeEn": "Fimbulwinter",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Fimbulwinter ✎Stats+15 ability haste+500 health+1200 manaPassiveUnique – Awe: Grants bonus health equal to 10% maximum mana. Refunds 15% of mana spent.Unique – Frozen Colossus: When you  Immobilize or  slow an enemy champion, gain a  shield for ( 120 (+ 4.5% maximum mana) \\  60 (+ 2.25% maximum mana)) lasting 3 seconds. The shield strength is increased to 180% if 2 or more enemy champions were nearby (8 second cooldown).LimitationsLimited to 1 Tear of the Goddess item.Recipe +  0Cost 2600Sell 1820ID2356"
+  },
+  {
+    "id": "Force of Nature",
+    "nomeEn": "Force of Nature",
+    "precoTotal": 2750,
+    "status": [],
+    "passivaEn": "Force of Nature ✎Stats+60 magic resistance+400 health+4% movement speedPassiveUnique – Absorb: Taking ability damage will generate a stack of Steadfast lasting 7 seconds, which stacks up to 4 times. Subsequent hits and dealing damage against champions will refresh the stacks.At maximum stacks, you gain 6% bonus move speed and 70 bonus magic resist.LimitationsLimited to 1 Force of Nature.Recipe +  +  750Cost 2750Sell 1925ID2358Menu Defense"
+  },
+  {
+    "id": "Frozen Heart",
+    "nomeEn": "Frozen Heart",
+    "precoTotal": 2550,
+    "status": [],
+    "passivaEn": "Frozen Heart ✎Stats+25 ability haste+80 armor+200 manaPassiveUnique – Winter's Caress: Reduce attack speed of enemy  champions within 650 units by 25%.LimitationsLimited to 1 Frozen Heart.Recipe +  +  500Cost 2550Sell 1785ID2357Menu Defense Support"
+  },
+  {
+    "id": "Galeforce",
+    "nomeEn": "Galeforce",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Galeforce ✎Stats+60 attack damage+25% critical strike chance+4% movement speedActiveUnique – Cloudburst:  Dash in the target direction (325-range), firing three missiles to the most wounded enemy, prioritizing enemy champions (600-range) (60 second cooldown).Each missile deals 13 – 42 (based on level) (+ 35% bonus AD) physical damage, for a total of 40 – 120 (based on level) (+ 35% bonus AD).LimitationsLimited to 1 Active item.Recipe +  +  +  500Cost 3100Sell 2170ID2296Menu Physical"
+  },
+  {
+    "id": "Gargoyle Stoneplate",
+    "nomeEn": "Gargoyle Stoneplate",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Gargoyle Stoneplate ✎Stats+10 ability haste+45 armor+45 magic resistance+200 healthActiveUnique – Stoneplate: Gain a  shield equal to 100 (+9% bonus health) decaying over 2.5 seconds (60 second cooldown).LimitationsLimited to 1 Active item.Recipe +  +  +  600Cost 2900Sell 2030ID2383Menu Defense Support"
+  },
+  {
+    "id": "Goredrinker",
+    "nomeEn": "Goredrinker",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Goredrinker ✎Stats+45 attack damage+15 ability haste+400 healthActiveUnique – Thirsting Slash: Deal 175% base AD physical damage to nearby enemies,  healing for 20% AD (+ 10% missing health) for each  champion hit (12 second cooldown; 400 range).PassiveUnique – Goredrink: +8% omnivamp.LimitationsLimited to 1 Active item.Recipe +  +  +  600Cost 3100Sell 2170ID2293Menu Physical"
+  },
+  {
+    "id": "Guardian Angel",
+    "nomeEn": "Guardian Angel",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Guardian Angel ✎Stats+45 attack damage+40 armorPassiveUnique – Resurrect: Upon taking lethal damage, you enter  resurrection for 4 seconds, undergoing  stasis (180 second cooldown).Afterwards, you   heal for 50% base health and restore 100% maximum mana.LimitationsLimited to 1 Guardian Angel.Recipe +  +  800Cost 3200Sell 2240ID2259Menu Defense"
+  },
+  {
+    "id": "Guinsoo's Rageblade",
+    "nomeEn": "Guinsoo's Rageblade",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Guinsoo's Rageblade ✎Stats+35 attack damage+30 ability power+30% attack speedPassiveUnique – Wrath: Basic attacks deal 30 bonus magic damage  on-hit.Unique – Seething Strike: Basic attacks grant 8% bonus attack speed for 3 seconds, stacking up to 32%. At maximum stacks, basic attacks on-attack also generate a Phantom stack for 6 seconds, stacking up to 3 times upon which they are consumed on-attack to trigger a Phantom Hit that applies  on-hit effects to the target after a 0.15-second delay.LimitationsLimited to 1 Guinsoo's Rageblade.Recipe +  +  +  800Cost 3000Sell 2100ID2291Menu Physical Magical"
+  },
+  {
+    "id": "Harmonic Echo",
+    "nomeEn": "Harmonic Echo",
+    "precoTotal": 2500,
+    "status": [],
+    "passivaEn": "Harmonic Echo ✎Stats+40 ability power+20 ability haste+200 health+50% base mana regenerationPassiveUnique – Harmonic Echo:  Healing or  shielding an allied champion chains the effect to the other nearest and most wounded allied champion within  800 units of them (excluding yourself), granting them 30% of the heal or 35% of the shield's initial strength. If no other allied champions are in the radius, grant the same target an additional 30% of the heal or 35% of the shield.LimitationsLimited to 1 Harmonic Echo.Recipe +  +  600Cost 2500Sell 1750ID2155Menu Support"
+  },
+  {
+    "id": "Heartsteel",
+    "nomeEn": "Heartsteel",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Heartsteel ✎Stats+25 ability haste+700 health+150% base health regenerationPassiveUnique – Colossal Consumption: Enemy champions within  700 units will generate stacks over 2.5 seconds, stacking up to 6 times.Your next basic attack against a target with maximum stacks will consume them all to deal 140 (+ 3.5% maximum health) bonus physical damage  on-hit and grant you permanent bonus health equal to「 15% amount 」「 21 (+ 0.525% maximum health) 」 (20 second cooldown per target).LimitationsLimited to 1 Heartsteel.Recipe +  +  +  300Cost 2800Sell 1960ID2366Menu Defense"
+  },
+  {
+    "id": "Hexoptics C44",
+    "nomeEn": "Hexoptics C44",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Hexoptics C44 ✎Stats+55 attack damage+25% critical strike chancePassiveUnique – Magnification: Deal 0% – 10% (based on distance to target) increased  basic damage. The distance is calculated from the  edge of your current position to edge of the target's position at the time they are damaged.Unique – Arcane Aim: Scoring a  takedown against an enemy champion within 3 seconds of damaging them grants you  100 bonus attack range for 8 seconds.LimitationsLimited to 1 Hexoptics C44.Recipe +  +  +  300Cost 2900Sell 2030ID2237Menu Physical"
+  },
+  {
+    "id": "Hextech Rocketbelt",
+    "nomeEn": "Hextech Rocketbelt",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Hextech Rocketbelt ✎Stats+70 ability power+20 ability haste+300 healthActiveUnique – Protobelt:  Dash forward and unleash a cone of missiles that deals 100 (+15% ap)  magic damage (1075-range) (30 second cooldown; 325 range).Subsequent missiles deal 10% damage against the same  champion or  monster.LimitationsLimited to 1 Active item.Recipe +  +  +  50Cost 2650Sell 1855ID2385Menu Defense Support"
+  },
+  {
+    "id": "Hollow Radiance",
+    "nomeEn": "Hollow Radiance",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Hollow Radiance ✎Stats+15 ability haste+40 magic resistance+400 healthPassiveUnique – Immolate: While in combat, deal 20 – 30 (based on level) (+ 1% bonus health) magic damage every second to nearby enemies, increased to 130% against  monsters and 200% against  minions (325 range).Unique – Desolate: Killing an enemy will cause them to explode dealing 30 (+ 2% bonus health) magic damage to nearby enemies (350 range).LimitationsLimited to 1 Immolate item.Recipe +  +  700Cost 2800Sell 1960ID2183Menu Physical"
+  },
+  {
+    "id": "Horizon Focus",
+    "nomeEn": "Horizon Focus",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Horizon Focus ✎Stats+80 ability power+25 ability hastePassiveUnique – Hypershot: Your ability damage against champions will inflict them with Hypershot if it was cast from at least  600 units away. The target is  revealed and you deal 10% increased damage against them for 8 seconds.Unique – Focus: Inflicting Hypershot will  reveal surrounding enemy champions within  1200 units for 3 seconds (12 second cooldown).LimitationsLimited to 1 Horizon Focus.Recipe +  +  +  400Cost 2700Sell 1890ID2172Menu Physical"
+  },
+  {
+    "id": "Hullbreaker",
+    "nomeEn": "Hullbreaker",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Hullbreaker ✎Stats+50 attack damage+400 health+5% movement speedPassiveUnique – Skipper: Basic attacks against a certain target will generate a stack up to 4 times, upon which they are all consumed to deal bonus physical damage, reduced to 40% on  ranged users. Champions or epic  monsters: 160% base AD (+ 5% maximum health). Turrets: 240% base AD (+ 9% maximum health).Unique – Boarding Party: Nearby allied  siege and  super minions gain  20 – 130 (based on level) AR and  10 – 120 (based on level) MR, reduced to「 25% of that amount 」「 20 – 130 (based on level) AR and 10 – 120 (based on level) MR 」on  ranged users.LimitationsLimited to 1 Hullbreaker.Recipe +  +  700Cost 3100Sell 2170ID2375Menu Physical"
+  },
+  {
+    "id": "Iceborn Gauntlet",
+    "nomeEn": "Iceborn Gauntlet",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Iceborn Gauntlet ✎Stats+30 ability haste+50 armor+250 health+250 manaPassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals bonus physical damage  on-hit equal to 100% base AD (+ 25% bonus armor), and the same damage to surrounding enemies within  180 range. It also creates a 180 (+ 55% bonus armor) radius frost field under them for 2 seconds, which  slows enemies within by 30% (1.5 (post effect) second cooldown).The damage is reduced by 50% against structures.LimitationsLimited to 1 Spellblade item.Recipe +  +  +  300Cost 3100Sell 2170ID2150Menu Defense"
+  },
+  {
+    "id": "Immortal Shieldbow",
+    "nomeEn": "Immortal Shieldbow",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Immortal Shieldbow ✎Stats+55 attack damage+25% critical strike chancePassiveUnique – Lifeline: If you take damage that would reduce you below 35% maximum health, you first gain a  shield for ( 350 – 650 /  300 – 550) (based on level) lasting 3 seconds (70 second cooldown).LimitationsLimited to 1 Lifeline item.Recipe +  +  +  700Cost 3000Sell 2100ID2279Menu Physical"
+  },
+  {
+    "id": "Imperial Mandate",
+    "nomeEn": "Imperial Mandate",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Imperial Mandate ✎Stats+60 ability power+15 ability haste+50% base mana regenerationPassiveUnique – Control: your  crowd control abilities gain 20 ability haste.Unique – Command: Abilities that  immobilize an enemy champion mark them for 4 seconds. causing them to take 7% increased damageLimitationsLimited to 1 Imperial Mandate.Recipe +  +  900Cost 2600Sell 1820ID2163Menu Support"
+  },
+  {
+    "id": "Infinity Edge",
+    "nomeEn": "Infinity Edge",
+    "precoTotal": 3400,
+    "status": [],
+    "passivaEn": "Infinity Edge ✎Stats+75 attack damage+25% critical strike chancePassiveUnique – Infinity: +30% critical strike damage.LimitationsLimited to 1 Infinity Edge.Recipe +  +  +  600Cost 3400Sell 2380ID2245Menu Physical"
+  },
+  {
+    "id": "Infinity Orb",
+    "nomeEn": "Infinity Orb",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Infinity Orb ✎Stats+110 ability power+15 magic penetrationPassiveUnique – Inevitable Demise: Abilities and empowered attacks will  critically strike for 20% bonus damage against enemies below 40% health.LimitationsLimited to 1 Infinity Orb.Recipe +  +  600Cost 3100Sell 2170ID2158Menu Magical"
+  },
+  {
+    "id": "Kaenic Rookern",
+    "nomeEn": "Kaenic Rookern",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Kaenic Rookern ✎Stats+75 magic resistance+350 health+100% base health regenerationPassiveUnique – Magebane: After 12 seconds without taking magic damage, you gain a  magic damage shield equal to 70 – 180 (based on level) (+ 10% maximum health) lasting until destroyed.LimitationsLimited to 1 Kaenic Rookern.Recipe +  +  800Cost 2800Sell 1960ID2373Menu Defense"
+  },
+  {
+    "id": "Knight's Vow",
+    "nomeEn": "Knight's Vow",
+    "precoTotal": 2450,
+    "status": [],
+    "passivaEn": "Knight's Vow ✎Stats+10 ability haste+40 armor+200 health+100% base health regenerationPassiveUnique – Pledge: Upon purchase, you can elect an ally champion deemed Worthy, forming a  tether between you and them. Champions can be under one Pledge at a time.Unique – Sacrifice: While the Worthy is tethered to you and you are above 30% health, redirect 12% of the pre-mitigation physical and magic damage they take to you as the respective damage type. Additionally, you  heal for 10% of the post-mitigation damage dealt by the Worthy against champions (1200 range).LimitationsLimited to 1 Knight's Vow.Recipe +  +  550Cost 2450Sell 1715ID2379Menu Defense Support"
+  },
+  {
+    "id": "Kraken Slayer",
+    "nomeEn": "Kraken Slayer",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Kraken Slayer ✎Stats+45 attack damage+35% attack speed+4% movement speedPassiveUnique – Bring it Down: Basic attacks on-hit grant a stack for 3 seconds, stacking up to 3 times upon which they are consumed to deal ( 150 – 210 /  120 – 168) (based on level) bonus physical damage  on-hit, increased by 0% – 75% (based on target's missing health), for up to ( 255 – 357 /  204 – 285.6) (based on level) bonus physical damage.LimitationsLimited to 1 Kraken Slayer.Recipe +  +  +  300Cost 2900Sell 2030ID2292Menu Physical"
+  },
+  {
+    "id": "Liandry's Torment",
+    "nomeEn": "Liandry's Torment",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Liandry's Torment ✎Stats+60 ability power+300 healthPassiveUnique – Torment: Ability damage and empowered attacks inflict a burn dealing magic damage equal to 2% of target's maximum health over 3 seconds.Unique – Madness: Deal 2% more damage for each second in combat against enemy champions, capped at 6% after 3 seconds.LimitationsLimited to 1 Liandry's Torment.Recipe +  +  800Cost 3000Sell 2100ID2141Menu Magical"
+  },
+  {
+    "id": "Lich Bane",
+    "nomeEn": "Lich Bane",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Lich Bane ✎Stats+100 ability power+10 ability haste+6% movement speedPassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals bonus magic damage  on-hit equal to 75% base AD (+ 50% AP) (1.5 (post-effect) second cooldown).The damage is reduced to 50% against structures.LimitationsLimited to 1 Spellblade item.Recipe +  +  +  550Cost 2800Sell 1960ID2143Menu Magical"
+  },
+  {
+    "id": "Locket of the Iron Solari",
+    "nomeEn": "Locket of the Iron Solari",
+    "precoTotal": 2500,
+    "status": [],
+    "passivaEn": "Locket of the Iron Solari ✎Stats+10 ability haste+30 armor+30 magic resistance+300 healthActiveUnique – Locket:  shield yourself and nearby allied champions for 250 – 370 (based on target's level) lasting 2.5 seconds (1000-range) (60 second cooldown).This effect is reduced to 50% strength if the target has been affected by another Locket within 20 seconds.LimitationsLimited to 1 Active item.Recipe +  +  +  500Cost 2500Sell 1750ID2380Menu Defense Support"
+  },
+  {
+    "id": "Lord Dominik's Regards",
+    "nomeEn": "Lord Dominik's Regards",
+    "precoTotal": 3300,
+    "status": [],
+    "passivaEn": "Lord Dominik's Regards ✎Stats+35 attack damage+35% armor penetration+25% critical strike chancePassiveUnique – Giant Slayer: Deal 0% – 12% (based on target's bonus health) increased damage against enemy champions.LimitationsLimited to 1 Anti-armor item.Recipe +  +  800Cost 3300Sell 2310ID2278Menu Physical"
+  },
+  {
+    "id": "Luden's Echo",
+    "nomeEn": "Luden's Echo",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Luden's Echo ✎Stats+100 ability power+10 ability haste+500 manaPassiveUnique – Echo: your next damaging ability or empowered attacks deal 80 (+ 9% AP) magic damage to the primary target and up to 4 surrounding enemies (9 second cooldown).For each secondary target fewer than the maximum it hits, deal another 22.2 (+ 1.4% AP) magic damage to the primary target.LimitationsLimited to 1 Luden's Echo.Recipe +  +  500Cost 2800Sell 1960ID2148Menu Magical"
+  },
+  {
+    "id": "Malignance",
+    "nomeEn": "Malignance",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Malignance ✎Stats+90 ability power+15 ability haste+500 manaPassiveUnique – Scorn: +20 ultimate haste.Unique – Hatefog: Your ultimate ability damage against champions will scorch the ground beneath them for 3 seconds, inflicting a burn to enemies within that deals「 180 (+ 15% AP) total magic damage over the duration 」「 15 (+ 1.25% AP) magic damage every 0.25 seconds 」 and reduces their magic resistance by 10 (3 (per target, starts on zone creation) second cooldown).LimitationsLimited to 1 Malignance.Recipe +  +  700Cost 2700Sell 1890ID2180Menu Magical"
+  },
+  {
+    "id": "Manamune",
+    "nomeEn": "Manamune",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Manamune ✎Stats+40 attack damage+15 ability haste+500 manaPassiveUnique – Awe: Grants bonus attack damage equal to 1.5% maximum mana. Refunds 15% of mana spent.Unique – Mana Charge: Generates a charge every 3.3 seconds, stacking up to 3 charges. Each basic attack  on-hit or mana expenditure consumes a charge and grants +20 mana, stacking up to 700 mana.Transforms into  Muramana at +700 mana.LimitationsLimited to 1 Tear of the Goddess item.Recipe +  +  1100Cost 2700Sell 1890ID2262Builds into MuramanaMenu Physical"
+  },
+  {
+    "id": "Mantle of the Twelfth Hour",
+    "nomeEn": "Mantle of the Twelfth Hour",
+    "precoTotal": 2550,
+    "status": [],
+    "passivaEn": "Mantle of the Twelfth Hour ✎Stats+20 ability haste+600 healthPassiveUnique – Lifeline: Upon taking damage that would reduce you below 30% maximum health, you gain base health equal to  200 – 300 (based on level) bonus health over 5 seconds, as well as  20% tenacity and 10% bonus move speed (70 second cooldown).Over the same duration, restore health equal to 200 – 400 (based on level) (+120% bonus armor) (+120% bonus magic resist) (+15% maximum health).LimitationsLimited to 1 Lifeline item.Recipe +  +  550Cost 2550Sell 1785ID2363Menu Defense"
+  },
+  {
+    "id": "Maw of Malmortius",
+    "nomeEn": "Maw of Malmortius",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Maw of Malmortius ✎Stats+55 attack damage+10 ability haste+45 magic resistancePassiveUnique – Lifeline: If you would take magic damage that would reduce you below 35% health, you first gain a  shield that absorbs 220 – 530 (based on level) magic damage for 3 seconds. You also gain  10% omnivamp until the end of combat (70 second cooldown).LimitationsLimited to 1 Lifeline item.Recipe +  +  600Cost 3000Sell 2100ID2246Menu Physical"
+  },
+  {
+    "id": "Mercurial Scimitar",
+    "nomeEn": "Mercurial Scimitar",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Mercurial Scimitar ✎Stats+45 attack damage+12% life steal+30 magic resistanceActiveUnique – Quicksilver:  Cleanse all  crowd control (except  Airborne) effects, and gain  Cc-immunity for 0.25 seconds (60 second cooldown).PassiveUnique – Perseverance: After Quicksilver ends, gain  30% Tenacity and  30% slow resist for 1.5 seconds.LimitationsLimited to 1 Active item.Recipe +  +  +  300Cost 3100Sell 2170ID2297Menu Defense"
+  },
+  {
+    "id": "Mikael's Blessing",
+    "nomeEn": "Mikael's Blessing",
+    "precoTotal": 2500,
+    "status": [],
+    "passivaEn": "Mikael's Blessing ✎Stats+15 ability haste+9% heal and shield power+300 health+50% base mana regenerationActiveUnique – Purify: Remove all  crowd control debuffs (except  Airborne and  Suppression) from the target allied champion and  heal the target for 150 – 250 (based on target's level) (75 second cooldown).LimitationsLimited to 1 Active item.Recipe +  +  800Cost 2500Sell 1750ID2381Menu Defense Support"
+  },
+  {
+    "id": "Morellonomicon",
+    "nomeEn": "Morellonomicon",
+    "precoTotal": 2550,
+    "status": [],
+    "passivaEn": "Morellonomicon ✎Stats+75 ability power+15 ability haste+300 healthPassiveUnique – Affliction: Dealing magic damage to enemy champions inflicts 50%  Grievous Wounds for 3 seconds.LimitationsLimited to 1 Morellonomicon.Recipe +  +  +  150Cost 2550Sell 1785ID2149Menu Support Magical"
+  },
+  {
+    "id": "Mortal Reminder",
+    "nomeEn": "Mortal Reminder",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Mortal Reminder ✎Stats+35 attack damage+30% armor penetration+25% critical strike chancePassiveUnique – Sepsis: Dealing physical damage to enemy champions inflicts 50%  Grievous Wounds for 3 seconds.LimitationsLimited to 1 Anti-armor item.Recipe +  +  +  500Cost 3000Sell 2100ID2249Menu Physical"
+  },
+  {
+    "id": "Muramana",
+    "nomeEn": "Muramana",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Muramana ✎Stats+40 attack damage+15 ability haste+1200 manaPassiveUnique – Awe: Grants bonus attack damage equal to 2% maximum mana. Refunds 15% of mana spent.Unique – Shock: Your basic attacks against champions deal bonus physical damage equal to 1.5% of maximum mana and consume the same mana. Your ability damage against champions deal bonus physical damage equal to 3.5% of maximum mana and consume the same mana. This effect occurs once per instance.LimitationsLimited to 1 Tear of the Goddess item.Recipe +  0Cost 2700Sell 1890ID2263Menu Physical"
+  },
+  {
+    "id": "Nashor's Tooth",
+    "nomeEn": "Nashor's Tooth",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Nashor's Tooth ✎Stats+80 ability power+15 ability haste+50% attack speedPassiveUnique – Gnaw: Basic attacks against champions deal 15 (+ 20% AP) bonus magic damage.LimitationsLimited to 1 Nashor's Tooth.Recipe +  +  +  300Cost 2900Sell 2030ID2151Menu Magical"
+  },
+  {
+    "id": "Navori Quickblades",
+    "nomeEn": "Navori Quickblades",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Navori Quickblades ✎Stats+40% attack speed+25% critical strike chance+4% movement speedPassiveUnique – Deft Strikes: Basic attacks on-attack  reduce the remaining cooldowns your basic abilities by 15%.LimitationsLimited to 1 Navori Quickblades.Recipe +  +  +  450Cost 2650Sell 1855ID2271Menu Physical"
+  },
+  {
+    "id": "Oceanid's Trident",
+    "nomeEn": "Oceanid's Trident",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Oceanid's Trident ✎Stats+80 ability power+10 ability haste+200 healthPassiveUnique – Lethal Weapon: Dealing ability damage to an enemy champion afflicts them for 3 seconds, reducing their active  shields strength as well as any others they gain.Single-target abilities inflict 40% (+ 5% per 100 AP) reduction, capped at 60%. Area-of-effect abilities inflict 25% (+ 5% per 100 AP) reduction, capped at 45%.LimitationsLimited to 1 Oceanid's Trident.Recipe +  +  +  400Cost 2600Sell 1820ID2170Menu Support Magical"
+  },
+  {
+    "id": "Overlord's Bloodmail",
+    "nomeEn": "Overlord's Bloodmail",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Overlord's Bloodmail ✎Stats+30 attack damage+450 healthPassiveUnique – Tyranny: Gain bonus attack damage equal to 2.5% bonus health.Unique – Retribution: Gain bonus attack damage equal to 0% – 9% (based on missing health) of your total AD from other sources.LimitationsLimited to 1 Overlord's Bloodmail.Recipe +  +  800Cost 3200Sell 2240ID2378Menu Defense Physical"
+  },
+  {
+    "id": "Phantom Dancer",
+    "nomeEn": "Phantom Dancer",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Phantom Dancer ✎Stats+40% attack speed+25% critical strike chance+7% movement speedPassiveUnique – Spectral Waltz: Your next basic attack against a champion will grant stack of Spectral Waltz for 6 seconds, up to 5 stacks. For each stack, gain 6% bonus attack speed and 1% bonus move speed, for a total of 30% bonus attack speed and 5% bonus movement speed .LimitationsLimited to 1 Phantom Dancer.Recipe +  +  +  450Cost 2650Sell 1855ID2260Menu Physical"
+  },
+  {
+    "id": "Rabadon's Deathcap",
+    "nomeEn": "Rabadon's Deathcap",
+    "precoTotal": 3400,
+    "status": [],
+    "passivaEn": "Rabadon's Deathcap ✎Stats+130 ability powerPassiveUnique – Overkill: Increases ability power by 30%.LimitationsLimited to 1 Rabadon's Deathcap.Recipe +  +  600Cost 3400Sell 2380ID2145Menu Magical"
+  },
+  {
+    "id": "Radiant Virtue",
+    "nomeEn": "Radiant Virtue",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Radiant Virtue ✎Stats+10 ability haste+30 armor+30 magic resistance+300 healthPassiveUnique – Guiding Light: Upon casting your ultimate, you enter Transcended for 6 seconds, increasing your maximum health by 10%. You also emit an aura that  heals nearby allied champions equal to「 17.5% of your maximum health over the duration. 」「 2.5% of your maximum health every second. 」 Ranged champions take 50% reduced healing (60 second cooldown; 1200 range).LimitationsLimited to 1 Radiant Virtue.Recipe +  +  +  650Cost 2650Sell 1855ID2377Menu Defense"
+  },
+  {
+    "id": "Randuin's Omen",
+    "nomeEn": "Randuin's Omen",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Randuin's Omen ✎Stats+75 armor+400 healthPassiveUnique – Resilience: Reduce incoming damage from  critical strikes by 30%.Unique – Countercurrent: Being  critically struck by physical damage will generate a stack for 5 seconds, refreshing on subsequent hits and stacking up to 4 times.Each stack grants  5% bonus move speed and  5% Slow resist, up to a maximum of  20% bonus move speed and  20% Slow resistLimitationsLimited to 1 Randuin's Omen.Recipe +  +  750Cost 2800Sell 1960ID2345Menu Defense"
+  },
+  {
+    "id": "Rapid Firecannon",
+    "nomeEn": "Rapid Firecannon",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Rapid Firecannon ✎Stats+40% attack speed+25% critical strike chance+4% movement speedPassiveUnique – Sharpshooter: Your movement and basic attacks will generate stacks of Energy, stacking up to 100. At maximum stacks,your next basic attack will consume them all to deal 80 bonus magic damage and activate all  Energized effects. Energized attacks gain 150 bonus attack range.LimitationsLimited to 1 Rapid Firecannon.Recipe +  +  450Cost 2650Sell 1855ID2250Menu Physical"
+  },
+  {
+    "id": "Redemption",
+    "nomeEn": "Redemption",
+    "precoTotal": 2450,
+    "status": [],
+    "passivaEn": "Redemption ✎Stats+40 ability power+20 ability haste+8% heal and shield power+50% base mana regenerationActiveUnique – Intervention: Call upon as beam of light to strike upon the target location after 2.5 seconds, granting  sight of the area for the duration. Allies within the area are  healed for 150 – 350 (based on ally's level), while enemy champions within take 10% of target's maximum health as true damage. Can be cast while dead. (60 second cooldown; 3000 range).LimitationsLimited to 1 Active item.Recipe +  +  850Cost 2450Sell 1715ID2611Menu Defense Support"
+  },
+  {
+    "id": "Riftmaker",
+    "nomeEn": "Riftmaker",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Riftmaker ✎Stats+80 ability power+15 ability haste+350 healthPassiveUnique – Void Corruption: For each second in combat with champions, deal 2% increased damage, stacking up to 4 times for a total of 8% increased damage. At maximum stacks, gain ( 10% /  6%) omnivamp.Unique – Void Infusion: Gain ability power equal to 2% bonus Health.LimitationsLimited to 1 Riftmaker.Recipe +  +  900Cost 3100Sell 2170ID2168Menu Magical"
+  },
+  {
+    "id": "Rod of Ages",
+    "nomeEn": "Rod of Ages",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Rod of Ages ✎Stats+50 ability power+350 health+400 manaPassiveUnique – Eternity: Restore mana equal to 20% of incoming damage from champions, and  heal for an amount equal to 20% of mana spent, up to 25 per cast; toggle abilities can only heal for up to 25 per second.Unique – Veteran: This item gains 20 bonus health, 40 bonus mana and 4 ability power every 15 seconds, stacking up to 10 times for a maximum of 150 bonus health, 300 bonus mana and 40 ability power.LimitationsLimited to 1 Eternity item.Recipe +  +  700Cost 2600Sell 1820ID2147Menu Magical"
+  },
+  {
+    "id": "Runaan's Hurricane",
+    "nomeEn": "Runaan's Hurricane",
+    "precoTotal": 2650,
+    "status": [],
+    "passivaEn": "Runaan's Hurricane ✎Stats+35% attack speed+25% critical strike chance+4% movement speedPassiveUnique – Wind's Fury: Basic attacks on-attack fire additional bolts at up to 2 enemies in front of you (180°), each dealing 55% AD physical damage. Bolts apply  on-hit effects at 100% effectiveness and are affected by  critical strike modifiers.LimitationsLimited to 1 Runaan's Hurricane. Can only be purchased by  ranged champions.Recipe +  +  450Cost 2650Sell 1855ID2251Menu Physical Magical"
+  },
+  {
+    "id": "Rylai's Crystal Scepter",
+    "nomeEn": "Rylai's Crystal Scepter",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Rylai's Crystal Scepter ✎Stats+65 ability power+350 healthPassiveUnique – Icy: Your damaging active abilities and empowered attacks  slow enemies hit by 30% for 0.75 seconds.LimitationsLimited to 1 Rylai's Crystal Scepter.Recipe +  +  +  400Cost 2700Sell 1890ID2146Menu Magical"
+  },
+  {
+    "id": "Seraph's Embrace",
+    "nomeEn": "Seraph's Embrace",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Seraph's Embrace ✎Stats+60 ability power+25 ability haste+1200 manaPassiveUnique – Awe: Grants ability power equal to 2% maximum mana. Refunds 25% of mana spent.Unique – Lifeline: If you would take damage that would reduce you below 35% maximum health, you first gain a  shield equal to (16% current mana) lasting 2 seconds, which consumes 15% current mana (70 second cooldown).LimitationsLimited to 1 Tear of the Goddess item.Limited to 1 Lifeline item.Recipe +  0Cost 3000Sell 2100ID2154Menu Magical"
+  },
+  {
+    "id": "Serpent's Fang",
+    "nomeEn": "Serpent's Fang",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Serpent's Fang ✎Stats+50 attack damage+10 ability haste+15 armor penetrationPassiveUnique – Shield Reaver: Dealing damage to an enemy champion afflicts them for 3 seconds, reducing their active  shield strength as well as any others they gain. Melee champions inflict 40% (+ 10% per 100 bonus AD) reduction, capped at 60%.  Ranged champions inflict 25% (+ 10% per 100 bonus AD) reduction, capped at 45%.LimitationsLimited to 1 Serpent's Fang.Recipe +  +  600Cost 2800Sell 1960ID2274Menu Physical"
+  },
+  {
+    "id": "Serylda's Grudge",
+    "nomeEn": "Serylda's Grudge",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Serylda's Grudge ✎Stats+40 attack damage+15 ability haste+35% armor penetrationPassiveUnique – Icy: Your ability damage and empowered attacks  slow affected units below 60% of your maximum health by 30% for 1 second.LimitationsLimited to 1 Anti-armor item.Recipe +  +  700Cost 3100Sell 2170ID2269Menu Physical"
+  },
+  {
+    "id": "Shurelya's Battlesong",
+    "nomeEn": "Shurelya's Battlesong",
+    "precoTotal": 2500,
+    "status": [],
+    "passivaEn": "Shurelya's Battlesong ✎Stats+55 ability power+20 ability haste+50% base mana regeneration+4% movement speedActiveUnique – Inspiring Speech: Grant you and nearby allies within 800 units 30% bonus movement speed for 4 seconds (60 second cooldown).LimitationsLimited to 1 Active item.Recipe +  +  650Cost 2500Sell 1750ID2381Menu Defense Support"
+  },
+  {
+    "id": "Spear of Shojin",
+    "nomeEn": "Spear of Shojin",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Spear of Shojin ✎Stats+40 attack damage+450 healthPassiveUnique – Dragonforce: +20 basic ability haste.Unique – Focused Will: Dealing damage against enemy champions or monsters will increase your ability and passive damage by 3% for 6 seconds, stacking up to 12%.LimitationsLimited to 1 Spear of Shojin.Recipe +  +  700Cost 3100Sell 2170ID2281Menu Physical"
+  },
+  {
+    "id": "Staff of Flowing Waters",
+    "nomeEn": "Staff of Flowing Waters",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Staff of Flowing Waters ✎Stats+50 ability power+10 ability haste+8% heal and shield power+50% base mana regenerationPassiveUnique – Rapids:  Healing or  shielding another allied champion grants both of you 15 ability haste and 40 ability power for 6 seconds.LimitationsLimited to 1 Staff of Flowing Waters.Recipe +  +  800Cost 2400Sell 1680ID2160Menu Support"
+  },
+  {
+    "id": "Statikk Shiv",
+    "nomeEn": "Statikk Shiv",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Statikk Shiv ✎Stats+40 attack damage+40 ability power+30% attack speed+4% movement speedPassiveUnique – Electroshock: basic attacks grant 7 extra  Energized stacks.Unique – Electrospark: Your movement and basic attacks will generate stacks of Energy, stacking up to 100. At maximum stacks, your next basic attack will consume them all to fire a chain of lightning to 4 / 5 / 6 / 7 (based on level) targets, dealing 60 bonus magic damage (increased to 90 bonus magic damage against minions and monsters) and applying  on-hit effects to secondary bounce targets.LimitationsLimited to 1 Statikk Shiv.Recipe +  +  +  350Cost 2900Sell 2030ID2240Menu Physical Magical"
+  },
+  {
+    "id": "Sterak's Gage",
+    "nomeEn": "Sterak's Gage",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Sterak's Gage ✎Stats+400 health+20% tenacityPassiveUnique – Heavy Handed: Gain bonus attack damage equal to 50% base AD.Unique – Lifeline: If you would take damage that would reduce you below 35% maximum health, you first gain a  shield equal to 75% bonus health decaying over 5 seconds (70 second cooldown).Unique – Sterak's Fury: Triggering Lifeline will increase size and empowers you for 8 seconds.LimitationsLimited to 1 Lifeline item.Recipe +  +  500Cost 3200Sell 2240ID2350Menu Defense"
+  },
+  {
+    "id": "Stormrazor",
+    "nomeEn": "Stormrazor",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Stormrazor ✎Stats+50 attack damage+20% attack speed+25% critical strike chancePassiveUnique – Bolt: Your movement and basic attacks will generate stacks of Energy, stacking up to 100.At maximum Energy stacks, your next basic attack will consume them all to deal  100 bonus magic damage and grant you 35% bonus move speed for 1.5 seconds.LimitationsLimited to 1 Stormrazor.Recipe +  +  +  200Cost 3000Sell 2100ID2288Menu Physical"
+  },
+  {
+    "id": "Stormsurge",
+    "nomeEn": "Stormsurge",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Stormsurge ✎Stats+90 ability power+15 magic penetration+5% movement speedPassiveUnique – Stormraider: Dealing damage to an enemy champion equal to 25% of their maximum health within 2.5 seconds will inflict them with Squall and grant you 25% bonus move speed for 2.5 seconds (25 (starts on application) second cooldown).Unique – Squall: After 2 seconds of having applied Squall, strike the target with lightning, dealing 125 (+ 10% AP) magic damage to them. If the target dies before being struck, they emit an electric field instantly that shocks nearby enemy champions, dealing the same damage and granting you  25.LimitationsLimited to 1 Stormsurge.Recipe +  +  750Cost 2800Sell 1960ID2701Menu Magical"
+  },
+  {
+    "id": "Stridebreaker",
+    "nomeEn": "Stridebreaker",
+    "precoTotal": 3100,
+    "status": [],
+    "passivaEn": "Stridebreaker ✎Stats+40 attack damage+25% attack speed+400 healthActiveUnique – Breaking Shockwave:  Dash in the target direction (200-range), dealing 100% AD physical damage and  slowing nearby enemies by 40% for 3 seconds (25 second cooldown; 400 range).PassiveUnique – Stride: Gain  20 bonus movement speed for 2 seconds when you deal physical damage.LimitationsLimited to 1 Active item.Recipe +  +  +  500Cost 3100Sell 2170ID2293Menu Physical"
+  },
+  {
+    "id": "Sundered Sky",
+    "nomeEn": "Sundered Sky",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Sundered Sky ✎Stats+40 attack damage+15 ability haste+350 healthPassiveUnique – Lightshield Strike: Your next basic attack against a champion will  critically strike for 160% damage and  heal you equal to 125% base AD (+ 6% missing health) (6 (per target) second cooldown).LimitationsLimited to 1 Sundered Sky.Recipe +  +  500Cost 2900Sell 2030ID2287Menu Physical"
+  },
+  {
+    "id": "Sunfire Aegis",
+    "nomeEn": "Sunfire Aegis",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Sunfire Aegis ✎Stats+15 ability haste+40 armor+350 healthPassiveUnique – Immolate: While in combat, deal (+ 1.5% bonus health) magic damage per second to nearby enemies, increased to 130% against  monsters, and 175% – 250% (based on level) against  minions (325 range).LimitationsLimited to 1 Immolate item.Recipe +  +  800Cost 2900Sell 2030ID2341Menu Defense"
+  },
+  {
+    "id": "Terminus",
+    "nomeEn": "Terminus",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Terminus ✎Stats+35 attack damage+35% attack speedPassiveUnique – Shadow: Basic attack deal 30 bonus magic damage  on-hit.Unique – Juxtaposition: Basic attacks  on-hit against champions alternate between Light and Dark hits, each granting a bonus for 5 seconds that stacks up to 3 times.Light hits grant 5 – 8 (based on level) bonus armor and bonus magic resist while Dark hits grant 10% armor penetration and magic penetration, for a total of 15 – 24 (based on level) bonus resistances and 30% penetration at maximum stacks of each.LimitationsLimited to 1 Anti-armor item.Limited to 1 Anti-magic Resist item.Recipe +  +  900Cost 3000Sell 2100ID2285Menu Physical"
+  },
+  {
+    "id": "The Collector",
+    "nomeEn": "The Collector",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "The Collector ✎Stats+50 attack damage+10 armor penetration+25% critical strike chancePassiveUnique – Death and Taxes: When you deal damage that would reduce a champion below 5% of their maximum health, you  execute them. Champion kills grant you an additional  25 and permanently increase the execution threshold by 0.1%.LimitationsLimited to 1 The Collector.Recipe +  +  700Cost 3000Sell 2100ID2280Menu Physical"
+  },
+  {
+    "id": "Thornmail",
+    "nomeEn": "Thornmail",
+    "precoTotal": 2850,
+    "status": [],
+    "passivaEn": "Thornmail ✎Stats+75 armor+200 healthPassiveUnique – Thorns: When struck by a basic attack  on-hit, deal 20 (+ 6% bonus armor) (+ 1% bonus health) magic damage to the attacker.Unique – Entwine: When struck by an enemy champion's basic attack, or dealing any damage to them, you inflict them with  50% Grievous Wounds for 3 seconds.LimitationsLimited to 1 Thorns item.Recipe +  +  950Cost 2850Sell 1995ID2348Menu Defense"
+  },
+  {
+    "id": "Titanic Hydra",
+    "nomeEn": "Titanic Hydra",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Titanic Hydra ✎Stats+40 attack damage+450 healthPassiveUnique – Cleave: Your next basic attack  on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health), and 80 (+ 10% bonus health) physical damage to other enemies in a 550-range cone in the direction of the primary target.  Ranged users deal 75% damage (1.75 second cooldown).LimitationsLimited to 1 Titanic Hydra.Recipe +  +  +  500Cost 3000Sell 2100ID2367Menu Defense Physical"
+  },
+  {
+    "id": "Trinity Force",
+    "nomeEn": "Trinity Force",
+    "precoTotal": 3333,
+    "status": [],
+    "passivaEn": "Trinity Force ✎Stats+36 attack damage+15 ability haste+35% attack speed+333 healthPassiveUnique – Spellblade: After using an ability, your next basic attack within 10 seconds deals bonus physical damage  on-hit equal to 200% base AD (1.5 (post-effect) second cooldown).The damage is reduced to 50% against structures.Unique – Valor: Basic attacks  on-hit grant ( 20 /  10) bonus move speed for 2 seconds.LimitationsLimited to 1 Spellblade item.Recipe +  +  +  333Cost 3333Sell 2333.1ID2244Menu Physical"
+  },
+  {
+    "id": "Unending Despair",
+    "nomeEn": "Unending Despair",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Unending Despair ✎Stats+45 armor+45 magic resistance+200 healthPassiveUnique – Anguish: Every 4 seconds in champion combat, you sap nearby enemy champions, dealing magic damage equal to 3% of your bonus health and  healing for 250% of the post-mitigation damage dealt.LimitationsLimited to 1 Unending Despair.Recipe +  +  +  700Cost 3000Sell 2100ID2803Menu Defense"
+  },
+  {
+    "id": "Void Staff",
+    "nomeEn": "Void Staff",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Void Staff ✎Stats+95 ability power+40% magic penetrationLimitationsLimited to 1 Anti-magic resist item.Recipe +  +  600Cost 3000Sell 2100ID2144Menu Magical"
+  },
+  {
+    "id": "Warmog's Armor",
+    "nomeEn": "Warmog's Armor",
+    "precoTotal": 2850,
+    "status": [],
+    "passivaEn": "Warmog's Armor ✎Stats+20 ability haste+700 health+100% base health regenerationPassiveUnique: Grants Warmog's Heart if you have at least 1250 bonus health.Unique – Warmog's Heart: After 5 seconds without taking damage, you  regenerate 3.5% maximum health every second.Unique – Blessed: Incoming  healing,  shielding,  health regeneration, and drain effects are increased by 30%.LimitationsLimited to 1 Warmog's Armor.Recipe +  +  850Cost 2850Sell 1995ID2344Menu Defense"
+  },
+  {
+    "id": "Whispering Circlet",
+    "nomeEn": "Whispering Circlet",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Whispering Circlet ✎Stats+6% heal and shield power+200 health+500 mana+50% base mana regenerationPassiveUnique – Harmony: Grants heal and shield power equal to 0.25% maximum mana.  Refunds 25% of mana spent.Unique – Mana Charge: Generates a charge every 3.3 seconds, up to 3 charges. Each mana expenditure consumes a charge and grants +14 mana, stacking up to 700 mana.Transforms into  Diadem of Songs at 700 bonus mana.LimitationsLimited to 1 Tear of the Goddess item.Recipe +  +  +  800Cost 2400Sell 1680ID2118Builds into Diadem of SongsMenu Magic Support"
+  },
+  {
+    "id": "Winter's Approach",
+    "nomeEn": "Winter's Approach",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Winter's Approach ✎Stats+15 ability haste+500 health+500 manaPassiveUnique – Awe: Grants bonus health equal to 15% maximum mana. Refunds 15% of mana spent.Unique – Mana Charge: Generates a charge every 3.3 seconds, stacking up to 3 charges. Each basic attack  on-hit, mana expenditure, or taking damage from  champions, epic  monsters, or  turrets consumes a charge and grants +30 max mana, stacking up to 700 mana.Transforms into  Fimbulwinter at +700 mana.LimitationsLimited to 1 Tear of the Goddess item.Recipe +  +  +  200Cost 2600Sell 1820ID2355Builds into FimbulwinterMenu Defense"
+  },
+  {
+    "id": "Wit's End",
+    "nomeEn": "Wit's End",
+    "precoTotal": 2800,
+    "status": [],
+    "passivaEn": "Wit's End ✎Stats+45 magic resistance+50% attack speed+20% tenacityPassiveUnique – At Wit's End: Your basic attacks deal 40 bonus magic damage  on-hit.LimitationsLimited to 1 Wit's End.Recipe +  +  +  600Cost 2800Sell 1960ID2266Menu Physical"
+  },
+  {
+    "id": "Yordle Trap",
+    "nomeEn": "Yordle Trap",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Yordle Trap ✎Stats+15 ability haste+20 armor+20 magic resistance+200 healthPassiveUnique – Catcher: Upon  slowing or  immobilizing an enemy  champion, you become empowered for ( 8 /  4) seconds, gaining  20 bonus move speed. While empowered, you and nearby allied champions gain ( 30% /  20%) attack speed. If an enemy  champion dies while empowered, you gain  20 bonus gold.LimitationsLimited to 1 Yordle Trap.Recipe +  +  +  400Cost 2400Sell 1680ID2374Menu Defense Support"
+  },
+  {
+    "id": "Youmuu's Ghostblade",
+    "nomeEn": "Youmuu's Ghostblade",
+    "precoTotal": 2900,
+    "status": [],
+    "passivaEn": "Youmuu's Ghostblade ✎Stats+55 attack damage+15 ability haste+15 armor penetration+4% movement speedPassiveUnique – Momentum: Gain ( 30 /  20) movement speed out of combat.LimitationsLimited to 1 Momentum item.Recipe +  +  700Cost 2900Sell 2030ID2255Menu Physical"
+  },
+  {
+    "id": "Yun Tal Wildarrows",
+    "nomeEn": "Yun Tal Wildarrows",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Yun Tal Wildarrows ✎Stats+55 attack damage+35% attack speed+0% critical strike chancePassiveUnique – Practice Makes Lethal: Basic attacks on-attack grant ( 0.4% /  0.2%) critical strike chance permanently, stacking up to ( 63 /  125) times (capped at 25% critical strike chance).Unique – Flurry: Launching a basic attack against an enemy champion grants you 35% bonus attack speed for 6 seconds (25 second cooldown, reduced by 1 second  on-hit and 2 seconds if the attack  critically strikes).LimitationsLimited to 1 Yun Tal Wildarrows.Recipe +  +  700Cost 3000Sell 2100ID2238Menu Physical"
+  },
+  {
+    "id": "Zeke's Convergence",
+    "nomeEn": "Zeke's Convergence",
+    "precoTotal": 2400,
+    "status": [],
+    "passivaEn": "Zeke's Convergence ✎Stats+10 ability haste+25 armor+25 magic resistance+300 healthPassiveUnique – Converge: +10 Ultimate hasteUnique – Frostfire Tempest: Casting your ultimate ability will create an aura around you that lasts for 5s. if an enemy is within its range of  350 units, the aura will summon a storm that damage nearby enemies within, dealing 150 magic damage every 0.5 seconds over 5 seconds and  slowing them by 30% (30 (on-cast) second cooldown).LimitationsLimited to 1 Zeke's Convergence.Recipe +  +  +  400Cost 2400Sell 1680ID2372Menu Defense Support"
+  },
+  {
+    "id": "Zhonya's Hourglass",
+    "nomeEn": "Zhonya's Hourglass",
+    "precoTotal": 3300,
+    "status": [],
+    "passivaEn": "Zhonya's Hourglass ✎Stats+110 ability power+40 armorActiveUnique – Stasis: Enter  stasis for 2.5 seconds (90 second cooldown).Stasis: The target becomes  invulnerable and  untargetable while losing control of their movement, attacks, abilities, items, and spells.LimitationsLimited to 1 Active item.Recipe +  +  500Cost 3300Sell 2310ID2386Menu Defense Magical"
+  },
+  {
+    "id": "Control Ward",
+    "nomeEn": "Control Ward",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "Control Ward ✎ActivePlace a visible  Control Ward at the target location, which grants  sight over the surrounding 900-range and  reveals enemy  wards,  stealthed traps, and  camouflaged  champions (100 second cooldown; 500 range).PassiveUnique: After 11:00 elapse, the active cooldown is reduced by 10 seconds.LimitationsSwitching to another trinket will transfer the remaining cooldown. A player may have only 1 Control Ward deployed at once. A player may have only 2 Stealth Wards deployed at once.RecipeCost 0Sell 0ID"
+  },
+  {
+    "id": "Sweeping Lens",
+    "nomeEn": "Sweeping Lens",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "Sweeping Lens ✎ActiveScan your surroundings for 10 seconds, granting  obscured vision of enemy units within that are not  visible (75 second cooldown; 600 range).Stealthed  wards and  traps are  revealed. Stealthed wards are also  disabled, lingering for 2 seconds after no longer being revealed.LimitationsSwitching to another trinket will transfer the remaining cooldown.RecipeCost 0Sell 0ID"
+  },
+  {
+    "id": "Warding Totem",
+    "nomeEn": "Warding Totem",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "Warding Totem ✎ActivePlace an invisible ward that grants  sight of its surroundings for 90 seconds (1 second cooldown; 120 seconds recharge time; 2 charges; 500 range).Quick-casting prioritizes placing wards in  brush you are within range of or walking towards.PassiveUnique: After 11:00 elapse, the recharge time is reduced by 10 seconds.LimitationsSwitching to another trinket will transfer the remaining cooldown. A player may have only 2 Stealth Wards deployed at once.RecipeCost 0Sell 0ID"
+  },
+  {
+    "id": "Armorcrusher Boots",
+    "nomeEn": "Armorcrusher Boots",
+    "precoTotal": 2200,
+    "status": [],
+    "passivaEn": "Armorcrusher Boots ✎Stats+20 ability power+6% armor penetration+10 armor penetration+45 movement speedPassiveUnique – Cloudwalker: Gain 20 bonus movement speed out of combat.LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2200Sell 1540ID2418Menu Boots"
+  },
+  {
+    "id": "Armored Advance",
+    "nomeEn": "Armored Advance",
+    "precoTotal": 2200,
+    "status": [],
+    "passivaEn": "Armored Advance ✎Stats+35 armor+150 health+45 movement speedPassiveUnique – Block: Reduces damage from champion attacks by 10%Unique – Noxian Endurance: Taking physical damage from champions grants you a  shield that absorbs 20 – 140 (based on level) (+ 5% maximum health) physical damage for 5 seconds (12 second cooldown).LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2200Sell 1540ID2414Menu Boots"
+  },
+  {
+    "id": "Berserker's Greaves",
+    "nomeEn": "Berserker's Greaves",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Berserker's Greaves ✎Stats+35% attack speed+45 movement speedPassiveUnique – Blessed Blade: Basic attacks  heal for 10  on-hit.LimitationsLimited to 1 Boots item.Recipe +  +  400Cost 1200Sell 840ID2403Builds into Gunmetal GreavesMenu Boots"
+  },
+  {
+    "id": "Boots of Dynamism",
+    "nomeEn": "Boots of Dynamism",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Boots of Dynamism ✎Stats+15 attack damage+10 armor penetration+45 movement speedLimitationsLimited to 1 Boots item.Recipe +  800Cost 1200Sell 840ID2410Builds into Armorcrusher BootsMenu Boots"
+  },
+  {
+    "id": "Boots of Mana",
+    "nomeEn": "Boots of Mana",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Boots of Mana ✎Stats+25 ability power+8 magic penetration+75% base mana regeneration+45 movement speedPassiveUnique – Big Bully: Your attacks and abilities deal 18 bonus true damage against minions.Unique – Equilibrium: Gain +50% base health regeneration if you do not use  mana.LimitationsLimited to 1 Boots item.Recipe +  +  300Cost 1200Sell 840ID2409Builds into Spellslinger's ShoesMenu Boots"
+  },
+  {
+    "id": "Boots of Speed",
+    "nomeEn": "Boots of Speed",
+    "precoTotal": 400,
+    "status": [],
+    "passivaEn": "Boots of Speed ✎Stats+25 movement speedLimitationsLimited to 1 Boots item.RecipeCost 400Sell 280ID2601Builds into Berserker's Greaves Boots of Dynamism Boots of Mana Gluttonous Greaves Ionian Boots of Lucidity Mercury's Treads Plated SteelcapsMenu Boots"
+  },
+  {
+    "id": "Chainlaced Crushers",
+    "nomeEn": "Chainlaced Crushers",
+    "precoTotal": 2200,
+    "status": [],
+    "passivaEn": "Chainlaced Crushers ✎Stats+35 magic resistance+150 health+45 movement speed+30% tenacityPassiveUnique – Noxian Persistance: Taking magic damage from champions grants you a  shield that absorbs 20 – 140 (based on level) (+ 5% maximum health) magic damage for 5 seconds (12 second cooldown).LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2200Sell 1540ID2413Menu Boots"
+  },
+  {
+    "id": "Crimson Lucidity",
+    "nomeEn": "Crimson Lucidity",
+    "precoTotal": 2000,
+    "status": [],
+    "passivaEn": "Crimson Lucidity ✎Stats+25 ability haste+75% base mana regeneration+45 movement speedPassiveUnique – Summoned: Reduces spell cooldowns by 20%.Unique – Noxian Haste:  Healing,  shielding or buffing an ally, damaging abilities against champions, and using summoner spells grants you ( 10% /  8%) bonus movement speed for 4 seconds. This can be triggered from the same cast instance only once every 4 seconds.LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2000Sell 1400ID2415Menu Boots"
+  },
+  {
+    "id": "Gluttonous Greaves",
+    "nomeEn": "Gluttonous Greaves",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Gluttonous Greaves ✎Stats+45 movement speedPassiveUnique – Balance of Power: +12 attack damage or +20 ability power.Unique – Conversion: +5% omnivamp.champion takedowns grant 0.5% omnivamp up to 5%.LimitationsLimited to 1 Boots item.Recipe +  600Cost 1000Sell 700ID2408Builds into Immortal TreadsMenu Boots"
+  },
+  {
+    "id": "Gunmetal Greaves",
+    "nomeEn": "Gunmetal Greaves",
+    "precoTotal": 2200,
+    "status": [],
+    "passivaEn": "Gunmetal Greaves ✎Stats+5% life steal+50% attack speed+45 movement speedPassiveUnique – Noxian Gait: Basic attacks against enemy  champions grant a decaying ( 10% /  8%) bonus movement speed over 2 seconds.Unique – Blessed Blade: Basic attacks  heal for 12  on-hit.LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2200Sell 1540ID2412Menu Boots"
+  },
+  {
+    "id": "Immortal Treads",
+    "nomeEn": "Immortal Treads",
+    "precoTotal": 2000,
+    "status": [],
+    "passivaEn": "Immortal Treads ✎Stats+45 movement speedPassiveUnique – Balance of Power: +12 attack damage or +20 ability power.Unique – Conversion: +5% omnivamp.champion takedowns grant 0.5% omnivamp up to 5%.Unique – Now and Forever: While above 50% of your maximum health, you deal 5% increased damage. While below 50% of your maximum health, you gain 12% increased  healing and  shielding.LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2000Sell 1400ID2416Menu Boots"
+  },
+  {
+    "id": "Ionian Boots of Lucidity",
+    "nomeEn": "Ionian Boots of Lucidity",
+    "precoTotal": 1000,
+    "status": [],
+    "passivaEn": "Ionian Boots of Lucidity ✎Stats+15 ability haste+50% base mana regeneration+45 movement speedPassiveUnique – Summoned: Reduces spell cooldowns by 15%.LimitationsLimited to 1 Boots item.Recipe +  +  300Cost 1000Sell 700ID2407Builds into Crimson LucidityMenu Boots"
+  },
+  {
+    "id": "Mercury's Treads",
+    "nomeEn": "Mercury's Treads",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Mercury's Treads ✎Stats+25 magic resistance+150 health+45 movement speed+30% tenacityLimitationsLimited to 1 Boots item.Recipe +  +  300Cost 1200Sell 840ID2405Builds into Chainlaced CrushersMenu Boots"
+  },
+  {
+    "id": "Plated Steelcaps",
+    "nomeEn": "Plated Steelcaps",
+    "precoTotal": 1200,
+    "status": [],
+    "passivaEn": "Plated Steelcaps ✎Stats+20 armor+150 health+50% base health regeneration+45 movement speedPassiveUnique – Block: Reduces damage from champion attacks by 10%LimitationsLimited to 1 Boots item.Recipe +  +  300Cost 1200Sell 840ID2406Builds into Armored AdvanceMenu Boots"
+  },
+  {
+    "id": "Spellslinger's Shoes",
+    "nomeEn": "Spellslinger's Shoes",
+    "precoTotal": 2200,
+    "status": [],
+    "passivaEn": "Spellslinger's Shoes ✎Stats+35 ability power+8% magic penetration+18 magic penetration+100% base mana regeneration+45 movement speedPassiveUnique – Big Bully: Your attacks and abilities deal 18 bonus true damage against minions.Unique – Equilibrium: Gain +50% base health regeneration if you do not use  mana.LimitationsLimited to 1 Boots item.Recipe +  1000Cost 2200Sell 1540ID2417Menu Boots"
+  },
+  {
+    "id": "Actualizer",
+    "nomeEn": "Actualizer",
+    "precoTotal": 100,
+    "status": [],
+    "passivaEn": "Actualizer ✎Stats+80 ability power+10 ability haste+400 manaActiveUnique – Realm of Heavenly Emperor: For 8 seconds, your spells cost 100% more mana; you gain 15% (+0.3% per 100 bonus mana) increased ability damage,  healing, and  shielding; and your basic ability cooldowns progress 30% faster (60 second cooldown).LimitationsLimited to 1 Active item.Recipe +  +  1000Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Atma's Reckoning",
+    "nomeEn": "Atma's Reckoning",
+    "precoTotal": 2600,
+    "status": [],
+    "passivaEn": "Atma's Reckoning ✎Stats+25% critical strike chance+500 healthPassiveUnique – Big Hands: Gain  0% – 30% (based on bonus health) critical strike chance.LimitationsLimited to 1 Atma's Reckoning.Recipe +  +  +  600Cost 2600Sell 1820ID0Menu Physical"
+  },
+  {
+    "id": "Awakened Soulstealer",
+    "nomeEn": "Awakened Soulstealer",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Awakened Soulstealer ✎Stats+80 ability power+20 ability haste+150 healthPassiveUnique – Wandering Soul: Scoring a champion  takedown within 3 seconds of damaging them will  reduce your abilities' remaining cooldowns by 25%. You also gain  10% of their base move speed and  50% of their ability haste until they respawn. This ability haste can stack.LimitationsLimited to 1 Awakened Soulstealer.Recipe +  +  +  1000Cost 3000Sell 2100ID2178Menu Magical"
+  },
+  {
+    "id": "Axiom Arc",
+    "nomeEn": "Axiom Arc",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Axiom Arc ✎Stats+55 attack damage+20 ability haste+18 armor penetrationPassiveUnique – Flux: Scoring a champion  takedown within 3 seconds of damaging them refunds 15% (+ 2% per 10 Armor Pen) of your ultimate ability's total cooldown.LimitationsLimited to 1 Axiom Arc.Recipe +  +  1000Cost 3200Sell 2240ID0Menu Physical"
+  },
+  {
+    "id": "Dawncore",
+    "nomeEn": "Dawncore",
+    "precoTotal": 2700,
+    "status": [],
+    "passivaEn": "Dawncore ✎Stats+60 ability power+15 ability haste+400 manaPassiveUnique – First Light: Gain 0.7% heal and shield power and 1 ability power per 100 maximum mana.LimitationsLimited to 1 Dawncore.Recipe +  +  300Cost 2700Sell 1890ID0Menu Support Magical"
+  },
+  {
+    "id": "Edge of Durand",
+    "nomeEn": "Edge of Durand",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Edge of Durand ✎Stats+25 attack damage+25% attack speed+25% critical strike chancePassiveUnique – Barrier Break: Your damaging attacks and abilities deal 15 (+ 40% AD) bonus physical damage against  shielded enemy champions; this damage is affected by critical strike modifiers. You also gain a  shield equal to 50% of the damage dealt lasting 3 seconds.LimitationsLimited to 1 Edge of Durand.Recipe +  1700Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Endless Hunger",
+    "nomeEn": "Endless Hunger",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Endless Hunger ✎Stats+65 attack damage+8% omnivamp+20% tenacityPassiveUnique – Famine: Gain 5 (+20% bonus AD) ability haste.Unique – Feast: Scoring a  takedown against an enemy champion within 3 seconds of damaging them grants you 15% omnivamp for 8 seconds.LimitationsLimited to 1 Endless Hunger.Recipe +  +  500Cost 3200Sell 2240ID0Menu Physical"
+  },
+  {
+    "id": "Gambler's Blade",
+    "nomeEn": "Gambler's Blade",
+    "precoTotal": 1700,
+    "status": [],
+    "passivaEn": "Gambler's Blade ✎Stats+10 ability haste+20 movement speedPassiveUnique – Money in the Bank: Attacks and abilities that hit an enemy will generate 2 – 50 (based on level) stacks. This effect can only trigger once every 6 seconds. When you kill an enemy champion, you consume all stacks to generate an equal amount of  gold. You lose 80% stacks upon death.LimitationsLimited to 1 Gambler's Blade.RecipeCost 1700Sell 1190ID0Menu Physical Magical"
+  },
+  {
+    "id": "Hellfire Hatchet",
+    "nomeEn": "Hellfire Hatchet",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Hellfire Hatchet ✎Stats+55 attack damage+15 ability hastePassiveUnique – Singe: +15% armor penetration.Unique – Char: Your damaging abilities and attacks heal you equal to 1.5% target's current Health and inflict a stack of Burn to them, dealing physical damage equal to 1% (+ 0.4% per 100 bonus Attack Damage) (+ 6% per 100 armor penetration) target's maximum health over 2s.LimitationsLimited to 1 Hellfire Hatchet.Recipe +  +  800Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Hubris",
+    "nomeEn": "Hubris",
+    "precoTotal": 3888,
+    "status": [],
+    "passivaEn": "Hubris ✎Stats+65 attack damage+15 ability haste+18 armor penetrationPassiveUnique – Eminence: Scoring a champion  takedown within 3 seconds of damaging them will generate a permanent stack and grants you 10 (+ 2 per stack) bonus attack damage for 70 seconds.LimitationsLimited to 1 Hubris.Recipe +  +  +  688Cost 3888Sell 2721.6ID0Menu Physical"
+  },
+  {
+    "id": "Mogul's Mail",
+    "nomeEn": "Mogul's Mail",
+    "precoTotal": 2500,
+    "status": [],
+    "passivaEn": "Mogul's Mail ✎Stats+40 armor+400 health+100% base health regenerationPassiveUnique – Deposit: Store 3 – 8 (based on health lost per hit)  gold when taking damage from enemy  champions or  turrets (1 second cooldown).Unique – Withdraw: After being out-of-combat for 5 seconds, gain 500% of the  gold Stored from Deposit.Unique – Dividends: Gain maximum health equal to 120% of the total  gold gained from Withdraw.LimitationsLimited to 1 Mogul's Mail.Recipe +  +  600Cost 2500Sell 1750ID0Menu Physical"
+  },
+  {
+    "id": "Perplexity",
+    "nomeEn": "Perplexity",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Perplexity ✎Stats+85 ability powerPassiveUnique – Haste: +5% move speed.Unique – Giant Slayer: You deal 0% – 30% (based on target's bonus health) increased damage against champions.LimitationsLimited to 1 Perplexity.Recipe +  +  1250Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Profane Hydra",
+    "nomeEn": "Profane Hydra",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Profane Hydra ✎Stats+55 attack damage+10 ability haste+18 armor penetrationPassiveUnique – Spectral Ring: Basic attacks deal %40 AD physcial damage as splash damage to nearby enemies.Unique – Heretical Cleave: Deal an additional %120 AD physical damage as splash damage to nearby enemies (8 second cooldown).Empowered attacks ignore this passive cooldown.LimitationsLimited to 1 Profane Hydra.Recipe +  +  800Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Psychic Projector",
+    "nomeEn": "Psychic Projector",
+    "precoTotal": 3200,
+    "status": [],
+    "passivaEn": "Psychic Projector ✎Stats+70 ability power+15 ability haste+300 healthPassiveUnique – Conversion: Gain ability power equal to 3.5% bonus health, up to 400.Unique – Projection: When you have at least 950 bonus health, gain  bonus armor equal to 20% AP, and  bonus magic resist equal to 10% AP, stacking up to 80 AR and 40 MR.LimitationsLimited to 1 Psychic Projector.Recipe +  +  800Cost 3200Sell 2240ID2177Menu Defense Magical"
+  },
+  {
+    "id": "Rite of Ruin",
+    "nomeEn": "Rite of Ruin",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Rite of Ruin ✎Stats+60 ability power+20 ability haste+25% critical strike chancePassiveUnique – Wrath and Ruin: Casting an ability grants  2.5% critical strike chance for 6 seconds, stacking up to 8 times for a maximum of  20%.Unique – Salvage the Wreckage: Casting an ability has a 0% – 100% (based on critical strike chance) chance to grant you or your ally a  shield for 3 seconds that absorbs 30 (+ 50% AP) damage.LimitationsLimited to 1 Rite of Ruin.Recipe +  +  +  700Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Soul Weep",
+    "nomeEn": "Soul Weep",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Soul Weep ✎Stats+40 attack damage+25% attack speed+25% critical strike chancePassiveUnique – Soulshatter Shot: Your basic attacks against enemy champions have a 25% chance to convert 45% – 75% (based on critical rate) damage into true damage.Unique – Dignity: While out-of-combat, your first basic attack against an enemy champion gains  100% bonus attack speed.LimitationsLimited to 1 Soul Weep.Recipe +  +  500Cost 3000Sell 2100ID2904Menu Physical"
+  },
+  {
+    "id": "Spectral Cutlass",
+    "nomeEn": "Spectral Cutlass",
+    "precoTotal": 3000,
+    "status": [],
+    "passivaEn": "Spectral Cutlass ✎Stats+55 attack damage+20 armor penetrationActiveUnique – Soul Anchor:  Mark your current location and  Dash forward. After 4 seconds, you automatically  Blink to the marked location after a 0.5-second delay. Soul Anchor may be recast within its duration to manually blink to the marked location after the same delay (45 second cooldown).LimitationsLimited to 1 Active item.Recipe +  +  +  1000Cost 3000Sell 2100ID0Menu Physical"
+  },
+  {
+    "id": "Adaptive Helm",
+    "nomeEn": "Adaptive Helm",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V2.2."
+  },
+  {
+    "id": "Amaranth's Twinguard (Ruin)",
+    "nomeEn": "Amaranth's Twinguard (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Ancient Coin",
+    "nomeEn": "Ancient Coin",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Athene's Unholy Grail",
+    "nomeEn": "Athene's Unholy Grail",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.4."
+  },
+  {
+    "id": "Bandle Fantasy",
+    "nomeEn": "Bandle Fantasy",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Blade of the Ruined King (Ruin)",
+    "nomeEn": "Blade of the Ruined King (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Boots of Furor",
+    "nomeEn": "Boots of Furor",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V4.3."
+  },
+  {
+    "id": "Boots of Swiftness",
+    "nomeEn": "Boots of Swiftness",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.3."
+  },
+  {
+    "id": "Cloak of Agility",
+    "nomeEn": "Cloak of Agility",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Crown of the Shattered Queen",
+    "nomeEn": "Crown of the Shattered Queen",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Crystalline Reflector",
+    "nomeEn": "Crystalline Reflector",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Dawnshroud (Light)",
+    "nomeEn": "Dawnshroud (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Dream Maker",
+    "nomeEn": "Dream Maker",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Frozen Mallet",
+    "nomeEn": "Frozen Mallet",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V2.4."
+  },
+  {
+    "id": "Glorious Enchant",
+    "nomeEn": "Glorious Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Harmonic Echo (Light)",
+    "nomeEn": "Harmonic Echo (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Harrowing Crescent",
+    "nomeEn": "Harrowing Crescent",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V4.3."
+  },
+  {
+    "id": "Hextech Black Cleaver",
+    "nomeEn": "Hextech Black Cleaver",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.0."
+  },
+  {
+    "id": "Hextech GLP-800",
+    "nomeEn": "Hextech GLP-800",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.3."
+  },
+  {
+    "id": "Hextech Gunblade",
+    "nomeEn": "Hextech Gunblade",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.4."
+  },
+  {
+    "id": "Hextech Megadrive",
+    "nomeEn": "Hextech Megadrive",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.4."
+  },
+  {
+    "id": "Hextech Revolver",
+    "nomeEn": "Hextech Revolver",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.4."
+  },
+  {
+    "id": "Hextech Soulstealer",
+    "nomeEn": "Hextech Soulstealer",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.0."
+  },
+  {
+    "id": "Hextech Stormrazor",
+    "nomeEn": "Hextech Stormrazor",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.0."
+  },
+  {
+    "id": "Hextech Zeke's Convergence",
+    "nomeEn": "Hextech Zeke's Convergence",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.0."
+  },
+  {
+    "id": "Horizon Focus (Light)",
+    "nomeEn": "Horizon Focus (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Infinity Edge (Ruin)",
+    "nomeEn": "Infinity Edge (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Infinity Orb (Light)",
+    "nomeEn": "Infinity Orb (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Ixtali Seedjar",
+    "nomeEn": "Ixtali Seedjar",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "Ixtali Seedjar✎Path SorcerySlot4DescriptionPassive: When you or an ally hit a nearby plant, it drops a seed that you automatically collect, replacing your trinket for 60 seconds. Deploying the seed will grow the plant over 1 second and automatically destroy it, after which you cannot collect the same seed type for 30 seconds.This rune will activate after 02:00 elapse.Range 150 •  250 •  500"
+  },
+  {
+    "id": "Locket Enchant",
+    "nomeEn": "Locket Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Magnetic Blaster",
+    "nomeEn": "Magnetic Blaster",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Magnetron Enchant",
+    "nomeEn": "Magnetron Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.3."
+  },
+  {
+    "id": "Meteor Enchant",
+    "nomeEn": "Meteor Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.3."
+  },
+  {
+    "id": "Nashor's Talon",
+    "nomeEn": "Nashor's Talon",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Ninja Tabi",
+    "nomeEn": "Ninja Tabi",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V2.2."
+  },
+  {
+    "id": "Prophet's Pendant",
+    "nomeEn": "Prophet's Pendant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Protect Enchant",
+    "nomeEn": "Protect Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V4.3."
+  },
+  {
+    "id": "Protector's Vow",
+    "nomeEn": "Protector's Vow",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.1."
+  },
+  {
+    "id": "Protobelt Enchant",
+    "nomeEn": "Protobelt Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Quicksilver Enchant",
+    "nomeEn": "Quicksilver Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Rabadon's Deathcap (Ruin)",
+    "nomeEn": "Rabadon's Deathcap (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Ravenous Hydra",
+    "nomeEn": "Ravenous Hydra",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.3."
+  },
+  {
+    "id": "Redeeming Enchant",
+    "nomeEn": "Redeeming Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2c."
+  },
+  {
+    "id": "Repulsor Enchant",
+    "nomeEn": "Repulsor Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.3."
+  },
+  {
+    "id": "Revitalizing Enchant",
+    "nomeEn": "Revitalizing Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.0."
+  },
+  {
+    "id": "Riftmaker (Light)",
+    "nomeEn": "Riftmaker (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Sapphire Crystal",
+    "nomeEn": "Sapphire Crystal",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Searing Crown",
+    "nomeEn": "Searing Crown",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch v7.3."
+  },
+  {
+    "id": "Shadows Enchant",
+    "nomeEn": "Shadows Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.3."
+  },
+  {
+    "id": "Shimmering Spark",
+    "nomeEn": "Shimmering Spark",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Solari Chargeblade",
+    "nomeEn": "Solari Chargeblade",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.2."
+  },
+  {
+    "id": "Soul Transfer",
+    "nomeEn": "Soul Transfer",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Spirit Visage",
+    "nomeEn": "Spirit Visage",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Stasis Enchant",
+    "nomeEn": "Stasis Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Sterak's Gage (Ruin)",
+    "nomeEn": "Sterak's Gage (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Stinger",
+    "nomeEn": "Stinger",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Stoneplate Enchant",
+    "nomeEn": "Stoneplate Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Sunfire Cape",
+    "nomeEn": "Sunfire Cape",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V2.2."
+  },
+  {
+    "id": "Surging Scales",
+    "nomeEn": "Surging Scales",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.3."
+  },
+  {
+    "id": "Talisman of Ascension",
+    "nomeEn": "Talisman of Ascension",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Targon's Buckler",
+    "nomeEn": "Targon's Buckler",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V4.3."
+  },
+  {
+    "id": "Teleport Enchant",
+    "nomeEn": "Teleport Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V6.2."
+  },
+  {
+    "id": "Umbral Glaive",
+    "nomeEn": "Umbral Glaive",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V3.4."
+  },
+  {
+    "id": "Veil Enchant",
+    "nomeEn": "Veil Enchant",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.2."
+  },
+  {
+    "id": "Warmog's Armor (Ruin)",
+    "nomeEn": "Warmog's Armor (Ruin)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  },
+  {
+    "id": "Yordle Duskblade of Draktharr",
+    "nomeEn": "Yordle Duskblade of Draktharr",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Harmonic Echo",
+    "nomeEn": "Yordle Harmonic Echo",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Infinity Orb",
+    "nomeEn": "Yordle Infinity Orb",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Liandry's Torment",
+    "nomeEn": "Yordle Liandry's Torment",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Redemption",
+    "nomeEn": "Yordle Redemption",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Runaan's Hurricane",
+    "nomeEn": "Yordle Runaan's Hurricane",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Serylda's Grudge",
+    "nomeEn": "Yordle Serylda's Grudge",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Yordle Sunfire Aegis",
+    "nomeEn": "Yordle Sunfire Aegis",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V7.0."
+  },
+  {
+    "id": "Youmuu's Ghostblade (Light)",
+    "nomeEn": "Youmuu's Ghostblade (Light)",
+    "precoTotal": 0,
+    "status": [],
+    "passivaEn": "This article or section may contain obsolete information, but exists here for historical purposes. This item has been removed on patch V5.2."
+  }
+]

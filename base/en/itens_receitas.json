@@ -1,0 +1,1357 @@
+{
+  "Amplifying Tome": {
+    "id": "Amplifying Tome",
+    "nomeEn": "Amplifying Tome",
+    "componentes": []
+  },
+  "Brawler's Gloves": {
+    "id": "Brawler's Gloves",
+    "nomeEn": "Brawler's Gloves",
+    "componentes": []
+  },
+  "Cloth Armor": {
+    "id": "Cloth Armor",
+    "nomeEn": "Cloth Armor",
+    "componentes": []
+  },
+  "Dagger": {
+    "id": "Dagger",
+    "nomeEn": "Dagger",
+    "componentes": []
+  },
+  "Long Sword": {
+    "id": "Long Sword",
+    "nomeEn": "Long Sword",
+    "componentes": []
+  },
+  "Null-Magic Mantle": {
+    "id": "Null-Magic Mantle",
+    "nomeEn": "Null-Magic Mantle",
+    "componentes": []
+  },
+  "Relic Shield": {
+    "id": "Relic Shield",
+    "nomeEn": "Relic Shield",
+    "componentes": []
+  },
+  "Ring of Revelation": {
+    "id": "Ring of Revelation",
+    "nomeEn": "Ring of Revelation",
+    "componentes": []
+  },
+  "Ruby Crystal": {
+    "id": "Ruby Crystal",
+    "nomeEn": "Ruby Crystal",
+    "componentes": []
+  },
+  "Spectral Sickle": {
+    "id": "Spectral Sickle",
+    "nomeEn": "Spectral Sickle",
+    "componentes": []
+  },
+  "Tear of the Goddess": {
+    "id": "Tear of the Goddess",
+    "nomeEn": "Tear of the Goddess",
+    "componentes": []
+  },
+  "Aether Wisp": {
+    "id": "Aether Wisp",
+    "nomeEn": "Aether Wisp",
+    "componentes": []
+  },
+  "B. F. Sword": {
+    "id": "B. F. Sword",
+    "nomeEn": "B. F. Sword",
+    "componentes": []
+  },
+  "Bami's Cinder": {
+    "id": "Bami's Cinder",
+    "nomeEn": "Bami's Cinder",
+    "componentes": []
+  },
+  "Bandleglass Mirror": {
+    "id": "Bandleglass Mirror",
+    "nomeEn": "Bandleglass Mirror",
+    "componentes": []
+  },
+  "Blasting Wand": {
+    "id": "Blasting Wand",
+    "nomeEn": "Blasting Wand",
+    "componentes": []
+  },
+  "Bramble Vest": {
+    "id": "Bramble Vest",
+    "nomeEn": "Bramble Vest",
+    "componentes": []
+  },
+  "Catalyst of Aeons": {
+    "id": "Catalyst of Aeons",
+    "nomeEn": "Catalyst of Aeons",
+    "componentes": []
+  },
+  "Caulfield's Warhammer": {
+    "id": "Caulfield's Warhammer",
+    "nomeEn": "Caulfield's Warhammer",
+    "componentes": []
+  },
+  "Chain Vest": {
+    "id": "Chain Vest",
+    "nomeEn": "Chain Vest",
+    "componentes": []
+  },
+  "Executioner's Calling": {
+    "id": "Executioner's Calling",
+    "nomeEn": "Executioner's Calling",
+    "componentes": []
+  },
+  "Fated Ashes": {
+    "id": "Fated Ashes",
+    "nomeEn": "Fated Ashes",
+    "componentes": []
+  },
+  "Fiendish Codex": {
+    "id": "Fiendish Codex",
+    "nomeEn": "Fiendish Codex",
+    "componentes": []
+  },
+  "Forbidden Idol": {
+    "id": "Forbidden Idol",
+    "nomeEn": "Forbidden Idol",
+    "componentes": []
+  },
+  "Giant's Belt": {
+    "id": "Giant's Belt",
+    "nomeEn": "Giant's Belt",
+    "componentes": []
+  },
+  "Glacial Shroud": {
+    "id": "Glacial Shroud",
+    "nomeEn": "Glacial Shroud",
+    "componentes": []
+  },
+  "Haunting Guise": {
+    "id": "Haunting Guise",
+    "nomeEn": "Haunting Guise",
+    "componentes": []
+  },
+  "Hearthbound Axe": {
+    "id": "Hearthbound Axe",
+    "nomeEn": "Hearthbound Axe",
+    "componentes": []
+  },
+  "Hexdrinker": {
+    "id": "Hexdrinker",
+    "nomeEn": "Hexdrinker",
+    "componentes": []
+  },
+  "Hextech Alternator": {
+    "id": "Hextech Alternator",
+    "nomeEn": "Hextech Alternator",
+    "componentes": []
+  },
+  "Jaurim's Fist": {
+    "id": "Jaurim's Fist",
+    "nomeEn": "Jaurim's Fist",
+    "componentes": []
+  },
+  "Kindlegem": {
+    "id": "Kindlegem",
+    "nomeEn": "Kindlegem",
+    "componentes": []
+  },
+  "Kircheis Shard": {
+    "id": "Kircheis Shard",
+    "nomeEn": "Kircheis Shard",
+    "componentes": []
+  },
+  "Last Whisper": {
+    "id": "Last Whisper",
+    "nomeEn": "Last Whisper",
+    "componentes": []
+  },
+  "Lost Chapter": {
+    "id": "Lost Chapter",
+    "nomeEn": "Lost Chapter",
+    "componentes": []
+  },
+  "Mejai's Soulstealer": {
+    "id": "Mejai's Soulstealer",
+    "nomeEn": "Mejai's Soulstealer",
+    "componentes": []
+  },
+  "Needlessly Large Rod": {
+    "id": "Needlessly Large Rod",
+    "nomeEn": "Needlessly Large Rod",
+    "componentes": []
+  },
+  "Negatron Cloak": {
+    "id": "Negatron Cloak",
+    "nomeEn": "Negatron Cloak",
+    "componentes": []
+  },
+  "Noonquiver": {
+    "id": "Noonquiver",
+    "nomeEn": "Noonquiver",
+    "componentes": []
+  },
+  "Oblivion Orb": {
+    "id": "Oblivion Orb",
+    "nomeEn": "Oblivion Orb",
+    "componentes": []
+  },
+  "Phage": {
+    "id": "Phage",
+    "nomeEn": "Phage",
+    "componentes": []
+  },
+  "Pickaxe": {
+    "id": "Pickaxe",
+    "nomeEn": "Pickaxe",
+    "componentes": []
+  },
+  "Quicksilver Sash": {
+    "id": "Quicksilver Sash",
+    "nomeEn": "Quicksilver Sash",
+    "componentes": []
+  },
+  "Recurve Bow": {
+    "id": "Recurve Bow",
+    "nomeEn": "Recurve Bow",
+    "componentes": []
+  },
+  "Seeker's Armguard": {
+    "id": "Seeker's Armguard",
+    "nomeEn": "Seeker's Armguard",
+    "componentes": []
+  },
+  "Serrated Dirk": {
+    "id": "Serrated Dirk",
+    "nomeEn": "Serrated Dirk",
+    "componentes": []
+  },
+  "Sheen": {
+    "id": "Sheen",
+    "nomeEn": "Sheen",
+    "componentes": []
+  },
+  "Spectre's Cowl": {
+    "id": "Spectre's Cowl",
+    "nomeEn": "Spectre's Cowl",
+    "componentes": []
+  },
+  "Vampiric Scepter": {
+    "id": "Vampiric Scepter",
+    "nomeEn": "Vampiric Scepter",
+    "componentes": []
+  },
+  "Verdant Barrier": {
+    "id": "Verdant Barrier",
+    "nomeEn": "Verdant Barrier",
+    "componentes": []
+  },
+  "Void Amethyst": {
+    "id": "Void Amethyst",
+    "nomeEn": "Void Amethyst",
+    "componentes": []
+  },
+  "Warden's Mail": {
+    "id": "Warden's Mail",
+    "nomeEn": "Warden's Mail",
+    "componentes": []
+  },
+  "Winged Moonplate": {
+    "id": "Winged Moonplate",
+    "nomeEn": "Winged Moonplate",
+    "componentes": []
+  },
+  "Zeal": {
+    "id": "Zeal",
+    "nomeEn": "Zeal",
+    "componentes": []
+  },
+  "Abyssal Mask": {
+    "id": "Abyssal Mask",
+    "nomeEn": "Abyssal Mask",
+    "componentes": []
+  },
+  "Amaranth's Twinguard": {
+    "id": "Amaranth's Twinguard",
+    "nomeEn": "Amaranth's Twinguard",
+    "componentes": []
+  },
+  "Archangel's Staff": {
+    "id": "Archangel's Staff",
+    "nomeEn": "Archangel's Staff",
+    "componentes": []
+  },
+  "Ardent Censer": {
+    "id": "Ardent Censer",
+    "nomeEn": "Ardent Censer",
+    "componentes": []
+  },
+  "Banshee's Veil": {
+    "id": "Banshee's Veil",
+    "nomeEn": "Banshee's Veil",
+    "componentes": []
+  },
+  "Black Cleaver": {
+    "id": "Black Cleaver",
+    "nomeEn": "Black Cleaver",
+    "componentes": []
+  },
+  "Black Mist Scythe": {
+    "id": "Black Mist Scythe",
+    "nomeEn": "Black Mist Scythe",
+    "componentes": []
+  },
+  "Blackfire Torch": {
+    "id": "Blackfire Torch",
+    "nomeEn": "Blackfire Torch",
+    "componentes": []
+  },
+  "Blade of the Ruined King": {
+    "id": "Blade of the Ruined King",
+    "nomeEn": "Blade of the Ruined King",
+    "componentes": []
+  },
+  "Bloodletter's Curse": {
+    "id": "Bloodletter's Curse",
+    "nomeEn": "Bloodletter's Curse",
+    "componentes": []
+  },
+  "Bloodthirster": {
+    "id": "Bloodthirster",
+    "nomeEn": "Bloodthirster",
+    "componentes": []
+  },
+  "Bulwark of the Mountain": {
+    "id": "Bulwark of the Mountain",
+    "nomeEn": "Bulwark of the Mountain",
+    "componentes": []
+  },
+  "Chempunk Chainsword": {
+    "id": "Chempunk Chainsword",
+    "nomeEn": "Chempunk Chainsword",
+    "componentes": []
+  },
+  "Cosmic Drive": {
+    "id": "Cosmic Drive",
+    "nomeEn": "Cosmic Drive",
+    "componentes": []
+  },
+  "Cryptbloom": {
+    "id": "Cryptbloom",
+    "nomeEn": "Cryptbloom",
+    "componentes": []
+  },
+  "Dawnshroud": {
+    "id": "Dawnshroud",
+    "nomeEn": "Dawnshroud",
+    "componentes": []
+  },
+  "Dead Man's Plate": {
+    "id": "Dead Man's Plate",
+    "nomeEn": "Dead Man's Plate",
+    "componentes": []
+  },
+  "Death's Dance": {
+    "id": "Death's Dance",
+    "nomeEn": "Death's Dance",
+    "componentes": []
+  },
+  "Diadem of Songs": {
+    "id": "Diadem of Songs",
+    "nomeEn": "Diadem of Songs",
+    "componentes": []
+  },
+  "Divine Sunderer": {
+    "id": "Divine Sunderer",
+    "nomeEn": "Divine Sunderer",
+    "componentes": []
+  },
+  "Dusk and Dawn": {
+    "id": "Dusk and Dawn",
+    "nomeEn": "Dusk and Dawn",
+    "componentes": []
+  },
+  "Duskblade of Draktharr": {
+    "id": "Duskblade of Draktharr",
+    "nomeEn": "Duskblade of Draktharr",
+    "componentes": []
+  },
+  "Echoes of Helia": {
+    "id": "Echoes of Helia",
+    "nomeEn": "Echoes of Helia",
+    "componentes": []
+  },
+  "Eclipse": {
+    "id": "Eclipse",
+    "nomeEn": "Eclipse",
+    "componentes": []
+  },
+  "Edge of Night": {
+    "id": "Edge of Night",
+    "nomeEn": "Edge of Night",
+    "componentes": []
+  },
+  "Essence Reaver": {
+    "id": "Essence Reaver",
+    "nomeEn": "Essence Reaver",
+    "componentes": []
+  },
+  "Experimental Hexplate": {
+    "id": "Experimental Hexplate",
+    "nomeEn": "Experimental Hexplate",
+    "componentes": []
+  },
+  "Fiendhunter Bolts": {
+    "id": "Fiendhunter Bolts",
+    "nomeEn": "Fiendhunter Bolts",
+    "componentes": []
+  },
+  "Fimbulwinter": {
+    "id": "Fimbulwinter",
+    "nomeEn": "Fimbulwinter",
+    "componentes": []
+  },
+  "Force of Nature": {
+    "id": "Force of Nature",
+    "nomeEn": "Force of Nature",
+    "componentes": []
+  },
+  "Frozen Heart": {
+    "id": "Frozen Heart",
+    "nomeEn": "Frozen Heart",
+    "componentes": []
+  },
+  "Galeforce": {
+    "id": "Galeforce",
+    "nomeEn": "Galeforce",
+    "componentes": []
+  },
+  "Gargoyle Stoneplate": {
+    "id": "Gargoyle Stoneplate",
+    "nomeEn": "Gargoyle Stoneplate",
+    "componentes": []
+  },
+  "Goredrinker": {
+    "id": "Goredrinker",
+    "nomeEn": "Goredrinker",
+    "componentes": []
+  },
+  "Guardian Angel": {
+    "id": "Guardian Angel",
+    "nomeEn": "Guardian Angel",
+    "componentes": []
+  },
+  "Guinsoo's Rageblade": {
+    "id": "Guinsoo's Rageblade",
+    "nomeEn": "Guinsoo's Rageblade",
+    "componentes": []
+  },
+  "Harmonic Echo": {
+    "id": "Harmonic Echo",
+    "nomeEn": "Harmonic Echo",
+    "componentes": []
+  },
+  "Heartsteel": {
+    "id": "Heartsteel",
+    "nomeEn": "Heartsteel",
+    "componentes": []
+  },
+  "Hexoptics C44": {
+    "id": "Hexoptics C44",
+    "nomeEn": "Hexoptics C44",
+    "componentes": []
+  },
+  "Hextech Rocketbelt": {
+    "id": "Hextech Rocketbelt",
+    "nomeEn": "Hextech Rocketbelt",
+    "componentes": []
+  },
+  "Hollow Radiance": {
+    "id": "Hollow Radiance",
+    "nomeEn": "Hollow Radiance",
+    "componentes": []
+  },
+  "Horizon Focus": {
+    "id": "Horizon Focus",
+    "nomeEn": "Horizon Focus",
+    "componentes": []
+  },
+  "Hullbreaker": {
+    "id": "Hullbreaker",
+    "nomeEn": "Hullbreaker",
+    "componentes": []
+  },
+  "Iceborn Gauntlet": {
+    "id": "Iceborn Gauntlet",
+    "nomeEn": "Iceborn Gauntlet",
+    "componentes": []
+  },
+  "Immortal Shieldbow": {
+    "id": "Immortal Shieldbow",
+    "nomeEn": "Immortal Shieldbow",
+    "componentes": []
+  },
+  "Imperial Mandate": {
+    "id": "Imperial Mandate",
+    "nomeEn": "Imperial Mandate",
+    "componentes": []
+  },
+  "Infinity Edge": {
+    "id": "Infinity Edge",
+    "nomeEn": "Infinity Edge",
+    "componentes": []
+  },
+  "Infinity Orb": {
+    "id": "Infinity Orb",
+    "nomeEn": "Infinity Orb",
+    "componentes": []
+  },
+  "Kaenic Rookern": {
+    "id": "Kaenic Rookern",
+    "nomeEn": "Kaenic Rookern",
+    "componentes": []
+  },
+  "Knight's Vow": {
+    "id": "Knight's Vow",
+    "nomeEn": "Knight's Vow",
+    "componentes": []
+  },
+  "Kraken Slayer": {
+    "id": "Kraken Slayer",
+    "nomeEn": "Kraken Slayer",
+    "componentes": []
+  },
+  "Liandry's Torment": {
+    "id": "Liandry's Torment",
+    "nomeEn": "Liandry's Torment",
+    "componentes": []
+  },
+  "Lich Bane": {
+    "id": "Lich Bane",
+    "nomeEn": "Lich Bane",
+    "componentes": []
+  },
+  "Locket of the Iron Solari": {
+    "id": "Locket of the Iron Solari",
+    "nomeEn": "Locket of the Iron Solari",
+    "componentes": []
+  },
+  "Lord Dominik's Regards": {
+    "id": "Lord Dominik's Regards",
+    "nomeEn": "Lord Dominik's Regards",
+    "componentes": []
+  },
+  "Luden's Echo": {
+    "id": "Luden's Echo",
+    "nomeEn": "Luden's Echo",
+    "componentes": []
+  },
+  "Malignance": {
+    "id": "Malignance",
+    "nomeEn": "Malignance",
+    "componentes": []
+  },
+  "Manamune": {
+    "id": "Manamune",
+    "nomeEn": "Manamune",
+    "componentes": []
+  },
+  "Mantle of the Twelfth Hour": {
+    "id": "Mantle of the Twelfth Hour",
+    "nomeEn": "Mantle of the Twelfth Hour",
+    "componentes": []
+  },
+  "Maw of Malmortius": {
+    "id": "Maw of Malmortius",
+    "nomeEn": "Maw of Malmortius",
+    "componentes": []
+  },
+  "Mercurial Scimitar": {
+    "id": "Mercurial Scimitar",
+    "nomeEn": "Mercurial Scimitar",
+    "componentes": []
+  },
+  "Mikael's Blessing": {
+    "id": "Mikael's Blessing",
+    "nomeEn": "Mikael's Blessing",
+    "componentes": []
+  },
+  "Morellonomicon": {
+    "id": "Morellonomicon",
+    "nomeEn": "Morellonomicon",
+    "componentes": []
+  },
+  "Mortal Reminder": {
+    "id": "Mortal Reminder",
+    "nomeEn": "Mortal Reminder",
+    "componentes": []
+  },
+  "Muramana": {
+    "id": "Muramana",
+    "nomeEn": "Muramana",
+    "componentes": []
+  },
+  "Nashor's Tooth": {
+    "id": "Nashor's Tooth",
+    "nomeEn": "Nashor's Tooth",
+    "componentes": []
+  },
+  "Navori Quickblades": {
+    "id": "Navori Quickblades",
+    "nomeEn": "Navori Quickblades",
+    "componentes": []
+  },
+  "Oceanid's Trident": {
+    "id": "Oceanid's Trident",
+    "nomeEn": "Oceanid's Trident",
+    "componentes": []
+  },
+  "Overlord's Bloodmail": {
+    "id": "Overlord's Bloodmail",
+    "nomeEn": "Overlord's Bloodmail",
+    "componentes": []
+  },
+  "Phantom Dancer": {
+    "id": "Phantom Dancer",
+    "nomeEn": "Phantom Dancer",
+    "componentes": []
+  },
+  "Rabadon's Deathcap": {
+    "id": "Rabadon's Deathcap",
+    "nomeEn": "Rabadon's Deathcap",
+    "componentes": []
+  },
+  "Radiant Virtue": {
+    "id": "Radiant Virtue",
+    "nomeEn": "Radiant Virtue",
+    "componentes": []
+  },
+  "Randuin's Omen": {
+    "id": "Randuin's Omen",
+    "nomeEn": "Randuin's Omen",
+    "componentes": []
+  },
+  "Rapid Firecannon": {
+    "id": "Rapid Firecannon",
+    "nomeEn": "Rapid Firecannon",
+    "componentes": []
+  },
+  "Redemption": {
+    "id": "Redemption",
+    "nomeEn": "Redemption",
+    "componentes": []
+  },
+  "Riftmaker": {
+    "id": "Riftmaker",
+    "nomeEn": "Riftmaker",
+    "componentes": []
+  },
+  "Rod of Ages": {
+    "id": "Rod of Ages",
+    "nomeEn": "Rod of Ages",
+    "componentes": []
+  },
+  "Runaan's Hurricane": {
+    "id": "Runaan's Hurricane",
+    "nomeEn": "Runaan's Hurricane",
+    "componentes": []
+  },
+  "Rylai's Crystal Scepter": {
+    "id": "Rylai's Crystal Scepter",
+    "nomeEn": "Rylai's Crystal Scepter",
+    "componentes": []
+  },
+  "Seraph's Embrace": {
+    "id": "Seraph's Embrace",
+    "nomeEn": "Seraph's Embrace",
+    "componentes": []
+  },
+  "Serpent's Fang": {
+    "id": "Serpent's Fang",
+    "nomeEn": "Serpent's Fang",
+    "componentes": []
+  },
+  "Serylda's Grudge": {
+    "id": "Serylda's Grudge",
+    "nomeEn": "Serylda's Grudge",
+    "componentes": []
+  },
+  "Shurelya's Battlesong": {
+    "id": "Shurelya's Battlesong",
+    "nomeEn": "Shurelya's Battlesong",
+    "componentes": []
+  },
+  "Spear of Shojin": {
+    "id": "Spear of Shojin",
+    "nomeEn": "Spear of Shojin",
+    "componentes": []
+  },
+  "Staff of Flowing Waters": {
+    "id": "Staff of Flowing Waters",
+    "nomeEn": "Staff of Flowing Waters",
+    "componentes": []
+  },
+  "Statikk Shiv": {
+    "id": "Statikk Shiv",
+    "nomeEn": "Statikk Shiv",
+    "componentes": []
+  },
+  "Sterak's Gage": {
+    "id": "Sterak's Gage",
+    "nomeEn": "Sterak's Gage",
+    "componentes": []
+  },
+  "Stormrazor": {
+    "id": "Stormrazor",
+    "nomeEn": "Stormrazor",
+    "componentes": []
+  },
+  "Stormsurge": {
+    "id": "Stormsurge",
+    "nomeEn": "Stormsurge",
+    "componentes": []
+  },
+  "Stridebreaker": {
+    "id": "Stridebreaker",
+    "nomeEn": "Stridebreaker",
+    "componentes": []
+  },
+  "Sundered Sky": {
+    "id": "Sundered Sky",
+    "nomeEn": "Sundered Sky",
+    "componentes": []
+  },
+  "Sunfire Aegis": {
+    "id": "Sunfire Aegis",
+    "nomeEn": "Sunfire Aegis",
+    "componentes": []
+  },
+  "Terminus": {
+    "id": "Terminus",
+    "nomeEn": "Terminus",
+    "componentes": []
+  },
+  "The Collector": {
+    "id": "The Collector",
+    "nomeEn": "The Collector",
+    "componentes": []
+  },
+  "Thornmail": {
+    "id": "Thornmail",
+    "nomeEn": "Thornmail",
+    "componentes": []
+  },
+  "Titanic Hydra": {
+    "id": "Titanic Hydra",
+    "nomeEn": "Titanic Hydra",
+    "componentes": []
+  },
+  "Trinity Force": {
+    "id": "Trinity Force",
+    "nomeEn": "Trinity Force",
+    "componentes": []
+  },
+  "Unending Despair": {
+    "id": "Unending Despair",
+    "nomeEn": "Unending Despair",
+    "componentes": []
+  },
+  "Void Staff": {
+    "id": "Void Staff",
+    "nomeEn": "Void Staff",
+    "componentes": []
+  },
+  "Warmog's Armor": {
+    "id": "Warmog's Armor",
+    "nomeEn": "Warmog's Armor",
+    "componentes": []
+  },
+  "Whispering Circlet": {
+    "id": "Whispering Circlet",
+    "nomeEn": "Whispering Circlet",
+    "componentes": []
+  },
+  "Winter's Approach": {
+    "id": "Winter's Approach",
+    "nomeEn": "Winter's Approach",
+    "componentes": []
+  },
+  "Wit's End": {
+    "id": "Wit's End",
+    "nomeEn": "Wit's End",
+    "componentes": []
+  },
+  "Yordle Trap": {
+    "id": "Yordle Trap",
+    "nomeEn": "Yordle Trap",
+    "componentes": []
+  },
+  "Youmuu's Ghostblade": {
+    "id": "Youmuu's Ghostblade",
+    "nomeEn": "Youmuu's Ghostblade",
+    "componentes": []
+  },
+  "Yun Tal Wildarrows": {
+    "id": "Yun Tal Wildarrows",
+    "nomeEn": "Yun Tal Wildarrows",
+    "componentes": []
+  },
+  "Zeke's Convergence": {
+    "id": "Zeke's Convergence",
+    "nomeEn": "Zeke's Convergence",
+    "componentes": []
+  },
+  "Zhonya's Hourglass": {
+    "id": "Zhonya's Hourglass",
+    "nomeEn": "Zhonya's Hourglass",
+    "componentes": []
+  },
+  "Control Ward": {
+    "id": "Control Ward",
+    "nomeEn": "Control Ward",
+    "componentes": []
+  },
+  "Sweeping Lens": {
+    "id": "Sweeping Lens",
+    "nomeEn": "Sweeping Lens",
+    "componentes": []
+  },
+  "Warding Totem": {
+    "id": "Warding Totem",
+    "nomeEn": "Warding Totem",
+    "componentes": []
+  },
+  "Armorcrusher Boots": {
+    "id": "Armorcrusher Boots",
+    "nomeEn": "Armorcrusher Boots",
+    "componentes": []
+  },
+  "Armored Advance": {
+    "id": "Armored Advance",
+    "nomeEn": "Armored Advance",
+    "componentes": []
+  },
+  "Berserker's Greaves": {
+    "id": "Berserker's Greaves",
+    "nomeEn": "Berserker's Greaves",
+    "componentes": []
+  },
+  "Boots of Dynamism": {
+    "id": "Boots of Dynamism",
+    "nomeEn": "Boots of Dynamism",
+    "componentes": []
+  },
+  "Boots of Mana": {
+    "id": "Boots of Mana",
+    "nomeEn": "Boots of Mana",
+    "componentes": []
+  },
+  "Boots of Speed": {
+    "id": "Boots of Speed",
+    "nomeEn": "Boots of Speed",
+    "componentes": []
+  },
+  "Chainlaced Crushers": {
+    "id": "Chainlaced Crushers",
+    "nomeEn": "Chainlaced Crushers",
+    "componentes": []
+  },
+  "Crimson Lucidity": {
+    "id": "Crimson Lucidity",
+    "nomeEn": "Crimson Lucidity",
+    "componentes": []
+  },
+  "Gluttonous Greaves": {
+    "id": "Gluttonous Greaves",
+    "nomeEn": "Gluttonous Greaves",
+    "componentes": []
+  },
+  "Gunmetal Greaves": {
+    "id": "Gunmetal Greaves",
+    "nomeEn": "Gunmetal Greaves",
+    "componentes": []
+  },
+  "Immortal Treads": {
+    "id": "Immortal Treads",
+    "nomeEn": "Immortal Treads",
+    "componentes": []
+  },
+  "Ionian Boots of Lucidity": {
+    "id": "Ionian Boots of Lucidity",
+    "nomeEn": "Ionian Boots of Lucidity",
+    "componentes": []
+  },
+  "Mercury's Treads": {
+    "id": "Mercury's Treads",
+    "nomeEn": "Mercury's Treads",
+    "componentes": []
+  },
+  "Plated Steelcaps": {
+    "id": "Plated Steelcaps",
+    "nomeEn": "Plated Steelcaps",
+    "componentes": []
+  },
+  "Spellslinger's Shoes": {
+    "id": "Spellslinger's Shoes",
+    "nomeEn": "Spellslinger's Shoes",
+    "componentes": []
+  },
+  "Actualizer": {
+    "id": "Actualizer",
+    "nomeEn": "Actualizer",
+    "componentes": []
+  },
+  "Atma's Reckoning": {
+    "id": "Atma's Reckoning",
+    "nomeEn": "Atma's Reckoning",
+    "componentes": []
+  },
+  "Awakened Soulstealer": {
+    "id": "Awakened Soulstealer",
+    "nomeEn": "Awakened Soulstealer",
+    "componentes": []
+  },
+  "Axiom Arc": {
+    "id": "Axiom Arc",
+    "nomeEn": "Axiom Arc",
+    "componentes": []
+  },
+  "Dawncore": {
+    "id": "Dawncore",
+    "nomeEn": "Dawncore",
+    "componentes": []
+  },
+  "Edge of Durand": {
+    "id": "Edge of Durand",
+    "nomeEn": "Edge of Durand",
+    "componentes": []
+  },
+  "Endless Hunger": {
+    "id": "Endless Hunger",
+    "nomeEn": "Endless Hunger",
+    "componentes": []
+  },
+  "Gambler's Blade": {
+    "id": "Gambler's Blade",
+    "nomeEn": "Gambler's Blade",
+    "componentes": []
+  },
+  "Hellfire Hatchet": {
+    "id": "Hellfire Hatchet",
+    "nomeEn": "Hellfire Hatchet",
+    "componentes": []
+  },
+  "Hubris": {
+    "id": "Hubris",
+    "nomeEn": "Hubris",
+    "componentes": []
+  },
+  "Mogul's Mail": {
+    "id": "Mogul's Mail",
+    "nomeEn": "Mogul's Mail",
+    "componentes": []
+  },
+  "Perplexity": {
+    "id": "Perplexity",
+    "nomeEn": "Perplexity",
+    "componentes": []
+  },
+  "Profane Hydra": {
+    "id": "Profane Hydra",
+    "nomeEn": "Profane Hydra",
+    "componentes": []
+  },
+  "Psychic Projector": {
+    "id": "Psychic Projector",
+    "nomeEn": "Psychic Projector",
+    "componentes": []
+  },
+  "Rite of Ruin": {
+    "id": "Rite of Ruin",
+    "nomeEn": "Rite of Ruin",
+    "componentes": []
+  },
+  "Soul Weep": {
+    "id": "Soul Weep",
+    "nomeEn": "Soul Weep",
+    "componentes": []
+  },
+  "Spectral Cutlass": {
+    "id": "Spectral Cutlass",
+    "nomeEn": "Spectral Cutlass",
+    "componentes": []
+  },
+  "Adaptive Helm": {
+    "id": "Adaptive Helm",
+    "nomeEn": "Adaptive Helm",
+    "componentes": []
+  },
+  "Amaranth's Twinguard (Ruin)": {
+    "id": "Amaranth's Twinguard (Ruin)",
+    "nomeEn": "Amaranth's Twinguard (Ruin)",
+    "componentes": []
+  },
+  "Ancient Coin": {
+    "id": "Ancient Coin",
+    "nomeEn": "Ancient Coin",
+    "componentes": []
+  },
+  "Athene's Unholy Grail": {
+    "id": "Athene's Unholy Grail",
+    "nomeEn": "Athene's Unholy Grail",
+    "componentes": []
+  },
+  "Bandle Fantasy": {
+    "id": "Bandle Fantasy",
+    "nomeEn": "Bandle Fantasy",
+    "componentes": []
+  },
+  "Blade of the Ruined King (Ruin)": {
+    "id": "Blade of the Ruined King (Ruin)",
+    "nomeEn": "Blade of the Ruined King (Ruin)",
+    "componentes": []
+  },
+  "Boots of Furor": {
+    "id": "Boots of Furor",
+    "nomeEn": "Boots of Furor",
+    "componentes": []
+  },
+  "Boots of Swiftness": {
+    "id": "Boots of Swiftness",
+    "nomeEn": "Boots of Swiftness",
+    "componentes": []
+  },
+  "Cloak of Agility": {
+    "id": "Cloak of Agility",
+    "nomeEn": "Cloak of Agility",
+    "componentes": []
+  },
+  "Crown of the Shattered Queen": {
+    "id": "Crown of the Shattered Queen",
+    "nomeEn": "Crown of the Shattered Queen",
+    "componentes": []
+  },
+  "Crystalline Reflector": {
+    "id": "Crystalline Reflector",
+    "nomeEn": "Crystalline Reflector",
+    "componentes": []
+  },
+  "Dawnshroud (Light)": {
+    "id": "Dawnshroud (Light)",
+    "nomeEn": "Dawnshroud (Light)",
+    "componentes": []
+  },
+  "Dream Maker": {
+    "id": "Dream Maker",
+    "nomeEn": "Dream Maker",
+    "componentes": []
+  },
+  "Frozen Mallet": {
+    "id": "Frozen Mallet",
+    "nomeEn": "Frozen Mallet",
+    "componentes": []
+  },
+  "Glorious Enchant": {
+    "id": "Glorious Enchant",
+    "nomeEn": "Glorious Enchant",
+    "componentes": []
+  },
+  "Harmonic Echo (Light)": {
+    "id": "Harmonic Echo (Light)",
+    "nomeEn": "Harmonic Echo (Light)",
+    "componentes": []
+  },
+  "Harrowing Crescent": {
+    "id": "Harrowing Crescent",
+    "nomeEn": "Harrowing Crescent",
+    "componentes": []
+  },
+  "Hextech Black Cleaver": {
+    "id": "Hextech Black Cleaver",
+    "nomeEn": "Hextech Black Cleaver",
+    "componentes": []
+  },
+  "Hextech GLP-800": {
+    "id": "Hextech GLP-800",
+    "nomeEn": "Hextech GLP-800",
+    "componentes": []
+  },
+  "Hextech Gunblade": {
+    "id": "Hextech Gunblade",
+    "nomeEn": "Hextech Gunblade",
+    "componentes": []
+  },
+  "Hextech Megadrive": {
+    "id": "Hextech Megadrive",
+    "nomeEn": "Hextech Megadrive",
+    "componentes": []
+  },
+  "Hextech Revolver": {
+    "id": "Hextech Revolver",
+    "nomeEn": "Hextech Revolver",
+    "componentes": []
+  },
+  "Hextech Soulstealer": {
+    "id": "Hextech Soulstealer",
+    "nomeEn": "Hextech Soulstealer",
+    "componentes": []
+  },
+  "Hextech Stormrazor": {
+    "id": "Hextech Stormrazor",
+    "nomeEn": "Hextech Stormrazor",
+    "componentes": []
+  },
+  "Hextech Zeke's Convergence": {
+    "id": "Hextech Zeke's Convergence",
+    "nomeEn": "Hextech Zeke's Convergence",
+    "componentes": []
+  },
+  "Horizon Focus (Light)": {
+    "id": "Horizon Focus (Light)",
+    "nomeEn": "Horizon Focus (Light)",
+    "componentes": []
+  },
+  "Infinity Edge (Ruin)": {
+    "id": "Infinity Edge (Ruin)",
+    "nomeEn": "Infinity Edge (Ruin)",
+    "componentes": []
+  },
+  "Infinity Orb (Light)": {
+    "id": "Infinity Orb (Light)",
+    "nomeEn": "Infinity Orb (Light)",
+    "componentes": []
+  },
+  "Ixtali Seedjar": {
+    "id": "Ixtali Seedjar",
+    "nomeEn": "Ixtali Seedjar",
+    "componentes": []
+  },
+  "Locket Enchant": {
+    "id": "Locket Enchant",
+    "nomeEn": "Locket Enchant",
+    "componentes": []
+  },
+  "Magnetic Blaster": {
+    "id": "Magnetic Blaster",
+    "nomeEn": "Magnetic Blaster",
+    "componentes": []
+  },
+  "Magnetron Enchant": {
+    "id": "Magnetron Enchant",
+    "nomeEn": "Magnetron Enchant",
+    "componentes": []
+  },
+  "Meteor Enchant": {
+    "id": "Meteor Enchant",
+    "nomeEn": "Meteor Enchant",
+    "componentes": []
+  },
+  "Nashor's Talon": {
+    "id": "Nashor's Talon",
+    "nomeEn": "Nashor's Talon",
+    "componentes": []
+  },
+  "Ninja Tabi": {
+    "id": "Ninja Tabi",
+    "nomeEn": "Ninja Tabi",
+    "componentes": []
+  },
+  "Prophet's Pendant": {
+    "id": "Prophet's Pendant",
+    "nomeEn": "Prophet's Pendant",
+    "componentes": []
+  },
+  "Protect Enchant": {
+    "id": "Protect Enchant",
+    "nomeEn": "Protect Enchant",
+    "componentes": []
+  },
+  "Protector's Vow": {
+    "id": "Protector's Vow",
+    "nomeEn": "Protector's Vow",
+    "componentes": []
+  },
+  "Protobelt Enchant": {
+    "id": "Protobelt Enchant",
+    "nomeEn": "Protobelt Enchant",
+    "componentes": []
+  },
+  "Quicksilver Enchant": {
+    "id": "Quicksilver Enchant",
+    "nomeEn": "Quicksilver Enchant",
+    "componentes": []
+  },
+  "Rabadon's Deathcap (Ruin)": {
+    "id": "Rabadon's Deathcap (Ruin)",
+    "nomeEn": "Rabadon's Deathcap (Ruin)",
+    "componentes": []
+  },
+  "Ravenous Hydra": {
+    "id": "Ravenous Hydra",
+    "nomeEn": "Ravenous Hydra",
+    "componentes": []
+  },
+  "Redeeming Enchant": {
+    "id": "Redeeming Enchant",
+    "nomeEn": "Redeeming Enchant",
+    "componentes": []
+  },
+  "Repulsor Enchant": {
+    "id": "Repulsor Enchant",
+    "nomeEn": "Repulsor Enchant",
+    "componentes": []
+  },
+  "Revitalizing Enchant": {
+    "id": "Revitalizing Enchant",
+    "nomeEn": "Revitalizing Enchant",
+    "componentes": []
+  },
+  "Riftmaker (Light)": {
+    "id": "Riftmaker (Light)",
+    "nomeEn": "Riftmaker (Light)",
+    "componentes": []
+  },
+  "Sapphire Crystal": {
+    "id": "Sapphire Crystal",
+    "nomeEn": "Sapphire Crystal",
+    "componentes": []
+  },
+  "Searing Crown": {
+    "id": "Searing Crown",
+    "nomeEn": "Searing Crown",
+    "componentes": []
+  },
+  "Shadows Enchant": {
+    "id": "Shadows Enchant",
+    "nomeEn": "Shadows Enchant",
+    "componentes": []
+  },
+  "Shimmering Spark": {
+    "id": "Shimmering Spark",
+    "nomeEn": "Shimmering Spark",
+    "componentes": []
+  },
+  "Solari Chargeblade": {
+    "id": "Solari Chargeblade",
+    "nomeEn": "Solari Chargeblade",
+    "componentes": []
+  },
+  "Soul Transfer": {
+    "id": "Soul Transfer",
+    "nomeEn": "Soul Transfer",
+    "componentes": []
+  },
+  "Spirit Visage": {
+    "id": "Spirit Visage",
+    "nomeEn": "Spirit Visage",
+    "componentes": []
+  },
+  "Stasis Enchant": {
+    "id": "Stasis Enchant",
+    "nomeEn": "Stasis Enchant",
+    "componentes": []
+  },
+  "Sterak's Gage (Ruin)": {
+    "id": "Sterak's Gage (Ruin)",
+    "nomeEn": "Sterak's Gage (Ruin)",
+    "componentes": []
+  },
+  "Stinger": {
+    "id": "Stinger",
+    "nomeEn": "Stinger",
+    "componentes": []
+  },
+  "Stoneplate Enchant": {
+    "id": "Stoneplate Enchant",
+    "nomeEn": "Stoneplate Enchant",
+    "componentes": []
+  },
+  "Sunfire Cape": {
+    "id": "Sunfire Cape",
+    "nomeEn": "Sunfire Cape",
+    "componentes": []
+  },
+  "Surging Scales": {
+    "id": "Surging Scales",
+    "nomeEn": "Surging Scales",
+    "componentes": []
+  },
+  "Talisman of Ascension": {
+    "id": "Talisman of Ascension",
+    "nomeEn": "Talisman of Ascension",
+    "componentes": []
+  },
+  "Targon's Buckler": {
+    "id": "Targon's Buckler",
+    "nomeEn": "Targon's Buckler",
+    "componentes": []
+  },
+  "Teleport Enchant": {
+    "id": "Teleport Enchant",
+    "nomeEn": "Teleport Enchant",
+    "componentes": []
+  },
+  "Umbral Glaive": {
+    "id": "Umbral Glaive",
+    "nomeEn": "Umbral Glaive",
+    "componentes": []
+  },
+  "Veil Enchant": {
+    "id": "Veil Enchant",
+    "nomeEn": "Veil Enchant",
+    "componentes": []
+  },
+  "Warmog's Armor (Ruin)": {
+    "id": "Warmog's Armor (Ruin)",
+    "nomeEn": "Warmog's Armor (Ruin)",
+    "componentes": []
+  },
+  "Yordle Duskblade of Draktharr": {
+    "id": "Yordle Duskblade of Draktharr",
+    "nomeEn": "Yordle Duskblade of Draktharr",
+    "componentes": []
+  },
+  "Yordle Harmonic Echo": {
+    "id": "Yordle Harmonic Echo",
+    "nomeEn": "Yordle Harmonic Echo",
+    "componentes": []
+  },
+  "Yordle Infinity Orb": {
+    "id": "Yordle Infinity Orb",
+    "nomeEn": "Yordle Infinity Orb",
+    "componentes": []
+  },
+  "Yordle Liandry's Torment": {
+    "id": "Yordle Liandry's Torment",
+    "nomeEn": "Yordle Liandry's Torment",
+    "componentes": []
+  },
+  "Yordle Redemption": {
+    "id": "Yordle Redemption",
+    "nomeEn": "Yordle Redemption",
+    "componentes": []
+  },
+  "Yordle Runaan's Hurricane": {
+    "id": "Yordle Runaan's Hurricane",
+    "nomeEn": "Yordle Runaan's Hurricane",
+    "componentes": []
+  },
+  "Yordle Serylda's Grudge": {
+    "id": "Yordle Serylda's Grudge",
+    "nomeEn": "Yordle Serylda's Grudge",
+    "componentes": []
+  },
+  "Yordle Sunfire Aegis": {
+    "id": "Yordle Sunfire Aegis",
+    "nomeEn": "Yordle Sunfire Aegis",
+    "componentes": []
+  },
+  "Youmuu's Ghostblade (Light)": {
+    "id": "Youmuu's Ghostblade (Light)",
+    "nomeEn": "Youmuu's Ghostblade (Light)",
+    "componentes": []
+  }
+}
