@@ -1,0 +1,980 @@
+{
+  "Aatrox": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Aatrox_Deathbringer_Stance_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Aatrox_Deathbringer_Stance_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Ahri": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ahri_Essence_Theft_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ahri_Essence_Theft_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Ahri_Fox-Fire_WR.png"
+  },
+  "Akali": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Akali_Assassin%27s_Mark_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Akali_Assassin%27s_Mark_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Akali_Five_Point_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Akali_Five_Point_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Akali_Twilight_Shroud_WR.png"
+  },
+  "Akshan": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Akshan_Dirty_Fighting_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Akshan_Dirty_Fighting_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Akshan_Avengerang_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Akshan_Avengerang_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Going_Rogue_2.png"
+  },
+  "Alistar": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Alistar_Triumphant_Roar_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Alistar_Triumphant_Roar_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Alistar_Pulverize_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Alistar_Pulverize_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Alistar_Headbutt_WR.png"
+  },
+  "Ambessa": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lockout_icon_2.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lockout_icon_2.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Amumu": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Amumu_Cursed_Touch_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Amumu_Cursed_Touch_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Amumu_Bandage_Toss_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Amumu_Bandage_Toss_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Amumu_Despair_WR.png"
+  },
+  "Annie": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Annie_Pyromania_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Annie_Pyromania_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Annie_Disintegrate_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Annie_Disintegrate_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Annie_Incinerate_WR.png"
+  },
+  "Ashe": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ashe_Frost_Shot_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ashe_Frost_Shot_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Ashe_Ranger%27s_Focus_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Ashe_Ranger%27s_Focus_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Aurelion Sol": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Aurelion_Sol_Cosmic_Creator_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Aurelion_Sol_Cosmic_Creator_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Aurelion_Sol_Breath_of_Light_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Aurelion_Sol_Breath_of_Light_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Damage_rating.png"
+  },
+  "Aurora": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Aurora_Spirit_Abjuration_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Aurora_Spirit_Abjuration_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Aurora_Twofold_Hex_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Aurora_Twofold_Hex_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Aurora_Across_the_Veil_WR.png"
+  },
+  "Bard": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Bard_Traveler%27s_Call_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Bard_Traveler%27s_Call_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Bard_Caretaker%27s_Shrine_WR.png"
+  },
+  "Blitzcrank": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Blitzcrank_Mana_Barrier_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Blitzcrank_Mana_Barrier_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Blitzcrank_Rocket_Grab_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Blitzcrank_Rocket_Grab_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Blitzcrank_Overdrive_WR.png"
+  },
+  "Brand": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Brand_Blaze_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Brand_Blaze_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Brand_Sear_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Brand_Sear_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Brand_Pillar_of_Flame_WR.png"
+  },
+  "Braum": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Braum_Concussive_Blows_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Braum_Concussive_Blows_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Braum_Stand_Behind_Me_WR.png"
+  },
+  "Caitlyn": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jungle_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jungle_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Caitlyn_Yordle_Snap_Trap_WR.png"
+  },
+  "Camille": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Camille_Adaptive_Defenses_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Camille_Adaptive_Defenses_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Camille_Precision_Protocol_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Camille_Precision_Protocol_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Cho'Gath": {},
+  "Corki": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Corki_Hextech_Munitions_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Corki_Hextech_Munitions_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Corki_Phosphorus_Bomb_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Corki_Phosphorus_Bomb_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Corki_Valkyrie_WR.png"
+  },
+  "Darius": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Darius_Hemorrhage_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Darius_Hemorrhage_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Darius_Crippling_Strike_WR.png"
+  },
+  "Diana": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Diana_Crescent_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Diana_Crescent_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Diana_Pale_Cascade_WR.png"
+  },
+  "Dr. Mundo": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Health_regeneration_icon.svg?db276",
+    "Q": "https://leagueoflegends.com/en-us/images/Health_regeneration_icon.svg?db276",
+    "W": "https://leagueoflegends.com/en-us/images/Dr._Mundo_Infected_Bonesaw_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Dr._Mundo_Infected_Bonesaw_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Dr._Mundo_Heart_Zapper_WR.png"
+  },
+  "Draven": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Draven_League_of_Draven_WR.png?acec0",
+    "Q": "https://leagueoflegends.com/en-us/images/Draven_League_of_Draven_WR.png?acec0",
+    "W": "https://leagueoflegends.com/en-us/images/Draven_Spinning_Axe_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Draven_Spinning_Axe_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Draven_Blood_Rush_WR.png"
+  },
+  "Ekko": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ekko_Z-Drive_Resonance_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ekko_Z-Drive_Resonance_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Ekko_Timewinder_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Ekko_Timewinder_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Minion_icon.png"
+  },
+  "Evelynn": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Evelynn_Demon_Shade_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Evelynn_Demon_Shade_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Evelynn_Hate_Spike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Evelynn_Hate_Spike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Evelynn_Allure_WR.png"
+  },
+  "Ezreal": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ezreal_Rising_Spell_Force_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ezreal_Rising_Spell_Force_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Ezreal_Mystic_Shot_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Ezreal_Mystic_Shot_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Ezreal_Essence_Flux_WR.png"
+  },
+  "Fiddlesticks": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Fiddlesticks_A_Harmless_Scarecrow_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Fiddlesticks_A_Harmless_Scarecrow_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Fiora": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Fizz": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Fizz_Seastone_Trident_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Fizz_Seastone_Trident_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Fizz_Urchin_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Fizz_Urchin_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Fizz_Rending_Wave_WR.png"
+  },
+  "Galio": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Galio_Colossal_Smash_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Galio_Colossal_Smash_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Galio_Winds_of_War_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Galio_Winds_of_War_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Galio_Shield_of_Durand_2_WR.png"
+  },
+  "Garen": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Garen_Perseverance_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Garen_Perseverance_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Garen_Decisive_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Garen_Decisive_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Armor_icon.svg?e5599"
+  },
+  "Gnar": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Gnar_Rage_Gene_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Gnar_Rage_Gene_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Gnar_OriginalSquare_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Gnar_OriginalSquare_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Gnar_Boomerang_Throw_WR.png"
+  },
+  "Gragas": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Gragas_Happy_Hour_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Gragas_Happy_Hour_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Gragas_Barrel_Roll_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Gragas_Barrel_Roll_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Gragas_Drunken_Rage_WR.png"
+  },
+  "Graves": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Gwen": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Gwen_A_Thousand_Cuts_WR.png?0c963",
+    "Q": "https://leagueoflegends.com/en-us/images/Gwen_A_Thousand_Cuts_WR.png?0c963",
+    "W": "https://leagueoflegends.com/en-us/images/Gwen_Snip_Snip%21_WR.png?7c039",
+    "E": "https://leagueoflegends.com/en-us/images/Gwen_Snip_Snip%21_WR.png?7c039",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Hecarim": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Hecarim_Warpath_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Hecarim_Warpath_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Hecarim_Rampage_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Hecarim_Rampage_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Hecarim_Spirit_of_Dread_WR.png"
+  },
+  "Heimerdinger": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Heimerdinger_Hextech_Affinity_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Heimerdinger_Hextech_Affinity_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Heimerdinger_H-28G_Evolution_Turret_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Heimerdinger_H-28G_Evolution_Turret_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Heimerdinger_H-28Q_Apex_Turret_WR.png"
+  },
+  "Hwei": {},
+  "Irelia": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Janna": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Janna_Zephyr_WR.png"
+  },
+  "Jarvan IV": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jarvan_IV_Martial_Cadence_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jarvan_IV_Martial_Cadence_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Jarvan_IV_Dragon_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Jarvan_IV_Dragon_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Jarvan_IV_Golden_Aegis_WR.png"
+  },
+  "Jax": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jax_Relentless_Assault_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jax_Relentless_Assault_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Jax_Empower_WR.png"
+  },
+  "Jayce": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jayce_Hextech_Capacitor_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jayce_Hextech_Capacitor_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Jhin": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jhin_Whisper_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jhin_Whisper_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Jhin_Dancing_Grenade_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Jhin_Dancing_Grenade_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Jhin_Captive_Audience_WR.png"
+  },
+  "Jinx": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Jinx_Get_Excited%21_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Jinx_Get_Excited%21_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Jinx_Switcheroo%21_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Jinx_Switcheroo%21_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "K'Sante": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/K%27Sante_Dauntless_Instinct_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/K%27Sante_Dauntless_Instinct_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/K%27Sante_Path_Maker_WR.png"
+  },
+  "Kai'Sa": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kai%27Sa_Second_Skin_WR.png?7e1fd",
+    "Q": "https://leagueoflegends.com/en-us/images/Kai%27Sa_Second_Skin_WR.png?7e1fd",
+    "W": "https://leagueoflegends.com/en-us/images/Kai%27Sa_Icathian_Rain_WR.png?f70cf",
+    "E": "https://leagueoflegends.com/en-us/images/Kai%27Sa_Icathian_Rain_WR.png?f70cf",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Kalista": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kalista_Martial_Poise_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Kalista_Martial_Poise_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Kalista_Pierce_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Kalista_Pierce_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Black_Spear_WR_item.png"
+  },
+  "Karma": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Karma_Mantra_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Karma_Mantra_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Kassadin": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kassadin_Void_Stone_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Kassadin_Void_Stone_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Kassadin_Nether_Blade_WR.png"
+  },
+  "Katarina": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Katarina_Voracity_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Katarina_Voracity_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Katarina_Bouncing_Blade_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Katarina_Bouncing_Blade_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Katarina_Preparation_WR.png"
+  },
+  "Kayle": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kayle_Divine_Ascent_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Kayle_Divine_Ascent_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Kayn": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kayn_The_Darkin_Scythe_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Kayn_The_Darkin_Scythe_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Kayn_Reaping_Slash_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Kayn_Reaping_Slash_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Kayn_OriginalSquare_Shadow_Assassin.png"
+  },
+  "Kennen": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kennen_Mark_of_the_Storm.png?ad6d5",
+    "Q": "https://leagueoflegends.com/en-us/images/Kennen_Mark_of_the_Storm.png?ad6d5",
+    "W": "https://leagueoflegends.com/en-us/images/Kennen_Thundering_Shuriken_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Kennen_Thundering_Shuriken_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Kennen_Mark_of_the_Storm_WR.png"
+  },
+  "Kha'Zix": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Kha%27Zix_Unseen_Threat_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Kha%27Zix_Unseen_Threat_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Kindred": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lamb%27s_Mask_profileicon.jpg",
+    "Q": "https://leagueoflegends.com/en-us/images/Lamb%27s_Mask_profileicon.jpg",
+    "W": "https://leagueoflegends.com/en-us/images/Range_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Kog'Maw": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Kog%27Maw_Bio-Arcane_Barrage_WR.png"
+  },
+  "Lee Sin": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lee_Sin_Flurry_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lee_Sin_Flurry_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Lee_Sin_Resonating_Strike_WR.png"
+  },
+  "Leona": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Leona_Sunlight_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Leona_Sunlight_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Leona_Shield_of_Daybreak_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Leona_Shield_of_Daybreak_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Leona_Eclipse_WR.png"
+  },
+  "Lillia": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lillia_Dream-Laden_Bough_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lillia_Dream-Laden_Bough_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Movement_speed_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/Movement_speed_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Lillia_Watch_Out%21_Eep%21_WR.png"
+  },
+  "Lissandra": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lissandra_Iceborn_Subjugation_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lissandra_Iceborn_Subjugation_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Lissandra_Ice_Shard_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Lissandra_Ice_Shard_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Lissandra_Ring_of_Frost_WR.png"
+  },
+  "Lucian": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lucian_Lightslinger_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lucian_Lightslinger_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Lulu": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "W": "https://leagueoflegends.com/en-us/images/Lulu_Glitterlance_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Lulu_Glitterlance_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Lulu_Whimsy_WR.png"
+  },
+  "Lux": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Lux_Illumination_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Lux_Illumination_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Malphite": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Malphite_Granite_Shield_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Malphite_Granite_Shield_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Armor_icon.svg?e5599"
+  },
+  "Maokai": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Maokai_Sap_Magic_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Maokai_Sap_Magic_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Maokai_Bramble_Smash_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Maokai_Bramble_Smash_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Maokai_Twisted_Advance_WR.png"
+  },
+  "Master Yi": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Master_Yi_Double_Strike_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Master_Yi_Double_Strike_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Master_Yi_Alpha_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Master_Yi_Alpha_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Master_Yi_Meditate_WR.png"
+  },
+  "Mel": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Long_Staff_WR_item.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Long_Staff_WR_item.png",
+    "W": "https://leagueoflegends.com/en-us/images/Mel_Radiant_Volley_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Mel_Radiant_Volley_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Mel_Rebuttal_WR.png"
+  },
+  "Milio": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Milio_Fired_Up%21_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Milio_Fired_Up%21_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Milio_Cozy_Campfire_WR.png"
+  },
+  "Miss Fortune": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Miss_Fortune_Love_Tap_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Miss_Fortune_Love_Tap_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Movement_speed_icon.png"
+  },
+  "Mordekaiser": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Magic_penetration_icon.svg?271f4",
+    "Q": "https://leagueoflegends.com/en-us/images/Magic_penetration_icon.svg?271f4",
+    "W": "https://leagueoflegends.com/en-us/images/Mordekaiser_Obliterate_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Mordekaiser_Obliterate_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Mordekaiser_Indestructible_WR.png"
+  },
+  "Morgana": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Morgana_Soul_Siphon_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Morgana_Soul_Siphon_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Morgana_Soul_Siphon_WR.png"
+  },
+  "Nami": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nami_Surging_Tides_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Nami_Surging_Tides_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Nami_Aqua_Prison_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Nami_Aqua_Prison_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Nasus": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nasus_Soul_Eater_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Nasus_Soul_Eater_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Nasus_Siphoning_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Nasus_Siphoning_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Nasus_Wither_WR.png"
+  },
+  "Nautilus": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nautilus_Staggering_Blow_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Nautilus_Staggering_Blow_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Nautilus_Dredge_Line_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Nautilus_Dredge_Line_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Nidalee": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nidalee_Prowl.png?6998a",
+    "Q": "https://leagueoflegends.com/en-us/images/Nidalee_Prowl.png?6998a",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Nilah": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nilah_Joy_Unending_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Nilah_Joy_Unending_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Armor_penetration_icon.svg?271f4",
+    "E": "https://leagueoflegends.com/en-us/images/Armor_penetration_icon.svg?271f4",
+    "R": "https://leagueoflegends.com/en-us/images/Nilah_Jubilant_Veil_WR.png"
+  },
+  "Nocturne": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "W": "https://leagueoflegends.com/en-us/images/Nocturne_Duskbringer_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Nocturne_Duskbringer_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png"
+  },
+  "Norra": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Norra_Beloved_Trinkets_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Norra_Beloved_Trinkets_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Norra_Memory_Surge_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Norra_Memory_Surge_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Norra_Journey_to_Nowhere_WR.png"
+  },
+  "Nunu": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Nunu_Call_of_the_Freljord_WR.png?1b966",
+    "Q": "https://leagueoflegends.com/en-us/images/Nunu_Call_of_the_Freljord_WR.png?1b966",
+    "W": "https://leagueoflegends.com/en-us/images/Nunu_Consume_WR.png?ebd22",
+    "E": "https://leagueoflegends.com/en-us/images/Nunu_Consume_WR.png?ebd22",
+    "R": "https://leagueoflegends.com/en-us/images/Nunu_Biggest_Snowball_Ever%21_WR.png?817f5"
+  },
+  "Olaf": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Olaf_Berserker_Rage_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Olaf_Berserker_Rage_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Olaf_Undertow_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Olaf_Undertow_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Olaf_Vicious_Strikes_WR.png"
+  },
+  "Orianna": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Orianna_Clockwork_Windup_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Orianna_Clockwork_Windup_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Orianna_Command-_Dissonance_WR.png"
+  },
+  "Ornn": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ornn_Living_Forge_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ornn_Living_Forge_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Ornn_Volcanic_Rupture_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Ornn_Volcanic_Rupture_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Brittle_icon.png"
+  },
+  "Pantheon": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Pantheon_Mortal_Will_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Pantheon_Mortal_Will_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Pantheon_Comet_Spear_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Pantheon_Comet_Spear_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Pantheon_Shield_Vault_WR.png"
+  },
+  "Poppy": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Poppy_Iron_Ambassador_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Poppy_Iron_Ambassador_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Poppy_Hammer_Shock_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Poppy_Hammer_Shock_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Poppy_Steadfast_Presence_2_WR.png"
+  },
+  "Pyke": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Health_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Health_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Pyke_Bone_Skewer_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Pyke_Bone_Skewer_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Pyke_Ghostwater_Dive_WR.png"
+  },
+  "Rakan": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Rakan_Fey_Feathers_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Rakan_Fey_Feathers_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Rakan_Gleaming_Quill_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Rakan_Gleaming_Quill_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Rakan_Grand_Entrance_WR.png"
+  },
+  "Rammus": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Rammus_Rolling_Armordillo_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Rammus_Rolling_Armordillo_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Rammus_Powerball_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Rammus_Powerball_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Monster_icon.png"
+  },
+  "Rek'Sai": {},
+  "Rell": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Rell_Break_the_Mold_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Rell_Break_the_Mold_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Renekton": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Renekton_Reign_of_Anger_WR.png?d7f9f",
+    "Q": "https://leagueoflegends.com/en-us/images/Renekton_Reign_of_Anger_WR.png?d7f9f",
+    "W": "https://leagueoflegends.com/en-us/images/Renekton_Cull_the_Meek_WR.png?495e6",
+    "E": "https://leagueoflegends.com/en-us/images/Renekton_Cull_the_Meek_WR.png?495e6",
+    "R": "https://leagueoflegends.com/en-us/images/Renekton_Ruthless_Predator_WR.png?b8abb"
+  },
+  "Rengar": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Rengar_Unseen_Predator_WR.png?e7532",
+    "Q": "https://leagueoflegends.com/en-us/images/Rengar_Unseen_Predator_WR.png?e7532",
+    "W": "https://leagueoflegends.com/en-us/images/Rengar_Savagery_WR.png?0b312",
+    "E": "https://leagueoflegends.com/en-us/images/Rengar_Savagery_WR.png?0b312",
+    "R": "https://leagueoflegends.com/en-us/images/Rengar_Battle_Roar_WR.png?00e40"
+  },
+  "Riven": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Riven_Runic_Blade_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Riven_Runic_Blade_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Riven_Broken_Wings_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Riven_Broken_Wings_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Rumble": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Rumble_Junkyard_Titan_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Rumble_Junkyard_Titan_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Rumble_Flamespitter_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Rumble_Flamespitter_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Rumble_Scrap_Shield_WR.png"
+  },
+  "Ryze": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ryze_Arcane_Mastery_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ryze_Arcane_Mastery_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Samira": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Stun_icon_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Stun_icon_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Senna": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Basic_Attack.png?66a25",
+    "Q": "https://leagueoflegends.com/en-us/images/Basic_Attack.png?66a25",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_model.png"
+  },
+  "Seraphine": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Seraphine_Stage_Presence_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Seraphine_Stage_Presence_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Seraphine_High_Note_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Seraphine_High_Note_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Seraphine_Surround_Sound_WR.png"
+  },
+  "Sett": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Sett_Pit_Grit_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Sett_Pit_Grit_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Sett_Knuckle_Down_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Sett_Knuckle_Down_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Health_icon.png"
+  },
+  "Shen": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Shen_Ki_Barrier_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Shen_Ki_Barrier_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Shyvana": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Shyvana_Fury_of_the_Dragonborn_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Shyvana_Fury_of_the_Dragonborn_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Shyvana_Twin_Bite_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Shyvana_Twin_Bite_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Shyvana_Dragon%27s_Descent_WR.png"
+  },
+  "Singed": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Singed_Noxious_Slipstream_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Singed_Noxious_Slipstream_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Sion": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Health_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Health_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Sion_Death_Surge_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Sion_Decimating_Smash_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Sion_Decimating_Smash_WR.png"
+  },
+  "Sivir": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Sivir_Fleet_of_Foot_WR.png?6ff52",
+    "Q": "https://leagueoflegends.com/en-us/images/Sivir_Fleet_of_Foot_WR.png?6ff52",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Sivir_Ricochet_WR.png?e8afe"
+  },
+  "Skarner": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Skarner_Threads_of_Vibration_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Skarner_Threads_of_Vibration_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Smolder": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Smolder_Dragon_Practice_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Smolder_Dragon_Practice_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Smolder_Achooo%21_WR.png"
+  },
+  "Sona": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Cooldown_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Cooldown_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Soraka": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Soraka_Salvation_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Soraka_Salvation_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Soraka_Astral_Infusion_WR.png"
+  },
+  "Swain": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Swain_Ravenous_Flock_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Swain_Ravenous_Flock_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Swain_Death%27s_Hand_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Swain_Death%27s_Hand_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Swain_Vision_of_Empire_WR.png"
+  },
+  "Sylas": {},
+  "Syndra": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Syndra_Transcendent_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Syndra_Transcendent_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Syndra_Dark_Sphere_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Syndra_Dark_Sphere_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Syndra_Force_of_Will_WR.png"
+  },
+  "Taliyah": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Taliyah_Rock_Surfing_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Taliyah_Rock_Surfing_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Talon": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Talon_Blade%27s_End_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Talon_Blade%27s_End_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Teemo": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Teemo_Toxic_Shot_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Teemo_Toxic_Shot_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Movement_speed_icon.png"
+  },
+  "Thresh": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Thresh_Damnation_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Thresh_Damnation_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Thresh_Death_Sentence_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Thresh_Death_Sentence_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Thresh_Dark_Passage_WR.png"
+  },
+  "Tristana": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Tristana_Draw_a_Bead_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Tristana_Draw_a_Bead_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Tristana_Rapid_Fire_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Tristana_Rapid_Fire_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Tristana_Rocket_Jump_WR.png"
+  },
+  "Tryndamere": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Attack_damage_icon.svg?51c73",
+    "E": "https://leagueoflegends.com/en-us/images/Attack_damage_icon.svg?51c73",
+    "R": "https://leagueoflegends.com/en-us/images/Tryndamere_Mocking_Shout_WR.png"
+  },
+  "Twisted Fate": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Twisted_Fate_Loaded_Dice_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Twisted_Fate_Loaded_Dice_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Twisted_Fate_Wild_Cards_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Twisted_Fate_Wild_Cards_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Twisted_Fate_Pick_a_Card_WR.png"
+  },
+  "Twitch": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/On-hit_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/On-hit_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Twitch_Ambush_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Twitch_Ambush_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Twitch_Venom_Cask_WR.png"
+  },
+  "Urgot": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Champion_icon.png"
+  },
+  "Varus": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Varus_Living_Vengeance_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Varus_Living_Vengeance_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Varus_Piercing_Arrow_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Varus_Piercing_Arrow_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/On-hit_icon.png"
+  },
+  "Vayne": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Vayne_Night_Hunter_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Vayne_Night_Hunter_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Vayne_Tumble_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Vayne_Tumble_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/On-hit_icon.png"
+  },
+  "Veigar": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Champion_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Veigar_Baleful_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Veigar_Baleful_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Veigar_Phenomenal_Evil_Power_WR.png"
+  },
+  "Vel'Koz": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Vel%27Koz_Organic_Deconstruction_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Vel%27Koz_Organic_Deconstruction_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Vex": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Knockdown_icon.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Knockdown_icon.png",
+    "W": "https://leagueoflegends.com/en-us/images/Vex_Mistral_Bolt_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Vex_Mistral_Bolt_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Vex_Personal_Space_WR.png"
+  },
+  "Vi": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Vi_Denting_Blows_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Vi_Denting_Blows_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Vi_Vault_Breaker_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Vi_Vault_Breaker_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Vi_Blast_Shield_WR.png"
+  },
+  "Viego": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Viego_Sovereign%27s_Domination_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Viego_Sovereign%27s_Domination_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/On-hit_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/On-hit_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Viego_Spectral_Maw_WR.png"
+  },
+  "Viktor": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Viktor_Glorious_Evolution_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Viktor_Glorious_Evolution_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_model.png",
+    "R": "https://leagueoflegends.com/en-us/images/Viktor_Gravity_Field_WR.png"
+  },
+  "Vladimir": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Vladimir_Crimson_Pact_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Vladimir_Crimson_Pact_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Volibear": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Volibear_The_Relentless_Storm_WR.png?7516c",
+    "Q": "https://leagueoflegends.com/en-us/images/Volibear_The_Relentless_Storm_WR.png?7516c",
+    "W": "https://leagueoflegends.com/en-us/images/Volibear_Thundering_Smash_WR.png?efb89",
+    "E": "https://leagueoflegends.com/en-us/images/Volibear_Thundering_Smash_WR.png?efb89",
+    "R": "https://leagueoflegends.com/en-us/images/Volibear_Frenzied_Maul_WR.png?370d8"
+  },
+  "Warwick": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Warwick_Eternal_Hunger_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Warwick_Eternal_Hunger_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png"
+  },
+  "Wukong": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Wukong_Stone_Skin_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Wukong_Stone_Skin_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Cooldown_reduction_icon.png",
+    "E": "https://leagueoflegends.com/en-us/images/Cooldown_reduction_icon.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_icon.png"
+  },
+  "Xayah": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Xayah_Clean_Cuts_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Xayah_Clean_Cuts_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Xayah_Double_Daggers_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Xayah_Double_Daggers_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Xayah_Deadly_Plumage_WR.png"
+  },
+  "Xin Zhao": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Xin_Zhao_Determination_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Xin_Zhao_Determination_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Xin_Zhao_Three_Talon_Strike_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Xin_Zhao_Three_Talon_Strike_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Attack_speed_icon.png"
+  },
+  "Yasuo": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Yasuo_Way_of_the_Wanderer_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Yasuo_Way_of_the_Wanderer_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Yasuo_Steel_Tempest_3_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Yasuo_Steel_Tempest_3_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Yasuo_Wind_Wall_WR.png"
+  },
+  "Yone": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Yone_Way_of_the_Hunter_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Yone_Way_of_the_Hunter_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Yone_Mortal_Steel_2_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Yone_Mortal_Steel_2_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Yone_Spirit_Cleave_WR.png"
+  },
+  "Yunara": {},
+  "Yuumi": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Yuumi_Feline_Friendship.png?40b7c",
+    "Q": "https://leagueoflegends.com/en-us/images/Yuumi_Feline_Friendship.png?40b7c",
+    "W": "https://leagueoflegends.com/en-us/images/Yuumi_Prowling_Projectile_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Yuumi_Prowling_Projectile_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Yuumi_You_and_Me%21_WR.png"
+  },
+  "Zed": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Zed_Contempt_for_the_Weak_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Zed_Contempt_for_the_Weak_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Zed_Razor_Shuriken_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Zed_Razor_Shuriken_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Energy_icon.svg?db276"
+  },
+  "Zeri": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Zeri_Living_Battery_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Zeri_Living_Battery_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Zeri_Lightning_Crash_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Zeri_Electrocute%21_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Zeri_Electrocute%21_WR.png"
+  },
+  "Ziggs": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Ziggs_Short_Fuse_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Ziggs_Short_Fuse_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Range_center.png"
+  },
+  "Zilean": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Zilean_Time_in_a_Bottle_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Zilean_Time_in_a_Bottle_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Zilean_Time_Bomb_WR.png",
+    "E": "https://leagueoflegends.com/en-us/images/Zilean_Time_Bomb_WR.png",
+    "R": "https://leagueoflegends.com/en-us/images/Zilean_Twisted_Timeflow_WR.png"
+  },
+  "Zoe": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Zoe_More_Sparkles%21_WR.png",
+    "Q": "https://leagueoflegends.com/en-us/images/Zoe_More_Sparkles%21_WR.png",
+    "W": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "E": "https://leagueoflegends.com/en-us/images/Range_center.png",
+    "R": "https://leagueoflegends.com/en-us/images/Summoner_spell_icon.png"
+  },
+  "Zyra": {
+    "PASSIVE": "https://leagueoflegends.com/en-us/images/Zyra_Garden_of_Thorns_WR.png?eb127",
+    "Q": "https://leagueoflegends.com/en-us/images/Zyra_Garden_of_Thorns_WR.png?eb127",
+    "W": "https://leagueoflegends.com/en-us/images/Zyra_Deadly_Spines_WR.png?5d45d",
+    "E": "https://leagueoflegends.com/en-us/images/Zyra_Deadly_Spines_WR.png?5d45d",
+    "R": "https://leagueoflegends.com/en-us/images/Zyra_Rampant_Growth_WR.png"
+  }
+}
