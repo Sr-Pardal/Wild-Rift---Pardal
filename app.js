@@ -69,7 +69,7 @@ window.PARDAL = {
       fetch("base/en/itens_dados.json").then(function(r) { return r.json(); }),
       fetch("base/pt/itens_dados.json").then(function(r) { return r.json(); }),
       fetch("base/pt/itens_receitas.json").then(function(r) { return r.json(); }),
-      fetch("base/pt/runas.json").then(function(r) { return r.json(); }),
+      fetch("base/pt/runas_pt.json").then(function(r) { return r.json(); }),
       fetch("base/pt/feiticos.json").then(function(r) { return r.json(); })
     ]);
 
