@@ -12,6 +12,7 @@
     rotaAtiva: "ALL",
     campeaoAtual: null,
     abaItem: "Todos",
+    abaDetalhe: "desc",
     buscaItem: "",
     itemInspecionado: null,
     build: [null, null, null, null, null, null],
@@ -43,6 +44,13 @@
     var alvo = norm(chave);
     var k = Object.keys(obj).find(function(x) { return norm(x) === alvo; });
     return k ? obj[k] : svgFallback(chave);
+  }
+
+  function criarEl(tag, css, texto) {
+    var el = document.createElement(tag);
+    if (css) el.style.cssText = css;
+    if (texto !== undefined) el.textContent = texto;
+    return el;
   }
 
   async function carregarTudo() {
@@ -89,7 +97,7 @@
           tituloPt: pt.tituloPt || c.tituloEn || "",
           classesRiot: c.classesRiot || [],
           classePt: window.TAGS_RIOT ? window.TAGS_RIOT.classesPt(c.classesRiot) : "",
-          rota: window.TAGS_RIOT ? window.TAGS_RIOT.rota(c.nomeEn) : "MID",
+          rota: window.TAGS_RIOT ? window.TAGS_RIOT.rota(c.nomeEn, c.classesRiot) : "MID",
           img: buscarArte("campeoes", c.nomeEn),
           skillsPt: skPt,
           skillsEn: skEn
@@ -127,12 +135,6 @@
     } catch (err) {
       document.getElementById("contadorBase").textContent = "Erro ao carregar base: " + err.message;
     }
-  }
-  function criarEl(tag, css, texto) {
-    var el = document.createElement(tag);
-    if (css) el.style.cssText = css;
-    if (texto !== undefined) el.textContent = texto;
-    return el;
   }
 
   function iniciarTelaHome() {
@@ -223,10 +225,12 @@
 
     var listaSk = document.getElementById("listaSkills");
     listaSk.innerHTML = "";
+    var mapaSk = BASE.artes.skills[c.id] || BASE.artes.skills[c.nomeEn] || {};
+
     (c.skillsPt || []).forEach(function(s) {
       var box = criarEl("div", "background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 14px;margin-bottom:10px;display:flex;gap:12px;align-items:flex-start;");
       var imgSk = document.createElement("img");
-      imgSk.src = (BASE.artes.skills[c.id] && BASE.artes.skills[c.id][s.tecla]) || svgFallback(s.tecla);
+      imgSk.src = mapaSk[s.tecla] || svgFallback(s.tecla);
       imgSk.style.cssText = "width:46px;height:46px;border-radius:8px;border:2px solid #0f1b33;flex-shrink:0;";
       imgSk.onerror = function() { this.src = svgFallback(s.tecla); };
 
@@ -241,23 +245,144 @@
 
     renderizarPainelTatico();
   }
-
   function renderizarBlocoLoja(container) {
     var sec = criarEl("div", "background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:18px;margin-bottom:18px;");
-    sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.05rem;color:#0f1b33;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "1. Loja & Build do Campeão (5 Categorias Clássicas)"));
+    sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.05rem;color:#0f1b33;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "1. Loja de Itens (Wild Rift)"));
 
-    // Slots da Build (6 espacos)
-    var barSlots = criarEl("div", "display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#0f1b33;padding:12px;border-radius:8px;margin-bottom:14px;");
+    var lojaShell = criarEl("div", "background:#09111e;border:2px solid #1e293b;border-radius:10px;overflow:hidden;color:#f8fafc;");
+    var corpoLoja = criarEl("div", "display:grid;grid-template-columns:135px 1fr 290px;min-height:370px;");
+    if (window.innerWidth < 860) corpoLoja.style.gridTemplateColumns = "1fr";
+
+    var colAbas = criarEl("div", "background:#0b1526;border-right:1px solid #1e293b;display:flex;flex-direction:column;padding:8px 0;");
+    ["Todos", "Físico", "Mágico", "Defesa", "Suporte", "Botas"].forEach(function(aba) {
+      var ativo = ESTADO.abaItem === aba;
+      var btn = criarEl("button", "text-align:left;padding:12px 16px;border:none;border-left:4px solid " + (ativo ? "#f59e0b" : "transparent") + ";background:" + (ativo ? "#132238" : "transparent") + ";color:" + (ativo ? "#f59e0b" : "#94a3b8") + ";font-weight:800;font-size:0.78rem;text-transform:uppercase;cursor:pointer;", aba);
+      btn.onclick = function() {
+        ESTADO.abaItem = aba;
+        renderizarPainelTatico();
+      };
+      colAbas.appendChild(btn);
+    });
+
+    var colCentro = criarEl("div", "padding:14px;display:flex;flex-direction:column;background:#09111e;");
+    var inp = document.createElement("input");
+    inp.placeholder = "Buscar item...";
+    inp.value = ESTADO.buscaItem;
+    inp.style.cssText = "width:100%;padding:9px 12px;background:#0f1b33;border:1px solid #334155;border-radius:6px;color:#fff;font-size:0.85rem;margin-bottom:12px;outline:none;";
+    inp.oninput = function() {
+      ESTADO.buscaItem = this.value;
+      renderizarPainelTatico();
+    };
+    colCentro.appendChild(inp);
+
+    colCentro.appendChild(criarEl("div", "font-size:0.72rem;font-weight:800;color:#94a3b8;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;", "APRIMORADO(A) — " + ESTADO.abaItem.toUpperCase()));
+
+    var gradeItens = criarEl("div", "display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));grid-auto-rows:74px;align-content:start;gap:10px;max-height:290px;overflow-y:auto;padding-right:6px;");
+    var qItem = norm(ESTADO.buscaItem);
+
+    BASE.itens.forEach(function(it) {
+      if (ESTADO.abaItem !== "Todos" && it.abas.indexOf(ESTADO.abaItem) === -1) return;
+      if (qItem && norm(it.nomePt).indexOf(qItem) === -1 && norm(it.nomeEn).indexOf(qItem) === -1) return;
+
+      var sel = ESTADO.itemInspecionado && ESTADO.itemInspecionado.id === it.id;
+      var cardIt = criarEl("div", "display:flex;flex-direction:column;align-items:center;cursor:pointer;");
+      var moldura = criarEl("div", "width:52px;height:52px;border-radius:6px;overflow:hidden;border:2px solid " + (sel ? "#f59e0b" : "#334155") + ";background:#132238;box-shadow:" + (sel ? "0 0 10px rgba(245,158,11,0.5)" : "none") + ";");
+      var im = document.createElement("img");
+      im.src = it.img;
+      im.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+      moldura.appendChild(im);
+
+      cardIt.appendChild(moldura);
+      cardIt.appendChild(criarEl("span", "font-size:0.72rem;font-weight:700;color:" + (sel ? "#f59e0b" : "#cbd5e1") + ";margin-top:3px;", it.preco));
+
+      cardIt.onclick = function() {
+        ESTADO.itemInspecionado = it;
+        renderizarPainelTatico();
+      };
+      cardIt.ondblclick = function() {
+        var livre = ESTADO.build.indexOf(null);
+        if (livre !== -1) ESTADO.build[livre] = it;
+        renderizarPainelTatico();
+      };
+      gradeItens.appendChild(cardIt);
+    });
+    colCentro.appendChild(gradeItens);
+
+    var colDir = criarEl("div", "background:#0b1526;border-left:1px solid #1e293b;padding:14px;display:flex;flex-direction:column;");
+    var tabsDir = criarEl("div", "display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #1e293b;margin-bottom:12px;");
+
+    var tabDesc = criarEl("button", "padding:8px;border:none;background:transparent;font-weight:800;font-size:0.78rem;cursor:pointer;color:" + (ESTADO.abaDetalhe === "desc" ? "#f59e0b" : "#64748b") + ";border-bottom:2px solid " + (ESTADO.abaDetalhe === "desc" ? "#f59e0b" : "transparent") + ";", "= Descrição");
+    tabDesc.onclick = function() { ESTADO.abaDetalhe = "desc"; renderizarPainelTatico(); };
+
+    var tabConst = criarEl("button", "padding:8px;border:none;background:transparent;font-weight:800;font-size:0.78rem;cursor:pointer;color:" + (ESTADO.abaDetalhe === "const" ? "#f59e0b" : "#64748b") + ";border-bottom:2px solid " + (ESTADO.abaDetalhe === "const" ? "#f59e0b" : "transparent") + ";", "^ Construção");
+    tabConst.onclick = function() { ESTADO.abaDetalhe = "const"; renderizarPainelTatico(); };
+
+    tabsDir.appendChild(tabDesc);
+    tabsDir.appendChild(tabConst);
+    colDir.appendChild(tabsDir);
+
+    var conteudoDir = criarEl("div", "flex:1;overflow-y:auto;font-size:0.8rem;");
+    var alvo = ESTADO.itemInspecionado || BASE.itens[0];
+    if (alvo) {
+      var topoIt = "<div style='display:flex;gap:10px;align-items:center;margin-bottom:10px;'>" +
+        "<img src='" + alvo.img + "' style='width:46px;height:46px;border-radius:6px;border:2px solid #f59e0b;'>" +
+        "<div><div style='font-weight:800;color:#fff;font-size:0.92rem;'>" + alvo.nomePt + "</div>" +
+        "<div style='color:#f59e0b;font-weight:700;font-size:0.78rem;'>" + alvo.preco + " ouro</div></div></div>";
+
+      if (ESTADO.abaDetalhe === "desc") {
+        conteudoDir.innerHTML = topoIt +
+          "<div style='color:#38bdf8;font-weight:700;margin-bottom:8px;line-height:1.4;'>" + (alvo.statusPt || []).join(" | ") + "</div>" +
+          "<div style='color:#cbd5e1;line-height:1.48;'>" + alvo.passivaPt + "</div>";
+      } else {
+        var rec = BASE.receitas[alvo.id];
+        var listaComps = (rec && rec.componentes && rec.componentes.length) ? rec.componentes : [];
+        var arvoreHtml = listaComps.length
+          ? listaComps.map(function(c) {
+              var cId = c.id || c;
+              var cNome = c.nomePt || c;
+              var cImg = buscarArte("itens", cId);
+              return "<div style='display:flex;align-items:center;gap:8px;background:#132238;padding:6px 10px;border-radius:6px;border:1px solid #334155;margin-bottom:6px;'>" +
+                "<img src='" + cImg + "' style='width:30px;height:30px;border-radius:4px;'>" +
+                "<span style='color:#f8fafc;font-weight:700;'>" + cNome + "</span></div>";
+            }).join("")
+          : "<div style='color:#94a3b8;'>Item básico ou sem componentes registrados.</div>";
+
+        conteudoDir.innerHTML = topoIt + "<div style='color:#f59e0b;font-weight:800;margin-bottom:8px;font-size:0.76rem;text-transform:uppercase;'>Receita de Construção:</div>" + arvoreHtml;
+      }
+    }
+    colDir.appendChild(conteudoDir);
+
+    if (alvo) {
+      var btnAdd = criarEl("button", "margin-top:12px;width:100%;padding:10px;background:#f59e0b;color:#09111e;border:none;border-radius:6px;font-weight:900;font-size:0.84rem;cursor:pointer;", "+ Colocar na Prévia");
+      btnAdd.onclick = function() {
+        var livre = ESTADO.build.indexOf(null);
+        if (livre !== -1) {
+          ESTADO.build[livre] = alvo;
+          renderizarPainelTatico();
+        }
+      };
+      colDir.appendChild(btnAdd);
+    }
+
+    corpoLoja.appendChild(colAbas);
+    corpoLoja.appendChild(colCentro);
+    corpoLoja.appendChild(colDir);
+    lojaShell.appendChild(corpoLoja);
+
+    var rodape = criarEl("div", "background:#0b1526;border-top:1px solid #1e293b;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;");
+    rodape.appendChild(criarEl("div", "font-size:0.72rem;font-weight:900;color:#94a3b8;text-transform:uppercase;line-height:1.2;", "PRÉVIA DA ITEMIZAÇÃO"));
+
+    var slotsWrap = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;");
     ESTADO.build.forEach(function(item, idx) {
-      var slot = criarEl("div", "width:54px;height:54px;border-radius:8px;border:2px solid " + (item ? "#f59e0b" : "#334155") + ";background:#1e293b;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative;");
+      var slot = criarEl("div", "width:46px;height:46px;border-radius:6px;border:2px solid " + (item ? "#f59e0b" : "#1e293b") + ";background:#132238;display:flex;align-items:center;justify-content:center;cursor:pointer;");
       slot.title = item ? (item.nomePt + " (Clique para remover)") : ("Slot " + (idx + 1));
       if (item) {
         var im = document.createElement("img");
         im.src = item.img;
-        im.style.cssText = "width:100%;height:100%;border-radius:6px;object-fit:cover;";
+        im.style.cssText = "width:100%;height:100%;border-radius:4px;object-fit:cover;";
         slot.appendChild(im);
       } else {
-        slot.appendChild(criarEl("span", "color:#64748b;font-weight:800;font-size:0.75rem;", (idx + 1) + "º"));
+        slot.appendChild(criarEl("span", "color:#475569;font-weight:800;font-size:0.78rem;", String(idx + 1)));
       }
       slot.onclick = function() {
         if (ESTADO.build[idx]) {
@@ -265,293 +390,200 @@
           renderizarPainelTatico();
         }
       };
-      barSlots.appendChild(slot);
+      slotsWrap.appendChild(slot);
     });
+    rodape.appendChild(slotsWrap);
 
-    var btnLimpar = criarEl("button", "margin-left:auto;background:#dc2626;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-weight:700;cursor:pointer;font-size:0.78rem;", "Limpar Build");
+    var btnLimpar = criarEl("button", "margin-left:auto;background:#dc2626;color:#fff;border:none;padding:7px 12px;border-radius:5px;font-weight:700;cursor:pointer;font-size:0.75rem;", "Limpar Prévia");
     btnLimpar.onclick = function() {
       ESTADO.build = [null, null, null, null, null, null];
       renderizarPainelTatico();
     };
-    barSlots.appendChild(btnLimpar);
-    sec.appendChild(barSlots);
+    rodape.appendChild(btnLimpar);
 
-    // Barra de Abas (5 Abas Classicas) + Busca
-    var barFiltros = criarEl("div", "display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;align-items:center;");
-    ["Todos", "Físico", "Mágico", "Defesa", "Suporte", "Botas"].forEach(function(aba) {
-      var b = criarEl("button", "padding:7px 12px;border-radius:5px;border:none;font-weight:700;font-size:0.78rem;cursor:pointer;background:" + (ESTADO.abaItem === aba ? "#0f1b33" : "#e2e8f0") + ";color:" + (ESTADO.abaItem === aba ? "#f59e0b" : "#334155") + ";", aba);
-      b.onclick = function() {
-        ESTADO.abaItem = aba;
-        renderizarPainelTatico();
-      };
-      barFiltros.appendChild(b);
-    });
+    lojaShell.appendChild(rodape);
+    sec.appendChild(lojaShell);
+    container.appendChild(sec);
+  }
 
-    var inp = document.createElement("input");
-    inp.placeholder = "Filtrar item por nome ou status...";
-    inp.value = ESTADO.buscaItem;
-    inp.style.cssText = "margin-left:auto;padding:7px 12px;border:1px solid #94a3b8;border-radius:6px;font-size:0.85rem;min-width:210px;";
-    inp.oninput = function() {
-      ESTADO.buscaItem = this.value;
-      renderizarPainelTatico();
-    };
-    barFiltros.appendChild(inp);
-    sec.appendChild(barFiltros);
-
-    // Grade de Itens + Painel de Inspecao (Receita + Status)
-    var split = criarEl("div", "display:grid;grid-template-columns:1fr 310px;gap:14px;");
-    if (window.innerWidth < 768) split.style.gridTemplateColumns = "1fr";
-
-    var gradeItens = criarEl("div", "display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));grid-auto-rows:54px;align-content:start;gap:8px;max-height:300px;overflow-y:auto;padding:10px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;");
-    var qItem = norm(ESTADO.buscaItem);
-
-    BASE.itens.forEach(function(it) {
-      if (ESTADO.abaItem !== "Todos" && it.abas.indexOf(ESTADO.abaItem) === -1) return;
-      if (qItem && norm(it.nomePt).indexOf(qItem) === -1 && norm(it.nomeEn).indexOf(qItem) === -1) return;
-
-      var btnIt = criarEl("div", "width:100%;height:54px;cursor:pointer;border-radius:6px;overflow:hidden;border:2px solid " + (ESTADO.itemInspecionado && ESTADO.itemInspecionado.id === it.id ? "#f59e0b" : "#cbd5e1") + ";background:#0f1b33;");
-      btnIt.title = it.nomePt + " (" + it.preco + "g)";
-      var im = document.createElement("img");
-      im.src = it.img;
-      im.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
-      btnIt.appendChild(im);
-
-      btnIt.onclick = function() {
-        ESTADO.itemInspecionado = it;
-        var livre = ESTADO.build.indexOf(null);
-        if (livre !== -1) ESTADO.build[livre] = it;
-        renderizarPainelTatico();
-      };
-      gradeItens.appendChild(btnIt);
-    });
-
-    // Painel Lateral do Item (Atributos + Receita Separada)
-    var insp = criarEl("div", "background:#0f1b33;color:#f8fafc;border-radius:8px;padding:14px;font-size:0.84rem;");
-    var alvo = ESTADO.itemInspecionado;
-    if (alvo) {
-      var rec = BASE.receitas[alvo.id];
-      var compsHtml = (rec && rec.componentes && rec.componentes.length)
-        ? "<div style='margin-top:10px;padding-top:8px;border-top:1px solid #334155;'><strong style='color:#f59e0b;'>Receita de Construção:</strong><div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;'>" +
-          rec.componentes.map(function(c) {
-            return "<span style='background:#1e293b;padding:3px 8px;border-radius:4px;font-size:0.76rem;border:1px solid #475569;'>" + (c.nomePt || c) + "</span>";
-          }).join("") + "</div></div>"
-        : "";
-
-insp.innerHTML = "" +
-"" +
-"" + alvo.nomePt + "Ouro: " + alvo.preco + "g • " + alvo.abas.join(" / ") + "" +
-"" + (alvo.statusPt || []).join(" • ") + "" +
-"" + alvo.passivaPt + "" + compsHtml;
-} else {
-insp.innerHTML = "Clique em qualquer item ao lado para equipar na build e ver seus atributos e receita.";
-}
-split.appendChild(gradeItens);
-split.appendChild(insp);
-sec.appendChild(split);
-container.appendChild(sec);
-}
-    function renderizarBlocoTimes(container) {
+  function renderizarBlocoTimes(container) {
     var sec = criarEl("div", "background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:18px;margin-bottom:18px;");
     sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.05rem;color:#0f1b33;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "2. Composição da Partida (5 Inimigos + 4 Aliados)"));
 
     var gridTimes = criarEl("div", "display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;");
-    if (window.innerWidth < 768) gridTimes.style.gridTemplateColumns = "1fr";
-
-    var boxInim = criarEl("div", "background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;padding:12px;");
-    boxInim.appendChild(criarEl("div", "font-weight:800;color:#991b1b;margin-bottom:8px;font-size:0.85rem;", "TIME INIMIGO (" + ESTADO.inimigos.length + "/5)"));
-
-    ESTADO.inimigos.forEach(function(item, idx) {
-      var row = criarEl("div", "display:flex;align-items:center;gap:8px;background:#fff;padding:6px 8px;border-radius:6px;margin-bottom:6px;border:1px solid #fecaca;");
-      var im = document.createElement("img");
-      im.src = item.champ.img;
-      im.style.cssText = "width:32px;height:32px;border-radius:5px;";
-      row.appendChild(im);
-      row.appendChild(criarEl("strong", "font-size:0.82rem;flex:1;", item.champ.nomePt));
-
-      var sel = document.createElement("select");
-      sel.style.cssText = "font-size:0.75rem;padding:3px 6px;border-radius:4px;border:1px solid #cbd5e1;";
-      ["Normal", "Feedado", "Muito Feedado"].forEach(function(st) {
-        var op = document.createElement("option");
-        op.value = st;
-        op.textContent = st;
-        if (item.state === st) op.selected = true;
-        sel.appendChild(op);
-      });
-      sel.onchange = function() {
-        ESTADO.inimigos[idx].state = this.value;
-        renderizarPainelTatico();
-      };
-      row.appendChild(sel);
-
-      var del = criarEl("button", "background:#dc2626;color:#fff;border:none;border-radius:4px;padding:3px 7px;cursor:pointer;font-weight:700;", "X");
-      del.onclick = function() {
-        ESTADO.inimigos.splice(idx, 1);
-        renderizarPainelTatico();
-      };
-      row.appendChild(del);
-      boxInim.appendChild(row);
-    });
-
-    var boxAli = criarEl("div", "background:#eff6ff;border:1px solid #93c5fd;border-radius:8px;padding:12px;");
-    boxAli.appendChild(criarEl("div", "font-weight:800;color:#1e40af;margin-bottom:8px;font-size:0.85rem;", "SEUS ALIADOS (" + ESTADO.aliados.length + "/4)"));
-
-    ESTADO.aliados.forEach(function(cAl, idx) {
-      var row = criarEl("div", "display:flex;align-items:center;gap:8px;background:#fff;padding:6px 8px;border-radius:6px;margin-bottom:6px;border:1px solid #bfdbfe;");
-      var im = document.createElement("img");
-      im.src = cAl.img;
-      im.style.cssText = "width:32px;height:32px;border-radius:5px;";
-      row.appendChild(im);
-      row.appendChild(criarEl("strong", "font-size:0.82rem;flex:1;", cAl.nomePt));
-
-      var del = criarEl("button", "background:#2563eb;color:#fff;border:none;border-radius:4px;padding:3px 7px;cursor:pointer;font-weight:700;", "X");
-      del.onclick = function() {
-        ESTADO.aliados.splice(idx, 1);
-        renderizarPainelTatico();
-      };
-      row.appendChild(del);
-      boxAli.appendChild(row);
-    });
-
-    gridTimes.appendChild(boxInim);
-    gridTimes.appendChild(boxAli);
-    sec.appendChild(gridTimes);
-
-    var barAdd = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;align-items:center;");
-    var inpBusca = document.createElement("input");
-    inpBusca.placeholder = "Digite o nome do campeão para adicionar...";
-    inpBusca.style.cssText = "padding:8px 12px;border:1px solid #94a3b8;border-radius:6px;font-size:0.85rem;flex:1;min-width:200px;";
-
-    var sugestoes = criarEl("div", "display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;");
-    inpBusca.oninput = function() {
-      sugestoes.innerHTML = "";
-      var q = norm(this.value);
-      if (!q) return;
-      BASE.campeoes.filter(function(x) {
-        return x.id !== ESTADO.campeaoAtual.id && (norm(x.nomePt).indexOf(q) !== -1 || norm(x.nomeEn).indexOf(q) !== -1);
-      }).slice(0, 8).forEach(function(cand) {
-        var chip = criarEl("div", "display:flex;align-items:center;gap:6px;background:#0f1b33;color:#fff;padding:4px 8px;border-radius:6px;font-size:0.78rem;");
-        chip.appendChild(criarEl("span", "font-weight:700;", cand.nomePt));
-
-        var bIn = criarEl("button", "background:#dc2626;color:#fff;border:none;border-radius:4px;padding:2px 6px;cursor:pointer;font-weight:700;font-size:0.72rem;", "+ Inimigo");
-        bIn.onclick = function() {
-          if (ESTADO.inimigos.length < 5 && !ESTADO.inimigos.some(function(e) { return e.champ.id === cand.id; })) {
-            ESTADO.inimigos.push({ champ: cand, state: "Normal" });
-            inpBusca.value = "";
-            sugestoes.innerHTML = "";
-            renderizarPainelTatico();
-          }
-        };
-
-        var bAl = criarEl("button", "background:#2563eb;color:#fff;border:none;border-radius:4px;padding:2px 6px;cursor:pointer;font-weight:700;font-size:0.72rem;", "+ Aliado");
-        bAl.onclick = function() {
-          if (ESTADO.aliados.length < 4 && !ESTADO.aliados.some(function(a) { return a.id === cand.id; })) {
-            ESTADO.aliados.push(cand);
-            inpBusca.value = "";
-            sugestoes.innerHTML = "";
-            renderizarPainelTatico();
-          }
-        };
-
-        chip.appendChild(bIn);
-        chip.appendChild(bAl);
-        sugestoes.appendChild(chip);
-      });
-    };
-
-    barAdd.appendChild(inpBusca);
-    sec.appendChild(barAdd);
-    sec.appendChild(sugestoes);
-    container.appendChild(sec);
-  }
-
-  function renderizarBlocoRunas(container) {
-    var sec = criarEl("div", "background:#0f1b33;color:#f8fafc;border-radius:10px;padding:18px;margin-bottom:18px;border:1px solid #334155;");
-    sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.05rem;color:#f59e0b;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "3. Runas & Feitiços de Invocador"));
-
-    var R = ESTADO.runas;
-    var slotsBox = criarEl("div", "display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;");
-
-    [
-      { k: "essencial", label: "Essencial", val: R.essencial },
-      { k: "slot1", label: "Slot 1", val: R.slot1 },
-      { k: "slot2", label: "Slot 2", val: R.slot2 },
-      { k: "slot3", label: "Slot 3", val: R.slot3 },
-      { k: "secundaria", label: "Secundária", val: R.secundaria }
-    ].forEach(function(s) {
-      var ativo = ESTADO.slotRunaAtivo === s.k;
-      var card = criarEl("div", "display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;cursor:pointer;background:#1e293b;border:2px solid " + (ativo ? "#f59e0b" : "#334155") + ";");
-      var im = document.createElement("img");
-      im.src = buscarArte("runas", s.val);
-      im.style.cssText = "width:32px;height:32px;border-radius:50%;";
-      card.appendChild(im);
-      var dadosR = BASE.runas[s.val];
-      card.appendChild(criarEl("div", "font-size:0.78rem;font-weight:700;", (dadosR && dadosR.nomePt) || s.val));
-      card.onclick = function() {
-        ESTADO.slotRunaAtivo = s.k;
-        renderizarPainelTatico();
-      };
-      slotsBox.appendChild(card);
-    });
-
-    [1, 2].forEach(function(num) {
-      var spVal = num === 1 ? R.spell1 : R.spell2;
-      var ativo = ESTADO.slotSpellAtivo === num;
-      var card = criarEl("div", "display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;cursor:pointer;background:#1e293b;border:2px solid " + (ativo ? "#38bdf8" : "#334155") + ";");
-      var im = document.createElement("img");
-      im.src = buscarArte("feiticos", spVal);
-      im.style.cssText = "width:32px;height:32px;border-radius:6px;";
-      card.appendChild(im);
-      var dadosS = BASE.feiticos[spVal];
-      card.appendChild(criarEl("div", "font-size:0.78rem;font-weight:700;color:#38bdf8;", (dadosS && dadosS.nomePt) || spVal));
-      card.onclick = function() {
-        ESTADO.slotSpellAtivo = num;
-        renderizarPainelTatico();
-      };
-      slotsBox.appendChild(card);
-    });
-
-    sec.appendChild(slotsBox);
-
-    var gradeRunas = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;");
-    Object.keys(BASE.runas).forEach(function(k) {
-      var rObj = BASE.runas[k];
-      var b = document.createElement("img");
-      b.src = buscarArte("runas", k);
-      b.title = rObj.nomePt || k;
-      b.style.cssText = "width:34px;height:34px;border-radius:50%;cursor:pointer;border:2px solid " + (R[ESTADO.slotRunaAtivo] === k ? "#f59e0b" : "transparent") + ";";
-      b.onclick = function() {
-        ESTADO.runas[ESTADO.slotRunaAtivo] = k;
-        renderizarPainelTatico();
-      };
-      gradeRunas.appendChild(b);
-    });
-    sec.appendChild(gradeRunas);
-
-    var gradeSpells = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;");
-    Object.keys(BASE.feiticos).forEach(function(sp) {
-      var sObj = BASE.feiticos[sp];
-      var b = document.createElement("img");
-      b.src = buscarArte("feiticos", sp);
-      b.title = sObj.nomePt || sp;
-      b.style.cssText = "width:34px;height:34px;border-radius:6px;cursor:pointer;border:2px solid #334155;";
-      b.onclick = function() {
-        if (ESTADO.slotSpellAtivo === 1) ESTADO.runas.spell1 = sp;
-        else ESTADO.runas.spell2 = sp;
-        renderizarPainelTatico();
-      };
-      gradeSpells.appendChild(b);
-    });
-    sec.appendChild(gradeSpells);
-
-    var runaAtualObj = BASE.runas[R[ESTADO.slotRunaAtivo]];
-    if (runaAtualObj) {
-      sec.appendChild(criarEl("div", "background:#1e293b;padding:10px 12px;border-radius:6px;font-size:0.82rem;color:#cbd5e1;line-height:1.45;", (runaAtualObj.nomePt || runaAtualObj.nomeEn) + ": " + runaAtualObj.descPt));
-    }
-
-    container.appendChild(sec);
-  }
-
-  function renderizarBlocoVeredito(container) {
+if (window.innerWidth < 768) gridTimes.style.gridTemplateColumns = "1fr";
+var boxInim = criarEl("div", "background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;padding:12px;");
+boxInim.appendChild(criarEl("div", "font-weight:800;color:#991b1b;margin-bottom:8px;font-size:0.85rem;", "TIME INIMIGO (" + ESTADO.inimigos.length + "/5)"));
+ESTADO.inimigos.forEach(function(item, idx) {
+var row = criarEl("div", "display:flex;align-items:center;gap:8px;background:#fff;padding:6px 8px;border-radius:6px;margin-bottom:6px;border:1px solid #fecaca;");
+var im = document.createElement("img");
+im.src = item.champ.img;
+im.style.cssText = "width:32px;height:32px;border-radius:5px;";
+row.appendChild(im);
+row.appendChild(criarEl("strong", "font-size:0.82rem;flex:1;", item.champ.nomePt));
+var sel = document.createElement("select");
+sel.style.cssText = "font-size:0.75rem;padding:3px 6px;border-radius:4px;border:1px solid #cbd5e1;";
+["Normal", "Feedado", "Muito Feedado"].forEach(function(st) {
+var op = document.createElement("option");
+op.value = st;
+op.textContent = st;
+if (item.state === st) op.selected = true;
+sel.appendChild(op);
+});
+sel.onchange = function() {
+ESTADO.inimigos[idx].state = this.value;
+renderizarPainelTatico();
+};
+row.appendChild(sel);
+var del = criarEl("button", "background:#dc2626;color:#fff;border:none;border-radius:4px;padding:3px 7px;cursor:pointer;font-weight:700;", "X");
+del.onclick = function() {
+ESTADO.inimigos.splice(idx, 1);
+renderizarPainelTatico();
+};
+row.appendChild(del);
+boxInim.appendChild(row);
+});
+var boxAli = criarEl("div", "background:#eff6ff;border:1px solid #93c5fd;border-radius:8px;padding:12px;");
+boxAli.appendChild(criarEl("div", "font-weight:800;color:#1e40af;margin-bottom:8px;font-size:0.85rem;", "SEUS ALIADOS (" + ESTADO.aliados.length + "/4)"));
+ESTADO.aliados.forEach(function(cAl, idx) {
+var row = criarEl("div", "display:flex;align-items:center;gap:8px;background:#fff;padding:6px 8px;border-radius:6px;margin-bottom:6px;border:1px solid #bfdbfe;");
+var im = document.createElement("img");
+im.src = cAl.img;
+im.style.cssText = "width:32px;height:32px;border-radius:5px;";
+row.appendChild(im);
+row.appendChild(criarEl("strong", "font-size:0.82rem;flex:1;", cAl.nomePt));
+var del = criarEl("button", "background:#2563eb;color:#fff;border:none;border-radius:4px;padding:3px 7px;cursor:pointer;font-weight:700;", "X");
+del.onclick = function() {
+ESTADO.aliados.splice(idx, 1);
+renderizarPainelTatico();
+};
+row.appendChild(del);
+boxAli.appendChild(row);
+});
+gridTimes.appendChild(boxInim);
+gridTimes.appendChild(boxAli);
+sec.appendChild(gridTimes);
+var barAdd = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;align-items:center;");
+var inpBusca = document.createElement("input");
+inpBusca.placeholder = "Digite o nome do campeão para adicionar...";
+inpBusca.style.cssText = "padding:8px 12px;border:1px solid #94a3b8;border-radius:6px;font-size:0.85rem;flex:1;min-width:200px;";
+var sugestoes = criarEl("div", "display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;");
+inpBusca.oninput = function() {
+sugestoes.innerHTML = "";
+var q = norm(this.value);
+if (!q) return;
+BASE.campeoes.filter(function(x) {
+return x.id !== ESTADO.campeaoAtual.id && (norm(x.nomePt).indexOf(q) !== -1 || norm(x.nomeEn).indexOf(q) !== -1);
+}).slice(0, 8).forEach(function(cand) {
+var chip = criarEl("div", "display:flex;align-items:center;gap:6px;background:#0f1b33;color:#fff;padding:4px 8px;border-radius:6px;font-size:0.78rem;");
+chip.appendChild(criarEl("span", "font-weight:700;", cand.nomePt));
+var bIn = criarEl("button", "background:#dc2626;color:#fff;border:none;border-radius:4px;padding:2px 6px;cursor:pointer;font-weight:700;font-size:0.72rem;", "+ Inimigo");
+bIn.onclick = function() {
+if (ESTADO.inimigos.length < 5 && !ESTADO.inimigos.some(function(e) { return e.champ.id === cand.id; })) {
+ESTADO.inimigos.push({ champ: cand, state: "Normal" });
+inpBusca.value = "";
+sugestoes.innerHTML = "";
+renderizarPainelTatico();
+}
+};
+var bAl = criarEl("button", "background:#2563eb;color:#fff;border:none;border-radius:4px;padding:2px 6px;cursor:pointer;font-weight:700;font-size:0.72rem;", "+ Aliado");
+bAl.onclick = function() {
+if (ESTADO.aliados.length < 4 && !ESTADO.aliados.some(function(a) { return a.id === cand.id; })) {
+ESTADO.aliados.push(cand);
+inpBusca.value = "";
+sugestoes.innerHTML = "";
+renderizarPainelTatico();
+}
+};
+chip.appendChild(bIn);
+chip.appendChild(bAl);
+sugestoes.appendChild(chip);
+});
+};
+barAdd.appendChild(inpBusca);
+sec.appendChild(barAdd);
+sec.appendChild(sugestoes);
+container.appendChild(sec);
+}
+function renderizarBlocoRunas(container) {
+var sec = criarEl("div", "background:#0f1b33;color:#f8fafc;border-radius:10px;padding:18px;margin-bottom:18px;border:1px solid #334155;");
+sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.05rem;color:#f59e0b;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "3. Runas & Feitiços de Invocador"));
+var R = ESTADO.runas;
+var slotsBox = criarEl("div", "display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;");
+[
+{ k: "essencial", val: R.essencial },
+{ k: "slot1", val: R.slot1 },
+{ k: "slot2", val: R.slot2 },
+{ k: "slot3", val: R.slot3 },
+{ k: "secundaria", val: R.secundaria }
+].forEach(function(s) {
+var ativo = ESTADO.slotRunaAtivo === s.k;
+var card = criarEl("div", "display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;cursor:pointer;background:#1e293b;border:2px solid " + (ativo ? "#f59e0b" : "#334155") + ";");
+var im = document.createElement("img");
+im.src = buscarArte("runas", s.val);
+im.style.cssText = "width:32px;height:32px;border-radius:50%;";
+card.appendChild(im);
+var dadosR = BASE.runas[s.val];
+card.appendChild(criarEl("div", "font-size:0.78rem;font-weight:700;", (dadosR && dadosR.nomePt) || s.val));
+card.onclick = function() {
+ESTADO.slotRunaAtivo = s.k;
+renderizarPainelTatico();
+};
+slotsBox.appendChild(card);
+});
+[1, 2].forEach(function(num) {
+var spVal = num === 1 ? R.spell1 : R.spell2;
+var ativo = ESTADO.slotSpellAtivo === num;
+var card = criarEl("div", "display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;cursor:pointer;background:#1e293b;border:2px solid " + (ativo ? "#38bdf8" : "#334155") + ";");
+var im = document.createElement("img");
+im.src = buscarArte("feiticos", spVal);
+im.style.cssText = "width:32px;height:32px;border-radius:6px;";
+card.appendChild(im);
+var dadosS = BASE.feiticos[spVal];
+card.appendChild(criarEl("div", "font-size:0.78rem;font-weight:700;color:#38bdf8;", (dadosS && dadosS.nomePt) || spVal));
+card.onclick = function() {
+ESTADO.slotSpellAtivo = num;
+renderizarPainelTatico();
+};
+slotsBox.appendChild(card);
+});
+sec.appendChild(slotsBox);
+var gradeRunas = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;");
+Object.keys(BASE.runas).forEach(function(k) {
+var rObj = BASE.runas[k];
+var b = document.createElement("img");
+b.src = buscarArte("runas", k);
+b.title = rObj.nomePt || k;
+b.style.cssText = "width:34px;height:34px;border-radius:50%;cursor:pointer;border:2px solid " + (R[ESTADO.slotRunaAtivo] === k ? "#f59e0b" : "transparent") + ";";
+b.onclick = function() {
+ESTADO.runas[ESTADO.slotRunaAtivo] = k;
+renderizarPainelTatico();
+};
+gradeRunas.appendChild(b);
+});
+sec.appendChild(gradeRunas);
+var gradeSpells = criarEl("div", "display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;");
+Object.keys(BASE.feiticos).forEach(function(sp) {
+var sObj = BASE.feiticos[sp];
+var b = document.createElement("img");
+b.src = buscarArte("feiticos", sp);
+b.title = sObj.nomePt || sp;
+b.style.cssText = "width:34px;height:34px;border-radius:6px;cursor:pointer;border:2px solid #334155;";
+b.onclick = function() {
+if (ESTADO.slotSpellAtivo === 1) ESTADO.runas.spell1 = sp;
+else ESTADO.runas.spell2 = sp;
+renderizarPainelTatico();
+};
+gradeSpells.appendChild(b);
+});
+sec.appendChild(gradeSpells);
+var runaAtualObj = BASE.runas[R[ESTADO.slotRunaAtivo]];
+if (runaAtualObj) {
+sec.appendChild(criarEl("div", "background:#1e293b;padding:10px 12px;border-radius:6px;font-size:0.82rem;color:#cbd5e1;line-height:1.45;", (runaAtualObj.nomePt || runaAtualObj.nomeEn) + ": " + runaAtualObj.descPt));
+}
+container.appendChild(sec);
+}
+function renderizarBlocoVeredito(container) {
 var sec = criarEl("div", "background:#fff;border:2px solid #0f1b33;border-radius:10px;padding:18px;margin-bottom:24px;");
 sec.appendChild(criarEl("h2", "margin:0 0 12px;font-size:1.1rem;color:#0f1b33;border-left:4px solid #f59e0b;padding-left:10px;text-transform:uppercase;", "4. Veredito Tático & Condição de Vitória"));
 var buildAtiva = ESTADO.build.filter(Boolean);
