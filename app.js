@@ -302,18 +302,18 @@
     var split = criarEl("div", "display:grid;grid-template-columns:1fr 310px;gap:14px;");
     if (window.innerWidth < 768) split.style.gridTemplateColumns = "1fr";
 
-    var gradeItens = criarEl("div", "display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;max-height:280px;overflow-y:auto;padding:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;");
+    var gradeItens = criarEl("div", "display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));grid-auto-rows:54px;align-content:start;gap:8px;max-height:300px;overflow-y:auto;padding:10px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;");
     var qItem = norm(ESTADO.buscaItem);
 
     BASE.itens.forEach(function(it) {
       if (ESTADO.abaItem !== "Todos" && it.abas.indexOf(ESTADO.abaItem) === -1) return;
       if (qItem && norm(it.nomePt).indexOf(qItem) === -1 && norm(it.nomeEn).indexOf(qItem) === -1) return;
 
-      var btnIt = criarEl("div", "cursor:pointer;border-radius:6px;overflow:hidden;border:2px solid " + (ESTADO.itemInspecionado && ESTADO.itemInspecionado.id === it.id ? "#f59e0b" : "#cbd5e1") + ";background:#0f1b33;");
+      var btnIt = criarEl("div", "width:100%;height:54px;cursor:pointer;border-radius:6px;overflow:hidden;border:2px solid " + (ESTADO.itemInspecionado && ESTADO.itemInspecionado.id === it.id ? "#f59e0b" : "#cbd5e1") + ";background:#0f1b33;");
       btnIt.title = it.nomePt + " (" + it.preco + "g)";
       var im = document.createElement("img");
       im.src = it.img;
-      im.style.cssText = "width:100%;height:50px;object-fit:cover;display:block;";
+      im.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
       btnIt.appendChild(im);
 
       btnIt.onclick = function() {
