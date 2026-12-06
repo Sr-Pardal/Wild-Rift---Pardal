@@ -1,0 +1,262 @@
+{
+  "Electrocute": {
+    "id": "Electrocute",
+    "nomeEn": "Electrocute",
+    "descEn": "Passive: Your basic attacks and abilities apply stacks against enemy champions hit, up to one per attack or cast. Applying 3 stacks to a target within 3 seconds will consume them to strike lightning that deals 60 – 210 (based on level) (+ 10% bonus AD) (+ 5% AP) Adaptive damage.Cooldown20 – 13 (based on level). seconds"
+  },
+  "Dark Harvest": {
+    "id": "Dark Harvest",
+    "nomeEn": "Dark Harvest",
+    "descEn": "Passive: Damaging attacks and abilities against an enemy champion below 50% health will deal 35 (+ 11 per stack) (+ 10% bonus AD) (+ 5% AP) bonus adaptive damage, then generate 1 stack.The cooldown reduces to 1 second upon scoring a champion takedown.Adaptive Damage: This effect deals either physical or magic damage depending on whether you have more bonus attack damage or ability power.Greater bonus attack damage → Physical damageGreater ability power → Magic damageIf the damage contribution of AD and AP are zero or otherwise equal, the damage type depends on the champion's adaptive type.Cooldown20 seconds"
+  },
+  "Empowerment": {
+    "id": "Empowerment",
+    "nomeEn": "Empowerment",
+    "descEn": "Passive: Basic attacks on-hit against enemy champions inflict a stack lasting 4 seconds, refreshing on subsequent hits, expiring upon attacking a new champion, and stacking up to 3 times. The third stack consumes them all to deal 40 – 165 (based on level) bonus adaptive damage and grant you 8% increased damage against champions until 5 seconds after exiting champion combat."
+  },
+  "Lethal Tempo": {
+    "id": "Lethal Tempo",
+    "nomeEn": "Lethal Tempo",
+    "descEn": "Passive: Your basic attacks on-attack against champions generate a stack lasting 6 seconds, refreshing on subsequent attacks and stacking up to 6 times. For each stack, gain ( 6% / 4.8%) bonus attack speed, up to a maximum ( 36% / 28.8%) attack speed.While at max stacks, basic attacks are empowered to fire a bolt at the target on-attack that deals them ( 9 – 30 / 6 – 20) (based on level) bonus adaptive damage upon arrival, increased by ( 0.5% / 0.33%) per 1% bonus attack speed.After the duration, stacks expire one by one every 0.5 seconds."
+  },
+  "Fleet Footwork": {
+    "id": "Fleet Footwork",
+    "nomeEn": "Fleet Footwork",
+    "descEn": "Passive: When fully Energized, your next basic attack will gain 40% bonus attack speed, heal you for 15 – 110 (based on level) (+ 15% bonus AD) (+ 10% AP), and grant 20% bonus move speed for 1 second.Against minions and monsters, the healing is ( 35% / 15%) effective. Against champions, additionally restore 8% missing mana or 8% missing energy."
+  },
+  "Conqueror": {
+    "id": "Conqueror",
+    "nomeEn": "Conqueror",
+    "descEn": "Passive: Hitting enemy champions with separate attacks or abilities will generate a stack lasting 6 seconds, refreshing on subsequent hits and stacking up to 6 times. Stacks expire by 1 every 0.5 seconds.Each stack grants 3 – 5 (based on level) bonus Attack Damage or 4 – 8 (based on level) Ability Power (Adaptive), up to 18 – 30 (based on level) bonus Attack Damage or 24 – 48 (based on level) Ability Power (Adaptive), upon which you gain ( 9% / 5%) omnivamp."
+  },
+  "Grasp of the Undying": {
+    "id": "Grasp of the Undying",
+    "nomeEn": "Grasp of the Undying",
+    "descEn": "Passive: Generate a stack every second in combat, which expires out of combat and stacks up to 3 times. At max stacks, your next basic attack within 7 seconds against an enemy champion will consume them all to deal bonus magic damage equal to ( 3% / 1.2%) of your maximum health, heal you for ( 1.3 / 0.52%) of your maximum health, and permanently grant ( 8 / 3) bonus health.The empowered attack duration refreshes whenever entering combat."
+  },
+  "Guardian": {
+    "id": "Guardian",
+    "nomeEn": "Guardian",
+    "descEn": "Passive: While within 350-range of an allied champion, you deem them Guarded. Allied champions you affect with unit-targeted abilities are also Guarded for 3 seconds, regardless of distance.While an ally is Guarded, if either of you would take 70 – 240 (based on level) damage within 2.5 seconds or lethal damage from an enemy champion, monster or turret, you both are shielded for 40 – 165 (based on level) (+ 15% of your AP) (+ 6% of your bonus health) for 2 seconds.Cooldown55 – 25 (based on level) seconds"
+  },
+  "Aery": {
+    "id": "Aery",
+    "nomeEn": "Aery",
+    "descEn": "Passive: Basic attacks and abilities against an enemy champion signals Aery to dash to them, dealing 15 – 70 (based on level) (+ 10% bonus AD) (+ 5% AP) Adaptive damage. Healing, shielding, or buffing an ally signals Aery to dash to them, shielding them for 20 – 100 (based on level) (+ 10% bonus AD) (+ 5% AP) for 2 seconds.Aery lingers on the target for 2 seconds before flying back to the user, and cannot be sent out again until she returns. Aery will gradually accelerate her return, and can be picked up by moving near her."
+  },
+  "Arcane Comet": {
+    "id": "Arcane Comet",
+    "nomeEn": "Arcane Comet",
+    "descEn": "Arcane Comet✎PathKeystoneSlotKeystoneDescriptionYour ability damage against an enemy champion will hurl an Arcane Comet at their current location that lands after 0.8 seconds, dealing 15 – 100 (based on level) (+ 2 per stack) (+ 10% bonus AD) (+ 5% AP) physical or magic damage to enemies hit, and generating 1 stack if it hits at least one enemy champion.If「 bonus AD ≥ 50% AP, 」「 10% bonus AD ≥ 5% AP, 」deals physical damage. If otherwise, deals magic damage.Cooldown16 – 8 (based on level) seconds"
+  },
+  "Phase Rush": {
+    "id": "Phase Rush",
+    "nomeEn": "Phase Rush",
+    "descEn": "Passive: Hitting enemy champions with 3 separate attacks or abilities within 4 seconds grants ( 40% – 60% / 20% – 35%) (based on level) bonus move speed and 10 basic ability haste for 3 seconds. Your basic ability remaining cooldowns are also reduced by 20%.Cooldown21 – 7 (based on level) seconds"
+  },
+  "First Strike": {
+    "id": "First Strike",
+    "nomeEn": "First Strike",
+    "descEn": "Passive: When you deal damage or inflict crowd control against an enemy champion within the first 0.25 seconds of champion combat, you gain 10 and First Strike for 3 seconds, causing all of your post-mitigation damage dealt against champions to deal 7% bonus true damage. Afterwards, you are granted gold equal to ( 60% / 45%) of all bonus damage dealt within the duration.First Strike incur a 10-second cooldown upon being struck by an enemy champion before you strike them.Cooldown20 – 13 (based on level) seconds"
+  },
+  "Ice Overlord": {
+    "id": "Ice Overlord",
+    "nomeEn": "Ice Overlord",
+    "descEn": "Passive: Immobilizing an enemy champion will cause 3 glacial rays to emanate from them, creating icy zones that last for 3 seconds. Enemies within the zone are slowed by 15% (+ 1.5% per 100 bonus health), persisting for 1.5 seconds after leaving the zone.Gain protective layer of ice that gives 35 (+ 75% bonus armor) bonus armor and 35 (+ 75% bonus magic resistance) bonus magic resist for 2.5 seconds. Afterwards, the ice explodes, dealing 15 – 100 (based on level) (+ 5% bonus health) magic damage to nearby enemies.Cooldown20 seconds"
+  },
+  "Cheap Shot": {
+    "id": "Cheap Shot",
+    "nomeEn": "Cheap Shot",
+    "descEn": "Passive: Your damaging basic attacks and ability damage deal 10 – 45 (based on level) bonus true damage against champions affected by certain crowd control effects.Valid Crowd Control: Immobilize Blind Disarm Ground Nearsight Polymorph Silence Slow Cooldown5 seconds"
+  },
+  "Sudden Impact": {
+    "id": "Sudden Impact",
+    "nomeEn": "Sudden Impact",
+    "descEn": "Passive: Passive: Upon exiting stealth or using a dash, blink, or teleport effect, damaging an enemy champion within 4 seconds will deal 10 – 65 (based on level) bonus true damage. Gain bonuses upon reaching the following levels: Level 5: Deal an additional 5 true damage. Level 9: Deal an additional 5 true damage and gain 10% bonus move speed for 1.5 seconds.Cooldown15 seconds"
+  },
+  "Empowered Attack": {
+    "id": "Empowered Attack",
+    "nomeEn": "Empowered Attack",
+    "descEn": "Passive: Your next basic attack against champions will deal ( 35 – 50 (based on level) / 28 – 40 (based on level)) bonus adaptive damage.Cooldown8 seconds"
+  },
+  "Chain Assault": {
+    "id": "Chain Assault",
+    "nomeEn": "Chain Assault",
+    "descEn": "Passive: Your active ability hits against an enemy champion will mark them for 7 seconds, causing your next two attacks or active abilities against them to deal 12 – 38 (based on level) (+ 3% bonus AD) (+ 1.5% AP) bonus adaptive damage.Adaptive Damage: This effect deals either physical or magic damage depending on whether you have more bonus attack damage or ability power.Greater bonus attack damage → Physical damageGreater ability power → Magic damageIf the damage contribution of AD and AP are zero or otherwise equal, the damage type depends on the champion's adaptive type.Cooldown15 seconds"
+  },
+  "Tyrant": {
+    "id": "Tyrant",
+    "nomeEn": "Tyrant",
+    "descEn": "Tyrant✎Path DominationSlot2DescriptionDamaging attacks and abilities against an enemy champion below 50% health will deal 30 – 50 (based on level) (+ 7.5% bonus AD) (+ 3.5% AP) bonus adaptive damage.Adaptive Damage: This effect deals either physical or magic damage depending on whether you have more bonus attack damage or ability power.Greater bonus attack damage → Physical damageGreater ability power → Magic damageIf the damage contribution of AD and AP are zero or otherwise equal, the damage type depends on the champion's adaptive type.Cooldown10 seconds"
+  },
+  "Hubris": {
+    "id": "Hubris",
+    "nomeEn": "Hubris",
+    "descEn": "Hubris ✎Stats+65 attack damage+15 ability haste+18 armor penetrationPassiveUnique – Eminence: Scoring a champion takedown within 3 seconds of damaging them will generate a permanent stack and grants you 10 (+ 2 per stack) bonus attack damage for 70 seconds."
+  },
+  "Eyeball Collection": {
+    "id": "Eyeball Collection",
+    "nomeEn": "Eyeball Collection",
+    "descEn": "Passive: Gain 2 bonus Attack Damage or 4 Ability Power (Adaptive) for every takedown against a champion or epic monster, stacking up to 8 times for 16 bonus Attack Damage or 32 Ability Power (Adaptive)."
+  },
+  "Relentless Hunter": {
+    "id": "Relentless Hunter",
+    "nomeEn": "Relentless Hunter",
+    "descEn": "Passive: Gain 10 bonus move speed out of combat. Gain 2 bonus move speed upon takedown against a champion or epic monster, stacking up to 5 times for a total of 20 bonus move speed."
+  },
+  "Zombie Ward": {
+    "id": "Zombie Ward",
+    "nomeEn": "Zombie Ward",
+    "descEn": "Passive: Scoring a ward takedown (excluding Zombie Wards) within 10 seconds of damaging it will summon an allied Zombie Ward in its place. Zombie Wards grant sight, are untargetable to your team, have 1 health, last for 120 seconds and don't count towards your ward limit.Gain 3 bonus Attack Damage or 6 Ability Power (Adaptive) for every Zombie Ward spawned, stacking up to 5 times for 15 bonus Attack Damage or 30 Ability Power (Adaptive)."
+  },
+  "Brutal": {
+    "id": "Brutal",
+    "nomeEn": "Brutal",
+    "descEn": "Passive: Your basic attacks deal 5 (+ 8% bonus AD) bonus adaptive damage on-hit against champions."
+  },
+  "Triumph": {
+    "id": "Triumph",
+    "nomeEn": "Triumph",
+    "descEn": "Passive: Scoring a champion takedown will heal you for 10% missing health and 10% of maximum mana or energy, as well as grant 35 bonus move speed for 2 seconds."
+  },
+  "Battle Zeal": {
+    "id": "Battle Zeal",
+    "nomeEn": "Battle Zeal",
+    "descEn": "Passive: During champion combat, your basic abilities deal 1.4% bonus damage against champions. This effect stacks every 1 second, up to a maximum of 4.2%."
+  },
+  "Last Stand": {
+    "id": "Last Stand",
+    "nomeEn": "Last Stand",
+    "descEn": "Passive: You deal 5% – 11% (based on missing health) increased damage (except true damage) against champions."
+  },
+  "Cut Down": {
+    "id": "Cut Down",
+    "nomeEn": "Cut Down",
+    "descEn": "Passive: You deal 6.5% bonus adaptive damage (except true damage) against champions above 60% health."
+  },
+  "Coup de Grace": {
+    "id": "Coup de Grace",
+    "nomeEn": "Coup de Grace",
+    "descEn": "Passive: You deal 8% bonus adaptive damage (except true damage) against champions below 40% maximum health."
+  },
+  "Legend: Alacrity": {
+    "id": "Legend: Alacrity",
+    "nomeEn": "Legend: Alacrity",
+    "descEn": "Passive: Gain 3% (+ 1% per Legend stack) bonus attack speed, up to 20% at maximum stacks.Legend: Gain Legend stacks for every 15 points earned, up to 17: 15 points for champion takedowns 15 points for epic monster takedowns. 5 points for large monster kills. 3 points for minion kills."
+  },
+  "Legend: Haste": {
+    "id": "Legend: Haste",
+    "nomeEn": "Legend: Haste",
+    "descEn": "Passive: Gain 0 (+ 1.5 per Legend stack) ability haste, up to 15 at maximum stacks.Legend: Gain Legend stacks for every 15 points earned, up to 10: 15 points for champion takedowns. 15 points for epic monster takedowns. 5 points for large monster kills. 3 points for minion kills."
+  },
+  "Legend: Bloodline": {
+    "id": "Legend: Bloodline",
+    "nomeEn": "Legend: Bloodline",
+    "descEn": "Passive: Gain 1% (+ 1% per Legend stack) omnivamp, up to 7% at maximum stacks.Legend: Gain Legend stacks for every 30 – 45 (based on stacks) points earned, up to 6: 15 points for champion takedowns 15 points for epic monster takedowns. 5 points for large monster kills. 3 points for minion kills."
+  },
+  "Demolish": {
+    "id": "Demolish",
+    "nomeEn": "Demolish",
+    "descEn": "Passive: Basic attacks on-hit against turrets apply a stack of Demolish, stacking up to 3 times. The third stack against a turret consumes them all to deal ( 85 / 50) (+ ( 28% / 20%) of your maximum health) bonus physical damage.Demolish cannot be triggered against the same turret again by anyone for 3.5 seconds.Cooldown30 seconds"
+  },
+  "Font of Life": {
+    "id": "Font of Life",
+    "nomeEn": "Font of Life",
+    "descEn": "Passive: Your next basic attack or ability hit against an enemy champion will heal you and the most wounded allied champion nearest to you. Ally heals for 3% of your maximum health (+ 15% of your AP), while you heal for 1% of your maximum health (+ 5% of your AP).On melee champions, the healing is increased to 130%.Cooldown20 secondsRange650"
+  },
+  "Courage of the Colossus": {
+    "id": "Courage of the Colossus",
+    "nomeEn": "Courage of the Colossus",
+    "descEn": "Passive: When you immobilize an enemy champion, gain a shield equal to 25 – 45 (based on level) (+ 1% maximum health) lasting 3 seconds.Cooldown10 seconds"
+  },
+  "Unshakeable": {
+    "id": "Unshakeable",
+    "nomeEn": "Unshakeable",
+    "descEn": "Unshakeable✎Path ResolveSlot1DescriptionGain 4% / 7% / 10% / 13% (based on nearby enemy champions) armor and magic resist. At full stacks, you also gain 20% slow resist."
+  },
+  "Second Wind": {
+    "id": "Second Wind",
+    "nomeEn": "Second Wind",
+    "descEn": "Passive: Restore 5 health every 5 seconds. When you take damage from an enemy champion, regenerate ( 12 / 6) (+ ( 4% / 2%) missing health) over 5 seconds."
+  },
+  "Nullifying Orb": {
+    "id": "Nullifying Orb",
+    "nomeEn": "Nullifying Orb",
+    "descEn": "Passive: If you would take damage that would reduce you below 35% maximum health, you first gain a shield that absorbs 60 – 180 (based on level) for 4 seconds.Cooldown60 seconds"
+  },
+  "Bone Plating": {
+    "id": "Bone Plating",
+    "nomeEn": "Bone Plating",
+    "descEn": "Passive: The next 3 champion abilities or basic attacks that damage you within 1.5 seconds deal 30 – 60 (based on level) reduced post-mitigation damage (except true damage).Cooldown40 seconds"
+  },
+  "Overgrowth": {
+    "id": "Overgrowth",
+    "nomeEn": "Overgrowth",
+    "descEn": "Passive: For every 1 monster or 2 enemy minions that die near you, you generate a stack that grants 3 bonus health, stacking indefinitely. At 30 stacks (30 monsters or 60 minions), your base and bonus health are increased by 3%."
+  },
+  "Revitalize": {
+    "id": "Revitalize",
+    "nomeEn": "Revitalize",
+    "descEn": "Passive: Your granted heals and shields gain a 5% amplification. On targets below 40% of their maximum health, your heals and shields instead gain a 15% amplification."
+  },
+  "Perseverance": {
+    "id": "Perseverance",
+    "nomeEn": "Perseverance",
+    "descEn": "Passive: Gain 10% Tenacity. When enemy champions immobilize you, gain 15 – 25 (based on level) armor and magic resistance for 1.5 seconds, refreshing on subsequent inflictions."
+  },
+  "Axiom Arcanist": {
+    "id": "Axiom Arcanist",
+    "nomeEn": "Axiom Arcanist",
+    "descEn": "Passive: Your ultimate has 10% increased damage (reduced to 5% for area of effect abilities), healing and shielding.Scoring a champion takedown will reduce your ultimate ability's remaining cooldown by 7%."
+  },
+  "Manaflow Band": {
+    "id": "Manaflow Band",
+    "nomeEn": "Manaflow Band",
+    "descEn": "Passive: Hitting an enemy champion with an ability or empowered attack permanently increases your maximum mana by 30, up to 300 mana."
+  },
+  "Botanist": {
+    "id": "Botanist",
+    "nomeEn": "Botanist",
+    "descEn": "Passive: When you destroy a plant, you gain 25. Plants you destroy are empowered. Blast cone: Upon landing, you gain 40% bonus move speed for 2.5 seconds. Honeyfruit: Grants 20% increased healing. Scryer's Bloom: Duration increased by 20%. Spirit Flower: Grants an additional 100% gold."
+  },
+  "Hexflash": {
+    "id": "Hexflash",
+    "nomeEn": "Hexflash",
+    "descEn": "Passive: While Flash has a remaining cooldown greater than 2 seconds, it is replaced by Hexflash.Active: While not being in combat with an enemy champion, you begin charging for up to 6.5 seconds, increasing Hexflash's range over a portion of the duration. Releasing the charge early will end the charge and makes you blink to the shortest channel range.Recast: You blink to the target location within range.entering a combat with an enemy champion will trigger a 6 seconds cooldown. cooldown will keep refreshing until you are out of combat.Cooldown18 secondsRange150 – 400 (based on channel time)"
+  },
+  "Transcendence": {
+    "id": "Transcendence",
+    "nomeEn": "Transcendence",
+    "descEn": "Passive: Gain bonuses upon reaching the following levels: Level 1: +5 ability haste. Level 5: +5 ability haste. Level 9: After a basic ability hits a target, reduce 8% of the ability’s cooldown time.Cooldown8 seconds"
+  },
+  "Celerity": {
+    "id": "Celerity",
+    "nomeEn": "Celerity",
+    "descEn": "Passive: All move speed bonuses increase in effectiveness by 7%.Additionally, you gain 2% bonus move speed."
+  },
+  "Absolute Focus": {
+    "id": "Absolute Focus",
+    "nomeEn": "Absolute Focus",
+    "descEn": "Passive: While above 65% health, you gain 2 – 20 (based on level) bonus Attack Damage or 4 – 40 (based on level) Ability Power (Adaptive)."
+  },
+  "Scorch": {
+    "id": "Scorch",
+    "nomeEn": "Scorch",
+    "descEn": "Passive: Your next damaging ability against a champion will deal 21 – 49 (based on level) bonus magic damage after 1 second.Cooldown8 seconds"
+  },
+  "Nimbus Cloak": {
+    "id": "Nimbus Cloak",
+    "nomeEn": "Nimbus Cloak",
+    "descEn": "Passive: Casting a spell grants 10% - 40% (based on spell cooldown) bonus movement speed for 3 seconds."
+  },
+  "Gathering Storm": {
+    "id": "Gathering Storm",
+    "nomeEn": "Gathering Storm",
+    "descEn": "Passive: Gain increasing adaptive force every 3 minutes that grants a total of 2 – ∞ (based on minutes) bonus Attack Damage or 4 – ∞ (based on minutes) Ability Power.This rune activates at 06:00 elapse."
+  },
+  "Ixtali Seedjar": {
+    "id": "Ixtali Seedjar",
+    "nomeEn": "Ixtali Seedjar",
+    "descEn": "Passive: When you or an ally hit a nearby plant, it drops a seed that you automatically collect, replacing your trinket for 60 seconds. Deploying the seed will grow the plant over 1 second and automatically destroy it, after which you cannot collect the same seed type for 30 seconds.This rune will activate after 02:00 elapse.Range 150 • 250 • 500"
+  }
+}
