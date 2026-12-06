@@ -3,602 +3,830 @@
     "id": "Aatrox",
     "nomeEn": "Aatrox",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Ahri",
     "nomeEn": "Ahri",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Akali",
     "nomeEn": "Akali",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Akshan",
     "nomeEn": "Akshan",
     "tituloEn": "",
     "classesRiot": [
-      "Assassin"
+      "Assassin",
+      "Marksman",
+      "Mage"
     ]
   },
   {
     "id": "Alistar",
     "nomeEn": "Alistar",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Ambessa",
     "nomeEn": "Ambessa",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Amumu",
     "nomeEn": "Amumu",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Annie",
     "nomeEn": "Annie",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Ashe",
     "nomeEn": "Ashe",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Aurelion Sol",
     "nomeEn": "Aurelion Sol",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Aurora",
     "nomeEn": "Aurora",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Bard",
     "nomeEn": "Bard",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Blitzcrank",
     "nomeEn": "Blitzcrank",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Brand",
     "nomeEn": "Brand",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Braum",
     "nomeEn": "Braum",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Caitlyn",
     "nomeEn": "Caitlyn",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Camille",
     "nomeEn": "Camille",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Cho'Gath",
     "nomeEn": "Cho'Gath",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Corki",
     "nomeEn": "Corki",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Darius",
     "nomeEn": "Darius",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Diana",
     "nomeEn": "Diana",
     "tituloEn": "",
     "classesRiot": [
-      "Assassin"
+      "Assassin",
+      "Mage"
     ]
   },
   {
     "id": "Dr. Mundo",
     "nomeEn": "Dr. Mundo",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Draven",
     "nomeEn": "Draven",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Ekko",
     "nomeEn": "Ekko",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Evelynn",
     "nomeEn": "Evelynn",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Ezreal",
     "nomeEn": "Ezreal",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Fiddlesticks",
     "nomeEn": "Fiddlesticks",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Fiora",
     "nomeEn": "Fiora",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Fizz",
     "nomeEn": "Fizz",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Galio",
     "nomeEn": "Galio",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Garen",
     "nomeEn": "Garen",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Gnar",
     "nomeEn": "Gnar",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Gragas",
     "nomeEn": "Gragas",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Graves",
     "nomeEn": "Graves",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Gwen",
     "nomeEn": "Gwen",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Hecarim",
     "nomeEn": "Hecarim",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Heimerdinger",
     "nomeEn": "Heimerdinger",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Hwei",
     "nomeEn": "Hwei",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Irelia",
     "nomeEn": "Irelia",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Janna",
     "nomeEn": "Janna",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Jarvan IV",
     "nomeEn": "Jarvan IV",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Jax",
     "nomeEn": "Jax",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Jayce",
     "nomeEn": "Jayce",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Jhin",
     "nomeEn": "Jhin",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Jinx",
     "nomeEn": "Jinx",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "K'Sante",
     "nomeEn": "K'Sante",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Kai'Sa",
     "nomeEn": "Kai'Sa",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Kalista",
     "nomeEn": "Kalista",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Karma",
     "nomeEn": "Karma",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Kassadin",
     "nomeEn": "Kassadin",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Katarina",
     "nomeEn": "Katarina",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Kayle",
     "nomeEn": "Kayle",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Kayn",
     "nomeEn": "Kayn",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Kennen",
     "nomeEn": "Kennen",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Kha'Zix",
     "nomeEn": "Kha'Zix",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Kindred",
     "nomeEn": "Kindred",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Kog'Maw",
     "nomeEn": "Kog'Maw",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Lee Sin",
     "nomeEn": "Lee Sin",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Leona",
     "nomeEn": "Leona",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Lillia",
     "nomeEn": "Lillia",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Lissandra",
     "nomeEn": "Lissandra",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Lucian",
     "nomeEn": "Lucian",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Lulu",
     "nomeEn": "Lulu",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Lux",
     "nomeEn": "Lux",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Malphite",
     "nomeEn": "Malphite",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Maokai",
     "nomeEn": "Maokai",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Master Yi",
     "nomeEn": "Master Yi",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Mel",
     "nomeEn": "Mel",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Milio",
     "nomeEn": "Milio",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Miss Fortune",
     "nomeEn": "Miss Fortune",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Mordekaiser",
     "nomeEn": "Mordekaiser",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Morgana",
     "nomeEn": "Morgana",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Nami",
     "nomeEn": "Nami",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Nasus",
     "nomeEn": "Nasus",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Nautilus",
     "nomeEn": "Nautilus",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Nidalee",
     "nomeEn": "Nidalee",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Nilah",
     "nomeEn": "Nilah",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Nocturne",
     "nomeEn": "Nocturne",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Norra",
     "nomeEn": "Norra",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Nunu",
     "nomeEn": "Nunu",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Olaf",
     "nomeEn": "Olaf",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Orianna",
     "nomeEn": "Orianna",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Ornn",
     "nomeEn": "Ornn",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Pantheon",
     "nomeEn": "Pantheon",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Poppy",
     "nomeEn": "Poppy",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Pyke",
     "nomeEn": "Pyke",
     "tituloEn": "",
     "classesRiot": [
-      "Assassin"
+      "Assassin",
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Rakan",
     "nomeEn": "Rakan",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Rammus",
     "nomeEn": "Rammus",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Rek'Sai",
     "nomeEn": "Rek'Sai",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Rell",
     "nomeEn": "Rell",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Renekton",
     "nomeEn": "Renekton",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Rengar",
     "nomeEn": "Rengar",
     "tituloEn": "",
     "classesRiot": [
-      "Assassin"
+      "Assassin",
+      "Mage"
     ]
   },
   {
     "id": "Riven",
     "nomeEn": "Riven",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Rumble",
     "nomeEn": "Rumble",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Ryze",
     "nomeEn": "Ryze",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Samira",
     "nomeEn": "Samira",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Senna",
     "nomeEn": "Senna",
     "tituloEn": "",
     "classesRiot": [
-      "Marksman"
+      "Marksman",
+      "Support",
+      "Mage"
     ]
   },
   {
@@ -606,291 +834,399 @@
     "nomeEn": "Seraphine",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   },
   {
     "id": "Sett",
     "nomeEn": "Sett",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Shen",
     "nomeEn": "Shen",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Shyvana",
     "nomeEn": "Shyvana",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Singed",
     "nomeEn": "Singed",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Sion",
     "nomeEn": "Sion",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Sivir",
     "nomeEn": "Sivir",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Skarner",
     "nomeEn": "Skarner",
     "tituloEn": "",
     "classesRiot": [
-      "Tank"
+      "Tank",
+      "Fighter",
+      "Mage"
     ]
   },
   {
     "id": "Smolder",
     "nomeEn": "Smolder",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Sona",
     "nomeEn": "Sona",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Soraka",
     "nomeEn": "Soraka",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Swain",
     "nomeEn": "Swain",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage",
+      "Support"
+    ]
   },
   {
     "id": "Sylas",
     "nomeEn": "Sylas",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Syndra",
     "nomeEn": "Syndra",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Taliyah",
     "nomeEn": "Taliyah",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Talon",
     "nomeEn": "Talon",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Teemo",
     "nomeEn": "Teemo",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Thresh",
     "nomeEn": "Thresh",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Tristana",
     "nomeEn": "Tristana",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Tryndamere",
     "nomeEn": "Tryndamere",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Twisted Fate",
     "nomeEn": "Twisted Fate",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Twitch",
     "nomeEn": "Twitch",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Urgot",
     "nomeEn": "Urgot",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Varus",
     "nomeEn": "Varus",
     "tituloEn": "",
     "classesRiot": [
-      "Marksman"
+      "Marksman",
+      "Mage"
     ]
   },
   {
     "id": "Vayne",
     "nomeEn": "Vayne",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Veigar",
     "nomeEn": "Veigar",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Vel'Koz",
     "nomeEn": "Vel'Koz",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Vex",
     "nomeEn": "Vex",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Vi",
     "nomeEn": "Vi",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Viego",
     "nomeEn": "Viego",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Viktor",
     "nomeEn": "Viktor",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Vladimir",
     "nomeEn": "Vladimir",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Volibear",
     "nomeEn": "Volibear",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Warwick",
     "nomeEn": "Warwick",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Wukong",
     "nomeEn": "Wukong",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Xayah",
     "nomeEn": "Xayah",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Xin Zhao",
     "nomeEn": "Xin Zhao",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Yasuo",
     "nomeEn": "Yasuo",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Yone",
     "nomeEn": "Yone",
     "tituloEn": "",
     "classesRiot": [
-      "Assassin"
+      "Assassin",
+      "Mage"
     ]
   },
   {
     "id": "Yunara",
     "nomeEn": "Yunara",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Yuumi",
     "nomeEn": "Yuumi",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Zed",
     "nomeEn": "Zed",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Assassin",
+      "Mage"
+    ]
   },
   {
     "id": "Zeri",
     "nomeEn": "Zeri",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Marksman",
+      "Mage"
+    ]
   },
   {
     "id": "Ziggs",
     "nomeEn": "Ziggs",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Zilean",
     "nomeEn": "Zilean",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Support",
+      "Mage"
+    ]
   },
   {
     "id": "Zoe",
     "nomeEn": "Zoe",
     "tituloEn": "",
-    "classesRiot": []
+    "classesRiot": [
+      "Mage"
+    ]
   },
   {
     "id": "Zyra",
     "nomeEn": "Zyra",
     "tituloEn": "",
     "classesRiot": [
-      "Support"
+      "Support",
+      "Mage"
     ]
   }
 ]
