@@ -156,10 +156,12 @@ window.TELA_RUNAS = (function() {
       boxSp.onclick = function() { P.ESTADO.slotSpellAtivo = num; P.atualizarPainel(); };
       rodapeSp.appendChild(boxSp);
     });
-
-    var gradeSp = P.criarEl("div", "display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;");
-    Object.keys(P.BASE.feiticos).forEach(function(sp) {
+    
+      var gradeSp = P.criarEl("div", "display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;");
+      Object.keys(P.BASE.feiticos).forEach(function(sp) {
       var sObj = P.BASE.feiticos[sp];
       var chip = P.criarEl("div", "display:flex;align-items:center;gap:5px;padding:4px 8px;border-radius:5px;cursor:pointer;background:#0f1b33;border:1px solid #334155;font-size:0.74rem;font-weight:700;color:#cbd5e1;");
       var im = document.createElement("img");
       im.src = P.buscarArte("feiticos", sp);
+      im.style.cssText = "width:22px;height:22px;border-radius:4px;";
+      chip.appendChild(im);
