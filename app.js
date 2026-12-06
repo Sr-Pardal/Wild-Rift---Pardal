@@ -48,7 +48,8 @@ window.PARDAL = {
     area.innerHTML = "";
     if (window.TELA_LOJA) window.TELA_LOJA.renderizar(area);
     if (window.TELA_TIMES) window.TELA_TIMES.renderizar(area);
-    if (window.TELA_RUNAS_VEREDITO) window.TELA_RUNAS_VEREDITO.renderizar(area);
+    if (window.TELA_RUNAS) window.TELA_RUNAS.renderizar(area);
+    if (window.TELA_VEREDITO) window.TELA_VEREDITO.renderizar(area);
   }
 };
 
