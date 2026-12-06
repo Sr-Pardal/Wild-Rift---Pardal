@@ -19,20 +19,35 @@ window.TAGS_ITENS = (function() {
     var temPenArmor = /armor penetration/.test(statusTxt);
     var temPenMag = /magic penetration/.test(statusTxt);
 
-    // 1. Categoria Principal (5 Abas Classicas)
+    // 1. Hierarquia Oficial das 5 Abas da Loja do Wild Rift
     var abas = [];
-    if (/(boots|greaves|treads|steelcaps|advance|crushers|lucidity|shoes|enchant)/.test(nome) || (preco > 0 && preco <= 1500 && /movement speed/.test(statusTxt))) {
+
+    var ehBota = /(boots|greaves|treads|steelcaps|advance|crushers|lucidity|shoes|enchant|stasis|quicksilver|protobelt|redemption|locket|gargoyle|glorious|magnetron|repulsor|veil)/.test(nome) && preco <= 1500;
+    var ehSuporte = /(relic shield|spectral sickle|ancient coin|bulwark|black mist|talisman|harmonic echo|ardent censer|staff of flowing|imperial mandate|echoes of helia|diadem|whispering circlet|dawncore|shurelya|protector's vow|zeke's convergence|knight's vow|redemption)/.test(nome) || /heal and shield power/.test(statusTxt);
+    var ehHibridoDefFis = /(guardian angel|sterak's gage|death's dance|maw of malmortius|wit's end|black cleaver|titanic hydra|hullbreaker|spear of shojin|chempunk chainsword)/.test(nome);
+    var ehHibridoDefMag = /(banshee's veil|crystalline reflector|rod of ages|riftmaker|morellonomicon|crown of the shattered queen)/.test(nome);
+
+    if (ehBota) {
       abas.push("Botas");
-    } else if (/(relic shield|spectral sickle|ancient coin|bulwark|black mist|talisman|harmonic echo|ardent censer|staff of flowing|redemption|imperial mandate|echoes of helia|diadem|whispering circlet|dawncore|shurelya)/.test(nome) || /heal and shield power/.test(statusTxt)) {
+    } else if (ehSuporte) {
       abas.push("Suporte");
+    } else if (ehHibridoDefFis) {
+      abas.push("Físico");
+      abas.push("Defesa");
+    } else if (ehHibridoDefMag) {
+      abas.push("Mágico");
+      abas.push("Defesa");
+    } else if (temAD || temCrit || temPenArmor || (temAS && !temAP)) {
+      abas.push("Físico");
+    } else if (temAP || temPenMag) {
+      abas.push("Mágico");
+    } else if (temArmor || temMR || temVida) {
+      abas.push("Defesa");
     } else {
-      if (temArmor || temMR || (temVida && !temAD && !temAP)) abas.push("Defesa");
-      if (temAP) abas.push("Mágico");
-      if (temAD || temCrit || temAS || temPenArmor) abas.push("Físico");
-      if (abas.length === 0) abas.push("Defesa");
+      abas.push("Defesa");
     }
 
-    // 2. Tags Taticas para o Motor
+    // 2. Tags Taticas para o Motor de Julgamento
     if (temAD) add("ad");
     if (temAP) add("ap");
     if (temCrit) add("critico");
