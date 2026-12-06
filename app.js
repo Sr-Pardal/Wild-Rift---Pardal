@@ -48,11 +48,11 @@
   async function carregarTudo() {
     try {
       var arquivos = await Promise.all([
-        fetch("artes/artes_campeoes.json").then(function(r) { return r.json(); }),
-        fetch("artes/artes_skills.json").then(function(r) { return r.json(); }),
-        fetch("artes/artes_itens.json").then(function(r) { return r.json(); }),
-        fetch("artes/artes_runas.json").then(function(r) { return r.json(); }),
-        fetch("artes/artes_feiticos.json").then(function(r) { return r.json(); }),
+        fetch("artes_campeoes.json").then(function(r) { return r.json(); }),
+        fetch("artes_skills.json").then(function(r) { return r.json(); }),
+        fetch("artes_itens.json").then(function(r) { return r.json(); }),
+        fetch("artes_runas.json").then(function(r) { return r.json(); }),
+        fetch("artes_feiticos.json").then(function(r) { return r.json(); }),
         fetch("base/en/campeoes_info.json").then(function(r) { return r.json(); }),
         fetch("base/en/campeoes_skills.json").then(function(r) { return r.json(); }),
         fetch("base/pt/campeoes_info.json").then(function(r) { return r.json(); }),
