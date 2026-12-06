@@ -95,14 +95,14 @@ window.PARDAL = {
     (arq[10] || []).forEach(function(it) { mapaItensPt[it.id] = it; });
     P.BASE.receitas = arq[11] || {};
     P.BASE.itens = (arq[9] || []).map(function(it) {
-      var pt = mapaItensPt[it.id] || {};
-      var cl = window.TAGS_ITENS ? window.TAGS_ITENS.classificar(it) : { abas: ["Físico"], tags: [] };
-      return {
-        id: it.id, nomeEn: it.nomeEn, nomePt: pt.nomePt || it.nomeEn, preco: it.precoTotal || 0,
-        statusPt: pt.statusPt || it.status || [], passivaPt: pt.passivaPt || it.passivaEn || "",
-        abas: cl.abas, tags: cl.tags, img: P.buscarArte("itens", it.nomeEn)
-      };
-    }).filter(function(it) { return it.preco >= 900; });
+  var pt = mapaItensPt[it.id] || {};
+  var cl = window.TAGS_ITENS ? window.TAGS_ITENS.classificar(it) : { bloqueado: false, abas: ["Físico"], tags: [] };
+  return {
+    id: it.id, nomeEn: it.nomeEn, nomePt: pt.nomePt || it.nomeEn, preco: it.precoTotal || 0,
+    statusPt: pt.statusPt || it.status || [], passivaPt: pt.passivaPt || it.passivaEn || "",
+    bloqueado: cl.bloqueado, abas: cl.abas, tags: cl.tags, img: P.buscarArte("itens", it.nomeEn)
+  };
+}).filter(function(it) { return !it.bloqueado && it.preco >= 900; });
 
     P.BASE.runas = arq[12] || {};
     P.BASE.feiticos = arq[13] || {};
