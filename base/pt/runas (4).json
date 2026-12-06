@@ -1,0 +1,314 @@
+{
+  "Electrocute": {
+    "id": "Electrocute",
+    "nomeEn": "Electrocute",
+    "nomePt": "Eletrocutar",
+    "descPt": "Passivo: Seus ataques e habilidades básicas aplicam acúmulos contra campeões inimigos atingidos, até um por ataque ou lançamento. Aplicar 3 acúmulos a um alvo em 3 segundos irá consumi-lo para atingir um raio que causa 60 – 210 (com base no nível) (+ 10% de bônus AD) (+ 5% AP) Dano adaptativo.Recarga20 – 13 (com base no nível). segundos"
+  },
+  "Dark Harvest": {
+    "id": "Dark Harvest",
+    "nomeEn": "Dark Harvest",
+    "nomePt": "Colheita Negra",
+    "descPt": "Passivo: Ataques e habilidades prejudiciais contra um campeão inimigo com menos de 50% da vida causarão 35 (+ 11 por acúmulo) (+ 10% AD bônus) (+ 5% AP) de dano adaptativo bônus e, em seguida, gerarão 1 acúmulo. AD e AP são zero ou iguais, o tipo de dano depende do tipo adaptativo do campeão.Recarga20 segundos"
+  },
+  "Empowerment": {
+    "id": "Empowerment",
+    "nomeEn": "Empowerment",
+    "nomePt": "Empoderamento",
+    "descPt": "Passivo: Ataques básicos ao acertar contra campeões inimigos infligem um acúmulo que dura 4 segundos, sendo atualizado nos ataques subsequentes, expirando ao atacar um novo campeão e acumulando até 3 vezes. A terceira acúmulo consome todos eles para causar 40 a 165 (com base no nível) de dano adaptativo bônus e conceder 8% a mais de dano contra campeões até 5 segundos após sair do combate com campeões."
+  },
+  "Lethal Tempo": {
+    "id": "Lethal Tempo",
+    "nomeEn": "Lethal Tempo",
+    "nomePt": "Tempo letal",
+    "descPt": "Passivo: Seus ataques básicos ao atacar campeões geram um acúmulo que dura 6 segundos, sendo atualizado nos ataques subsequentes e acumulando até 6 vezes. Para cada acúmulo, ganhe (6% / 4,8%) de velocidade de ataque bônus, até um máximo (36% / 28,8%) de velocidade de ataque. Enquanto estiver em acúmulos máximas, os ataques básicos são capacitados para disparar um raio no alvo no ataque que os causa (9 - 30 / 6 - 20) (com base no nível) de dano adaptativo bônus na chegada, aumentado em (0,5% / 0,33%) por 1% de velocidade de ataque bônus. a duração, as acúmulos expiram uma a uma a cada 0,5 segundos."
+  },
+  "Fleet Footwork": {
+    "id": "Fleet Footwork",
+    "nomeEn": "Fleet Footwork",
+    "nomePt": "Pés rápidos",
+    "descPt": "Passivo: Quando totalmente energizado, seu próximo ataque básico ganhará 40% de velocidade de ataque bônus, curará você em 15 – 110 (com base no nível) (+ 15% de bônus de AD) (+ 10% de AP) e concederá 20% de velocidade de movimento bônus por 1 segundo. Contra campeões, restaure adicionalmente 8% de mana perdida ou 8% de energia perdida."
+  },
+  "Conqueror": {
+    "id": "Conqueror",
+    "nomeEn": "Conqueror",
+    "nomePt": "Conquistador",
+    "descPt": "Passivo: Atingir campeões inimigos com ataques ou habilidades separadas gerará um acúmulo que dura 6 segundos, sendo atualizado nos acertos subsequentes e acumulando até 6 vezes. As acúmulos expiram em 1 a cada 0,5 segundos. Cada acúmulo concede 3 - 5 (com base no nível) de Dano de Ataque bônus ou 4 - 8 (com base no nível) de Poder de Habilidade (Adaptável), até 18 - 30 (com base no nível) de Dano de Ataque bônus ou 24 - 48 (com base no nível) de Poder de Habilidade (Adaptável), sobre o qual você ganha (9% / 5%) omnivamp."
+  },
+  "Grasp of the Undying": {
+    "id": "Grasp of the Undying",
+    "nomeEn": "Grasp of the Undying",
+    "nomePt": "Aperto do Imortal",
+    "descPt": "Passivo: Gera uma acúmulo a cada segundo em combate, que expira fora do combate e acumula até 3 vezes. Com acúmulos máximos, seu próximo ataque básico dentro de 7 segundos contra um campeão inimigo consumirá todos eles para causar dano mágico adicional igual a (3% / 1,2%) de sua vida máxima, curar você em (1,3 / 0,52%) de sua vida máxima e conceder permanentemente (8/3) bônus de vida."
+  },
+  "Guardian": {
+    "id": "Guardian",
+    "nomeEn": "Guardian",
+    "nomePt": "Guardião",
+    "descPt": "Passivo: Enquanto estiver dentro do alcance de 350 de um Campeão aliado, você o considera Protegido. Os campeões aliados que você afeta com habilidades direcionadas à unidade também são protegidos por 3 segundos, independentemente da distância. Enquanto um aliado estiver protegido, se algum de vocês receber 70 - 240 (com base no nível) de dano em 2,5 segundos ou dano letal de um campeão, monstro ou torre inimigo, ambos serão protegidos por 40 - 165 (com base no nível) (+ 15% de seu PA) (+ 6% de sua vida bônus) por 2 segundos.Cooldown55 – 25 (com base no nível) segundos"
+  },
+  "Aery": {
+    "id": "Aery",
+    "nomeEn": "Aery",
+    "nomePt": "Aery",
+    "descPt": "Passivo: Ataques básicos e habilidades contra um campeão inimigo sinalizam para Aery correr até ele, causando 15 – 70 (com base no nível) (+ 10% de bônus de AD) (+ 5% de AP) de dano adaptativo. Curar, proteger ou buffar um aliado sinaliza a Aery para correr até ele, protegendo-o por 20 – 100 (com base no nível) (+ 10% de bônus de AD) (+ 5% de AP) por 2 segundos. Aery acelerará gradualmente seu retorno e poderá ser pego aproximando-se dela."
+  },
+  "Arcane Comet": {
+    "id": "Arcane Comet",
+    "nomeEn": "Arcane Comet",
+    "nomePt": "Cometa Arcano",
+    "descPt": "Arcane Comet✎PathKeystoneSlotKeystoneDescriçãoSeu dano de habilidade contra um campeão inimigo lançará um Arcane Comet em sua localização atual que pousará após 0,8 segundos, causando 15 - 100 (com base no nível) (+ 2 por acúmulo) (+ 10% AD bônus) (+ 5% AP) de dano físico ou mágico aos inimigos atingidos, e gerando 1 acúmulo se atingir pelo menos um campeão inimigo.Se「 bônus AD ≥ 50% AP, 」「 10% de bônus de AD ≥ 5% de AP, 」causa dano físico. Caso contrário, causa dano mágico. Cooldown16 – 8 (com base no nível) segundos"
+  },
+  "Phase Rush": {
+    "id": "Phase Rush",
+    "nomeEn": "Phase Rush",
+    "nomePt": "Corrida de Fase",
+    "descPt": "Passivo: Atingir campeões inimigos com 3 ataques ou habilidades separadas em 4 segundos concede (40% – 60% / 20% – 35%) (com base no nível) bônus de velocidade de movimento e 10 de aceleração de habilidade básica por 3 segundos. Os tempos de espera restantes da sua habilidade básica também são reduzidos em 20%. Tempo de espera21 – 7 (com base no nível) segundos"
+  },
+  "First Strike": {
+    "id": "First Strike",
+    "nomeEn": "First Strike",
+    "nomePt": "Primeiro ataque",
+    "descPt": "Passivo: Quando você causa dano ou inflige controle coletivo contra um Campeão inimigo nos primeiros 0,25 segundos de combate ao Campeão, você ganha 10 e Primeiro Golpe por 3 segundos, fazendo com que todo o seu dano pós-mitigação causado contra Campeões cause 7% de bônus de Dano Verdadeiro. Depois disso, você recebe ouro igual a (60% / 45%) de todo o dano bônus causado durante a duração. O primeiro ataque tem um tempo de espera de 10 segundos ao ser atingido por um campeão inimigo antes de acertá-lo. Tempo de espera 20 – 13 (com base no nível) segundos"
+  },
+  "Ice Overlord": {
+    "id": "Ice Overlord",
+    "nomeEn": "Ice Overlord",
+    "nomePt": "Senhor do Gelo",
+    "descPt": "Passivo: Imobilizar um Campeão inimigo fará com que 3 raios glaciais emanem dele, criando zonas geladas que duram 3 segundos. Inimigos dentro da zona são retardados em 15% (+ 1,5% por 100 pontos de vida bônus), persistindo por 1,5 segundos após deixar a zona. Ganhe uma camada protetora de gelo que dá 35 (+ 75% de armadura bônus) de armadura bônus e 35 (+ 75% de resistência mágica bônus) de resistência mágica bônus por 2,5 segundos. Depois disso, o gelo explode, causando 15 – 100 (com base no nível) (+ 5% de bônus de vida) de dano mágico aos inimigos próximos."
+  },
+  "Cheap Shot": {
+    "id": "Cheap Shot",
+    "nomeEn": "Cheap Shot",
+    "nomePt": "Tiro barato",
+    "descPt": "Passivo: Seus ataques básicos prejudiciais e dano de habilidade causam 10 – 45 (com base no nível) de dano verdadeiro adicional contra campeões afetados por certos efeitos de controle de multidão. Controle de multidão válido: Imobilizar Cego Desarmar Solo Visão de perto Polimorfismo Silêncio Recarga lenta 5 segundos"
+  },
+  "Sudden Impact": {
+    "id": "Sudden Impact",
+    "nomeEn": "Sudden Impact",
+    "nomePt": "Impacto repentino",
+    "descPt": "Passivo: Passivo: Ao sair do modo furtivo ou usar um efeito de investida, piscar ou teletransporte, causar dano a um campeão inimigo em 4 segundos causará 10 a 65 (com base no nível) de dano verdadeiro adicional. Ganhe bônus ao atingir os seguintes níveis: Nível 5: Cause 5 de dano verdadeiro adicional. Nível 9: Causa 5 de dano verdadeiro adicional e ganha 10% de velocidade de movimento bônus por 1,5 segundos.Recarga15 segundos"
+  },
+  "Empowered Attack": {
+    "id": "Empowered Attack",
+    "nomeEn": "Empowered Attack",
+    "nomePt": "Ataque Fortalecido",
+    "descPt": "Passivo: Seu próximo ataque básico contra campeões causará (35 – 50 (com base no nível) / 28 – 40 (com base no nível)) dano adaptativo bônus."
+  },
+  "Chain Assault": {
+    "id": "Chain Assault",
+    "nomeEn": "Chain Assault",
+    "nomePt": "Ataque em cadeia",
+    "descPt": "Passivo: Seus acertos de habilidade ativa contra um campeão inimigo irão marcá-lo por 7 segundos, fazendo com que seus próximos dois ataques ou habilidades ativas contra ele causem 12 - 38 (com base no nível) (+ 3% de bônus de AD) (+ 1,5% de AP) de dano adaptativo bônus. Dano Adaptativo: Este efeito causa dano físico ou mágico dependendo se você tem mais Dano de Ataque bônus ou Poder de Habilidade. igual, o tipo de dano depende do tipo adaptativo do campeão. Cooldown15 segundos"
+  },
+  "Tyrant": {
+    "id": "Tyrant",
+    "nomeEn": "Tyrant",
+    "nomePt": "Tirano",
+    "descPt": "Tyrant✎Path DominationSlot2DescriçãoAtaques e habilidades prejudiciais contra um campeão inimigo com menos de 50% de vida causarão 30 - 50 (com base no nível) (+ 7,5% de bônus de AD) (+ 3,5% de AP) de dano adaptativo bônus. Dano Adaptativo: Este efeito causa dano físico ou mágico, dependendo se você tem mais Dano de Ataque bônus ou Poder de Habilidade. zero ou igual, o tipo de dano depende do tipo adaptativo do campeão.Recarga10 segundos"
+  },
+  "Hubris": {
+    "id": "Hubris",
+    "nomeEn": "Hubris",
+    "nomePt": "Arrogância",
+    "descPt": "Arrogância ✎Estatísticas+65 de Dano de Ataque+15 de aceleração de habilidade+18 de penetração de armaduraPassivoÚnico – Eminência: marcar uma derrubada de campeão dentro de 3 segundos após danificá-lo gerará um acúmulo permanente e concederá a você 10 (+ 2 por acúmulo) de Dano de Ataque adicional por 70 segundos."
+  },
+  "Eyeball Collection": {
+    "id": "Eyeball Collection",
+    "nomeEn": "Eyeball Collection",
+    "nomePt": "Coleção de globo ocular",
+    "descPt": "Passivo: Ganhe 2 Dano de Ataque bônus ou 4 Poder de Habilidade (Adaptivo) para cada derrubada contra um campeão ou monstro épico, acumulando até 8 vezes para 16 Dano de Ataque bônus ou 32 Poder de Habilidade (Adaptivo)."
+  },
+  "Relentless Hunter": {
+    "id": "Relentless Hunter",
+    "nomeEn": "Relentless Hunter",
+    "nomePt": "Caçador Implacável",
+    "descPt": "Passivo: Ganhe 10 de velocidade de movimento bônus fora de combate. Ganhe 2 bônus de velocidade de movimento ao derrubar um campeão ou monstro épico, acumulando até 5 vezes para um total de 20 bônus de velocidade de movimento."
+  },
+  "Zombie Ward": {
+    "id": "Zombie Ward",
+    "nomeEn": "Zombie Ward",
+    "nomePt": "Ala Zumbi",
+    "descPt": "Passivo: Conseguir derrubar uma sentinela (excluindo sentinelas zumbis) dentro de 10 segundos após causar dano invocará uma sentinela zumbi aliada em seu lugar. As Proteções Zumbis concedem visão, não são alvejáveis ​​para sua equipe, têm 1 de vida, duram 120 segundos e não contam para o limite de sua sentinela. Ganhe 3 Dano de Ataque bônus ou 6 Poder de Habilidade (Adaptável) para cada Protecção Zumbi gerada, acumulando até 5 vezes para 15 Dano de Ataque bônus ou 30 Poder de Habilidade (Adaptável)."
+  },
+  "Brutal": {
+    "id": "Brutal",
+    "nomeEn": "Brutal",
+    "nomePt": "Brutal",
+    "descPt": "Passivo: Seus ataques básicos causam 5 (+ 8% de bônus de AD) de dano adaptativo adicional ao contato contra campeões."
+  },
+  "Triumph": {
+    "id": "Triumph",
+    "nomeEn": "Triumph",
+    "nomePt": "Triunfo",
+    "descPt": "Passivo: marcar uma queda de campeão irá curar você em 10% de vida perdida e 10% de mana ou energia máxima, além de conceder 35 de velocidade de movimento bônus por 2 segundos."
+  },
+  "Battle Zeal": {
+    "id": "Battle Zeal",
+    "nomeEn": "Battle Zeal",
+    "nomePt": "Zelo de Batalha",
+    "descPt": "Passivo: Durante o combate com campeões, suas habilidades básicas causam 1,4% de dano adicional contra campeões. Este efeito acumula a cada 1 segundo, até um máximo de 4,2%."
+  },
+  "Last Stand": {
+    "id": "Last Stand",
+    "nomeEn": "Last Stand",
+    "nomePt": "Última posição",
+    "descPt": "Passivo: Você causa 5% – 11% (com base na vida perdida) de dano aumentado (exceto dano verdadeiro) contra campeões."
+  },
+  "Cut Down": {
+    "id": "Cut Down",
+    "nomeEn": "Cut Down",
+    "nomePt": "Reduzir",
+    "descPt": "Passivo: Você causa 6,5% de dano adaptativo adicional (exceto dano verdadeiro) contra campeões com mais de 60% de vida."
+  },
+  "Coup de Grace": {
+    "id": "Coup de Grace",
+    "nomeEn": "Coup de Grace",
+    "nomePt": "Golpe de Graça",
+    "descPt": "Passivo: Você causa 8% de dano adaptativo adicional (exceto dano verdadeiro) contra campeões com menos de 40% de vida máxima."
+  },
+  "Legend: Alacrity": {
+    "id": "Legend: Alacrity",
+    "nomeEn": "Legend: Alacrity",
+    "nomePt": "Legenda: Alacridade",
+    "descPt": "Passivo: Ganhe 3% (+ 1% por acúmulo de Lenda) de velocidade de ataque bônus, até 20% nos acúmulos máximos. Lenda: Ganhe acúmulos de Lenda para cada 15 pontos ganhos, até 17: 15 pontos para derrubadas de campeões, 15 pontos para derrubadas de monstros épicos. 5 pontos por matar monstros grandes. 3 pontos por mortes de tropas."
+  },
+  "Legend: Haste": {
+    "id": "Legend: Haste",
+    "nomeEn": "Legend: Haste",
+    "nomePt": "Legenda: pressa",
+    "descPt": "Passivo: Ganhe 0 (+ 1,5 por acúmulo de Lenda) de aceleração de habilidade, até 15 no máximo de acúmulos. Lenda: Ganhe acúmulos de Lenda para cada 15 pontos ganhos, até 10: 15 pontos para quedas de campeões. 15 pontos por derrubadas de monstros épicos. 5 pontos por matar monstros grandes. 3 pontos por mortes de tropas."
+  },
+  "Legend: Bloodline": {
+    "id": "Legend: Bloodline",
+    "nomeEn": "Legend: Bloodline",
+    "nomePt": "Legenda: Linhagem Sanguínea",
+    "descPt": "Passivo: Ganhe 1% (+ 1% por acúmulo de Lenda) omnivamp, até 7% nos acúmulos máximos. Lenda: Ganhe acúmulos de Lenda para cada 30 - 45 (com base nas acúmulos) pontos ganhos, até 6: 15 pontos para derrubadas de campeões, 15 pontos para derrubadas de monstros épicos. 5 pontos por matar monstros grandes. 3 pontos por mortes de tropas."
+  },
+  "Demolish": {
+    "id": "Demolish",
+    "nomeEn": "Demolish",
+    "nomePt": "Demolir",
+    "descPt": "Passivo: Ataques básicos ao contato contra torres aplicam um acúmulo de Demolir, acumulando até 3 vezes. A terceira acúmulo contra uma torre consome todos eles para causar (85/50) (+ (28%/20%) de sua vida máxima) dano físico adicional. Demolir não pode ser acionado contra a mesma torre novamente por qualquer pessoa por 3,5 segundos. Recarga30 segundos"
+  },
+  "Font of Life": {
+    "id": "Font of Life",
+    "nomeEn": "Font of Life",
+    "nomePt": "Fonte da Vida",
+    "descPt": "Passivo: Seu próximo ataque básico ou habilidade acertada contra um campeão inimigo irá curar você e o campeão aliado mais ferido mais próximo de você. Aliado cura 3% de sua vida máxima (+ 15% de seu PA), enquanto você cura 1% de sua vida máxima (+ 5% de seu PA). Em campeões corpo a corpo, a cura é aumentada para 130%.Recarga20 segundosAlcance650"
+  },
+  "Courage of the Colossus": {
+    "id": "Courage of the Colossus",
+    "nomeEn": "Courage of the Colossus",
+    "nomePt": "Coragem do Colosso",
+    "descPt": "Passivo: Ao imobilizar um campeão inimigo, ganhe um escudo igual a 25 – 45 (com base no nível) (+ 1% da vida máxima) com duração de 3 segundos."
+  },
+  "Unshakeable": {
+    "id": "Unshakeable",
+    "nomeEn": "Unshakeable",
+    "nomePt": "Inabalável",
+    "descPt": "Inabalável✎Path ResolveSlot1DescriçãoGanhe 4% / 7% / 10% / 13% (com base em campeões inimigos próximos) de armadura e resistência mágica. Com acúmulos completas, você também ganha 20% de resistência à lentidão."
+  },
+  "Second Wind": {
+    "id": "Second Wind",
+    "nomeEn": "Second Wind",
+    "nomePt": "Segundo Vento",
+    "descPt": "Passivo: Restaure 5 pontos de vida a cada 5 segundos. Ao receber dano de um campeão inimigo, regenere (12/6) (+ (4%/2%) de vida perdida) ao longo de 5 segundos."
+  },
+  "Nullifying Orb": {
+    "id": "Nullifying Orb",
+    "nomeEn": "Nullifying Orb",
+    "nomePt": "Orbe Anulificador",
+    "descPt": "Passivo: Se você sofrer dano que o reduza para menos de 35% da vida máxima, primeiro você ganha um escudo que absorve 60 – 180 (com base no nível) por 4 segundos.Recarga60 segundos"
+  },
+  "Bone Plating": {
+    "id": "Bone Plating",
+    "nomeEn": "Bone Plating",
+    "nomePt": "Revestimento ósseo",
+    "descPt": "Passivo: As próximas 3 habilidades de campeão ou ataques básicos que causarem dano a você em 1,5 segundos causam 30 a 60 (com base no nível) de dano pós-mitigação reduzido (exceto dano verdadeiro).Recarga40 segundos"
+  },
+  "Overgrowth": {
+    "id": "Overgrowth",
+    "nomeEn": "Overgrowth",
+    "nomePt": "Crescimento excessivo",
+    "descPt": "Passivo: Para cada 1 monstro ou 2 tropas inimigos que morrem perto de você, você gera uma acúmulo que concede 3 pontos de vida adicionais, acumulando indefinidamente. Com 30 acúmulos (30 monstros ou 60 tropas), sua vida base e bônus aumentam em 3%."
+  },
+  "Revitalize": {
+    "id": "Revitalize",
+    "nomeEn": "Revitalize",
+    "nomePt": "Revitalizar",
+    "descPt": "Passivo: Suas curas e escudos concedidos ganham uma amplificação de 5%. Em alvos com menos de 40% de sua vida máxima, suas curas e escudos ganham uma amplificação de 15%."
+  },
+  "Perseverance": {
+    "id": "Perseverance",
+    "nomeEn": "Perseverance",
+    "nomePt": "Perseverança",
+    "descPt": "Passivo: Ganhe 10% de Tenacidade. Quando campeões inimigos imobilizam você, ganhe 15 – 25 (com base no nível) de armadura e resistência mágica por 1,5 segundos, renovando nas inflições subsequentes."
+  },
+  "Axiom Arcanist": {
+    "id": "Axiom Arcanist",
+    "nomeEn": "Axiom Arcanist",
+    "nomePt": "Axioma Arcanista",
+    "descPt": "Passivo: Seu ultimate tem dano aumentado em 10% (reduzido para 5% para habilidades de área de efeito), cura e escudo. Marcar uma derrubada de campeão reduzirá o tempo de recarga restante de sua habilidade final em 7%."
+  },
+  "Manaflow Band": {
+    "id": "Manaflow Band",
+    "nomeEn": "Manaflow Band",
+    "nomePt": "Banda Manaflow",
+    "descPt": "Passivo: Atingir um campeão inimigo com uma habilidade ou ataque fortalecido aumenta permanentemente seu mana máximo em 30, até 300 de mana."
+  },
+  "Botanist": {
+    "id": "Botanist",
+    "nomeEn": "Botanist",
+    "nomePt": "Botânico",
+    "descPt": "Passivo: Ao destruir uma planta, você ganha 25. As plantas que você destrói ficam fortalecidas. Cone de explosão: Ao pousar, você ganha 40% de velocidade de movimento bônus por 2,5 segundos. Honeyfruit: Concede 20% de aumento na cura. Bloom do Scryer: Duração aumentada em 20%. Flor Espiritual: Concede 100% de ouro adicional."
+  },
+  "Hexflash": {
+    "id": "Hexflash",
+    "nomeEn": "Hexflash",
+    "nomePt": "Flash hexadecimal",
+    "descPt": "Passivo: Enquanto o Flash tiver um tempo de recarga restante superior a 2 segundos, ele é substituído pelo Hexflash. Ativo: Enquanto não estiver em combate com um campeão inimigo, você começa a carregar por até 6,5 segundos, aumentando o alcance do Hexflash durante uma parte da duração. Liberar a carga mais cedo encerrará a carga e fará você piscar para o alcance mais curto do canal.Reconversão: Você pisca para o local alvo dentro do alcance.entrar em combate com um campeão inimigo acionará um tempo de espera de 6 segundos. o tempo de espera continuará sendo atualizado até você sair do combate. Tempo de espera 18 segundos Faixa de 150 a 400 (com base no tempo do canal)"
+  },
+  "Transcendence": {
+    "id": "Transcendence",
+    "nomeEn": "Transcendence",
+    "nomePt": "Transcendência",
+    "descPt": "Passivo: Ganhe bônus ao atingir os seguintes níveis: Nível 1: +5 de aceleração de habilidade. Nível 5: +5 de aceleração de habilidade. Nível 9: Após uma habilidade básica atingir um alvo, reduz 8% do tempo de recarga da habilidade.Recarga8 segundos"
+  },
+  "Celerity": {
+    "id": "Celerity",
+    "nomeEn": "Celerity",
+    "nomePt": "Celeridade",
+    "descPt": "Passivo: Todos os bônus de velocidade de movimento aumentam em eficácia em 7%. Além disso, você ganha 2% de velocidade de movimento bônus."
+  },
+  "Absolute Focus": {
+    "id": "Absolute Focus",
+    "nomeEn": "Absolute Focus",
+    "nomePt": "Foco Absoluto",
+    "descPt": "Passivo: Enquanto estiver acima de 65% da vida, você ganha 2 – 20 (com base no nível) de Dano de Ataque bônus ou 4 – 40 (com base no nível) de Poder de Habilidade (Adaptável)."
+  },
+  "Scorch": {
+    "id": "Scorch",
+    "nomeEn": "Scorch",
+    "nomePt": "Queimar",
+    "descPt": "Passivo: Sua próxima habilidade de dano contra um campeão causará 21 a 49 (com base no nível) de Dano Mágico adicional após 1 segundo.Recarga8 segundos"
+  },
+  "Nimbus Cloak": {
+    "id": "Nimbus Cloak",
+    "nomeEn": "Nimbus Cloak",
+    "nomePt": "Manto Nimbus",
+    "descPt": "Passivo: Lançar um feitiço concede 10% - 40% (com base no tempo de recarga do feitiço) de velocidade de movimento adicional por 3 segundos."
+  },
+  "Gathering Storm": {
+    "id": "Gathering Storm",
+    "nomeEn": "Gathering Storm",
+    "nomePt": "Tempestade se acumulando",
+    "descPt": "Passivo: Ganhe força adaptativa crescente a cada 3 minutos, o que concede um total de 2 – ∞ (com base em minutos) de Dano de Ataque bônus ou 4 – ∞ (com base em minutos) de Poder de Habilidade. Esta runa é ativada às 06:00."
+  },
+  "Ixtali Seedjar": {
+    "id": "Ixtali Seedjar",
+    "nomeEn": "Ixtali Seedjar",
+    "nomePt": "Sementeira Ixtali",
+    "descPt": "Passivo: Quando você ou um aliado atinge uma planta próxima, ela deixa cair uma semente que você coleta automaticamente, substituindo sua bugiganga por 60 segundos. Implantar a semente fará com que a planta cresça ao longo de 1 segundo e a destruirá automaticamente, após o qual você não poderá coletar o mesmo tipo de semente por 30 segundos."
+  }
+}

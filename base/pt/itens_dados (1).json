@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "Amplifying Tome",
+    "nomeEn": "Amplifying Tome",
+    "nomePt": "Amplificando o Tomo",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Tomo Amplificador ✎Estatísticas + 20 poder de habilidadeReceitaCusto 500Venda 350ID2104Constrói-se em Aether Wisp Bandleglass Espelho Varinha Explosiva Botas de Mana Cryptbloom Cinzas Predestinadas Codex Demoníaco Lâmina da Fúria de Guinsoo Disfarce Assombrado Alternador Hextec Cinto de Foguetes Hextec Foco no Horizonte Lich Bane Capítulo Perdido Ladrão de Almas de Mejai Morellonomicon Haste desnecessariamente grande Oblivion Orb Cetro de cristal de Rylai Armguard Verdant Barrier Void AmethystMenu mágico"
+  },
+  {
+    "id": "Brawler's Gloves",
+    "nomeEn": "Brawler's Gloves",
+    "nomePt": "Luvas de lutador",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Luvas do Lutador ✎Estatísticas + 10% de chance de acerto críticoReceitaCusto 500Venda 350ID1051Incorpora-se ao Atma's Reckoning Essence Reaver Arco Escudo Imortal Gume do Infinito Lembrete Mortal Noonquiver Rito da Ruína TempestadeNavalha ZeloMenu Físico"
+  },
+  {
+    "id": "Cloth Armor",
+    "nomeEn": "Cloth Armor",
+    "nomePt": "Armadura de Tecido",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Armadura de Tecido ✎Estatísticas + 20 armaduraReceitaCusto 500Venda 350ID1029Constrói-se em Colete Espinhoso Colete de Corrente Mortalha Glacial Medalhão dos Solari de Ferro Guarda-braços do Buscador da Virtude Radiante Armadilha do Diretor Armadilha Yordle Convergência de ZekeMenu Defesa"
+  },
+  {
+    "id": "Dagger",
+    "nomeEn": "Dagger",
+    "nomePt": "Punhal",
+    "precoTotal": 400,
+    "statusPt": [],
+    "passivaPt": "Adaga ✎Estatísticas + 12% de velocidade de ataqueReceitaCusto 400Venda 280ID1042Incorporado em Grevas de Berserker Experimental Hexplate Hearthbound Axe Kircheis Shard Navori Quickblades Phantom Dancer Recurvo Bow Stridebreaker Wit's End ZealMenu Físico"
+  },
+  {
+    "id": "Long Sword",
+    "nomeEn": "Long Sword",
+    "nomePt": "Espada Longa",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Espada Longa ✎Estatísticas + 12 de dano de ataqueReceitaCusto 500Venda 350ID2201Incorpora-se na Espada B. F. Cutelo Negro Martelo de Guerra de Caulfield Edge of Night Chamado do Executor Galeforce Hearthbound Machado Hexdrinker Hexoptics C44 Arco Escudo Imortal Punho de Jaurim Kraken Slayer Último Sussurro Cimitarra Mercurial Noonquiver Phage Picareta Punhal Serrilhado Cutelo Espectral Cetro VampíricoMenu Físico"
+  },
+  {
+    "id": "Null-Magic Mantle",
+    "nomeEn": "Null-Magic Mantle",
+    "nomePt": "Manto Mágico Nulo",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Manto Mágico Nulo ✎Estatísticas + 20 resistência mágicaReceitaCusto 500Venda 350ID1033Incorporado em Hexdrinker Medalhão do Ferro Solari Capa Negatron Faixa de Mercúrio Virtude Radiante Capuz do Espectro Barreira Verdejante Armadilha Yordle Convergência de ZekeMenu Defesa"
+  },
+  {
+    "id": "Relic Shield",
+    "nomeEn": "Relic Shield",
+    "nomePt": "Escudo Relíquia",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Escudo de Relíquia ✎Estatísticas+125 de saúdePassivoÚnico – Sentinela: Você causa 1 bônus de dano contra o Totem de Vigilância revelado por Lente Varredora, Proteção de Controle ou Flor do Áugure.Único – Restrição: Você ganha 50% de redução de ouro ao matar tropas e monstros. Matar tropas também concederá 100% de ouro de morte ao aliado próximo. Único – Tributo: Gera uma carga a cada 30 segundos, até 3 cargas. Consumir uma carga concede 65 e cura de 20 a 80 (com base na vida perdida) e concede 1 acúmulo permanente de Tributo ao campeão aliado mais próximo. Certas atividades perto de um campeão aliado consumirão cargas: Ataques e habilidades prejudiciais contra campeões e torres inimigos. Atacar um tropa com menos de 65% de vida. Isso também os executa. Quando um tropa próximo é morto enquanto você tem 3 cargas. Isso também concede 100% de ouro morto ao aliado próximo.Único – Missão: Ganhe 750 usando itens de missão para atualizar para Baluarte da Montanha.LimitaçõesLimitado a 1 item de missão. As cobranças de tributo são desativadas enquanto estiver perto de aliados com itens de missão.RecipeCost 500Venda 350ID2107Constrói-se no Baluarte da MontanhaMenu Suporte"
+  },
+  {
+    "id": "Ring of Revelation",
+    "nomeEn": "Ring of Revelation",
+    "nomePt": "Anel da Revelação",
+    "precoTotal": 300,
+    "statusPt": [],
+    "passivaPt": "Anel da Revelação ✎Estatísticas + 5 aceleração de habilidadeReceitaCusto 300Venda 210ID2113Constrói-se no Ladrão de Almas DespertoBami's Cinder Bandleglass Espelho Goredrinker Botas Iônicas da Lucidez Capítulo Perdido BrilhoMenu Mágico"
+  },
+  {
+    "id": "Ruby Crystal",
+    "nomeEn": "Ruby Crystal",
+    "nomePt": "Cristal Rubi",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Cristal de Rubi ✎Estatísticas + 150 de saúdeReceitaCusto 500Venda 350ID1028Constrói-se nas Cinzas de Bami Catalisador de Aeons Placa do Homem Morto Gárgula Placa de Pedra Cinto do Gigante Traje Assombrado Heartsteel Punho de Jaurim Kindlegem Passos de Mercúrio Tridente da Oceanid Capas de Aço Banhadas Hidra Titânica Desespero Interminável Círculo Sussurrante Alado MoonplateMenu Defesa"
+  },
+  {
+    "id": "Spectral Sickle",
+    "nomeEn": "Spectral Sickle",
+    "nomePt": "Foice Espectral",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Foice Espectral ✎PassivoÚnico – Sentinela: Você causa 1 bônus de dano contra Totem de Vigilância revelado por Lente Varredora, Proteção de Controle ou Flor do Áugure.Único – Versátil: Ganhe 10 de Dano de Ataque ou 20 de Poder de Habilidade (Adaptivo).Único – Restrição: Você ganha 50% de redução de ouro ao matar tropas e monstros. Matar tropas também concederá 100% de ouro de morte ao aliado próximo. Único – Tributo: Gera uma carga a cada 30 segundos, até 3 cargas. Consumir uma carga concede 65 e cura de 20 a 80 (com base na vida perdida) e concede 1 acúmulo permanente de Tributo ao campeão aliado mais próximo. Certas atividades perto de um campeão aliado consumirão cargas: Ataques e habilidades prejudiciais contra campeões e torres inimigos. Atacar um tropa com menos de 65% de vida. Isso também os executa. Quando um tropa próximo é morto enquanto você tem 3 cargas. Isso também concede 100% de ouro morto ao aliado próximo.Único – Missão: Ganhe 750 usando itens de missão para atualizar para a Foice da Névoa Negra.LimitaçõesLimitado a 1 item de missão. As cobranças de tributo são desativadas enquanto estiver perto de aliados com itens de missão.RecipeCost 500Vender 350ID2111Construi-se na Black Mist ScytheMenu Support"
+  },
+  {
+    "id": "Tear of the Goddess",
+    "nomeEn": "Tear of the Goddess",
+    "nomePt": "Lágrima da Deusa",
+    "precoTotal": 400,
+    "statusPt": [],
+    "passivaPt": "Lágrima da Deusa ✎Estatísticas+200 manaPassivoÚnico – Awe: Reembolsa 10% da mana gasta.Único – Carga de Mana: Gera uma carga a cada 3,3 segundos, até 3 cargas. Cada gasto de mana consome uma carga e concede +16 de mana, acumulando até 700 de mana. LimitaçõesLimitado a 1 item Lágrima da Deusa."
+  },
+  {
+    "id": "Aether Wisp",
+    "nomeEn": "Aether Wisp",
+    "nomePt": "Fogo-fátuo de Éter",
+    "precoTotal": 950,
+    "statusPt": [],
+    "passivaPt": "Aether Wisp ✎Estatísticas+35 Poder de Habilidade+4% de velocidade de movimentoReceita +  450Custo 950Venda 665ID2105Incorpora-se ao Incensário Ardente Impulso Cósmico Lich Bane Perplexidade Canção de Batalha de Shurelya Statikk Shiv StormsurgeMenu Suporte Físico Mágico"
+  },
+  {
+    "id": "B. F. Sword",
+    "nomeEn": "B. F. Sword",
+    "nomePt": "Espada BF",
+    "precoTotal": 1500,
+    "statusPt": [],
+    "passivaPt": "Espada B. F. ✎Estatísticas+40 de dano de ataqueReceita +  +  500Custo 1500Vender 1050ID2224Constrói sede de sangue Fome sem fim Anjo da guarda Gume do Infinito Gage Stormrazor de Sterak Navalha Yun Tal WildarrowsMenu Físico"
+  },
+  {
+    "id": "Bami's Cinder",
+    "nomeEn": "Bami's Cinder",
+    "nomePt": "Cinzas de Bami",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Cinzas de Bami ✎Estatísticas+5 aceleração de habilidade+250 de saúdePassivoÚnico – Imolar: durante o combate, causa 10 – 20 (com base no nível) de dano mágico por segundo a inimigos próximos, aumentado para 115% contra tropas e monstros.LimitaçõesLimitado a 1 item Imolar.Receita +  +  400Custo 1200Venda 840ID2307Construído em Hollow Radiance Sunfire AegisMenu Defense"
+  },
+  {
+    "id": "Bandleglass Mirror",
+    "nomeEn": "Bandleglass Mirror",
+    "nomePt": "Espelho de vidro",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Bandleglass Mirror ✎Estatísticas +20 Poder de Habilidade +10 aceleração de habilidade +50% de regeneração de mana baseReceita +  +  100Custo 900Venda 630ID2189Incorpora-se em Ecos de Helia Eco Harmônico Mandato Imperial Canção de Batalha de ShurelyaMenu Suporte Mágico"
+  },
+  {
+    "id": "Blasting Wand",
+    "nomeEn": "Blasting Wand",
+    "nomePt": "Varinha Explosiva",
+    "precoTotal": 800,
+    "statusPt": [],
+    "passivaPt": "Varinha Explosiva ✎Estatísticas + 40 Poder de Habilidade Receita +  300Custo 800Venda 560ID2125Incorporado no Atualizador Ladrão de Almas Desperto Véu da Banshee Crepúsculo e Amanhecer Mandato Imperial Malignidade Dente de Nashor Tridente de Perplexidade de Oceanid Bastão das Eras Cetro de Cristal de RylaiMenu Suporte Mágico"
+  },
+  {
+    "id": "Bramble Vest",
+    "nomeEn": "Bramble Vest",
+    "nomePt": "Colete Espinhoso",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Colete Espinhoso ✎Estatísticas+30 armaduraPassivoÚnico – Espinhos: Quando atingido por um ataque básico, você causa 4 (+ 6% de armadura bônus) de dano mágico ao atacante e, se ele for um campeão, inflige 40% de Feridas Dolorosas por 3 segundos.LimitaçõesLimitado a 1 item de Espinhos.Receita +  500Custo 1000Venda 700ID2325Construído em ThornmailMenu Defesa"
+  },
+  {
+    "id": "Catalyst of Aeons",
+    "nomeEn": "Catalyst of Aeons",
+    "nomePt": "Catalisador de Aeons",
+    "precoTotal": 1100,
+    "statusPt": [],
+    "passivaPt": "Catalisador de Eras ✎Estatísticas+200 de vida+300 de manaPassivoÚnico – Eternidade: você restaura mana igual a 15% do dano recebido recebido de campeões e cura 20% do mana gasto, até 15 de vida por lançamento. Habilidades alternadas só podem curar até 15 por segundo.LimitaçõesLimitado a 1 item de Eternidade.Receita +  600Custo 1100Venda 770ID2126Incorporado no Rod of AgesMenu Defense Support"
+  },
+  {
+    "id": "Caulfield's Warhammer",
+    "nomeEn": "Caulfield's Warhammer",
+    "nomePt": "Martelo de Guerra de Caulfield",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Martelo de Guerra de Caulfield ✎Estatísticas+25 de Dano de Ataque+10 de aceleração de habilidadeReceita +  +  200Custo 1200Venda 840ID2207Constrói-se no Arco Axiom Chempunk Espada Elétrica Dança da Morte Lâmina do Crepúsculo de Draktharr Eclipse Essence Reaver Machadinha de Fogo do Inferno Hubris Manamune Hidra Profana Presa da Serpente Rancor de Serylda Céu Sundered GhostbladeMenu Físico de Youmuu"
+  },
+  {
+    "id": "Chain Vest",
+    "nomeEn": "Chain Vest",
+    "nomePt": "Colete de corrente",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Colete de Corrente ✎Estatísticas + 40 armaduraReceita +  400Custo 900Venda 630ID2305Incorporado na Guarda Gêmea de Amaranth Mortalha da Aurora Placa do Homem Morto Dança da Morte Gárgula Placa de Pedra Anjo da Guarda Voto do Cavaleiro Malha do Mogul Égide de Fogo Solar Arma de Espinhos Desespero Sem FimMenu Suporte de Defesa"
+  },
+  {
+    "id": "Executioner's Calling",
+    "nomeEn": "Executioner's Calling",
+    "nomePt": "Chamado do Carrasco",
+    "precoTotal": 800,
+    "statusPt": [],
+    "passivaPt": "Chamado do Carrasco ✎Estatísticas+15 de dano de ataquePassivoÚnico – Golpe Debilitante: O dano físico inflige 40% de Feridas Dolorosas em campeões inimigos por 3 segundos.Receita +  300Custo 800Venda 560ID2229Incorporado em Chempunk Chainsword Mortal ReminderMenu Físico"
+  },
+  {
+    "id": "Fated Ashes",
+    "nomeEn": "Fated Ashes",
+    "nomePt": "Cinzas Predestinadas",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Cinzas Destinadas ✎Estatísticas+40 poder de habilidadePassivoÚnico – Inflamar: Causar dano de habilidade queima os inimigos, fazendo com que eles recebam 5 de dano mágico ao longo de 3 segundos. Causa 15 de dano mágico adicional contra monstrosReceita +  400Custo 900Vender 630ID2138Incorporado na Tocha de Fogo Negro Tormento de LiandryMenu Mágico"
+  },
+  {
+    "id": "Fiendish Codex",
+    "nomeEn": "Fiendish Codex",
+    "nomePt": "Códice Demoníaco",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Códice Fiendish ✎Estatísticas+25 Poder de Habilidade+10 aceleração de habilidadeReceita +  400Custo 900Vender 630ID2108Incorporado no Cajado do Arcanjo Ladrão de Almas Desperto Maldição de Bloodletter Unidade Cósmica Cryptbloom Horizon Focus Dente de Nashor Tridente de Oceanid Redenção Riftmaker Rite of Ruin Staff of Flowing WatersMenu Suporte Mágico"
+  },
+  {
+    "id": "Forbidden Idol",
+    "nomeEn": "Forbidden Idol",
+    "nomePt": "Ídolo Proibido",
+    "precoTotal": 700,
+    "statusPt": [],
+    "passivaPt": "Ídolo Proibido ✎Estatísticas + 6% de poder de cura e escudo + 25% de regeneração de mana baseReceitaCusto 700Vender 490ID2120Constrói-se no Incensário Ardente Bênção de Mikael Redenção Cajado de Águas Correntes Círculo SussurranteMenu Suporte Mágico"
+  },
+  {
+    "id": "Giant's Belt",
+    "nomeEn": "Giant's Belt",
+    "nomePt": "Cinto do Gigante",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Cinto do Gigante ✎Estatísticas+300 de saúdeReceita +  500Custo 1000Venda 700ID2322Incorporado na Guarda Gêmea de Amaranth Coração de Acerto de Contas do Atma Manto de Aço da Décima Segunda Hora Malha do Mogul Virtude Radiante Presságio de Randuin Cetro de Cristal de Rylai Armadura de Warmog Aproximação do InvernoMenu Suporte de Defesa"
+  },
+  {
+    "id": "Glacial Shroud",
+    "nomeEn": "Glacial Shroud",
+    "nomePt": "Sudário Glacial",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Mortalha Glacial ✎Estatísticas+10 aceleração de habilidade+20 armadura+150 manaReceita +  500Custo 1000Venda 700ID2128Incorpora-se em Frozen Heart Iceborn GauntletMenu Suporte de Defesa"
+  },
+  {
+    "id": "Haunting Guise",
+    "nomeEn": "Haunting Guise",
+    "nomePt": "Disfarce Assombroso",
+    "precoTotal": 1300,
+    "statusPt": [],
+    "passivaPt": "Disfarce Assombroso ✎Estatísticas+30 Poder de Habilidade+100 de saúdePassivoÚnico – Loucura: Para cada segundo em combate com campeões inimigos, causa 2% a mais de dano, acumulando até 3 vezes para um total de 6%.Receita +  +  300Custo 1300Venda 910ID2123Incorpora-se à Maldição de Bloodletter Tormento de Liandry RiftmakerSuporte de menu Mágico"
+  },
+  {
+    "id": "Hearthbound Axe",
+    "nomeEn": "Hearthbound Axe",
+    "nomePt": "Machado de Lareira",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Hearthbound Axe ✎Estatísticas+20 de Dano de Ataque+15% de velocidade de ataqueReceita +  +  300Custo 1200Venda 840ID2210Incorpora-se ao Kraken Slayer Soul Weep Terminus Trinity ForceMenu Físico"
+  },
+  {
+    "id": "Hexdrinker",
+    "nomeEn": "Hexdrinker",
+    "nomePt": "Bebedor Hex",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Hexdrinker ✎Estatísticas+20 de Dano de Ataque+20 de resistência mágicaReceita +  +  200Custo 1200Venda 840ID2226Constrói-se em Maw of MalmortiusMenu Defesa"
+  },
+  {
+    "id": "Hextech Alternator",
+    "nomeEn": "Hextech Alternator",
+    "nomePt": "Alternador Hextec",
+    "precoTotal": 1100,
+    "statusPt": [],
+    "passivaPt": "Alternador Hextec ✎Estatísticas + 45 poder de habilidadePassivoÚnico – Acelerado: suas habilidades de dano e ataques fortalecidos contra campeões causam 25 a 60 (com base no nível) de dano mágico (20 segundos de recarga).Receita +  600Custo 1100Venda 770ID2160Incorporado no Hextech Rocketbelt Infinity Orb Luden's Echo StormsurgeMenu Mágico"
+  },
+  {
+    "id": "Jaurim's Fist",
+    "nomeEn": "Jaurim's Fist",
+    "nomePt": "Punho de Jaurim",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Punho de Jaurim ✎Estatísticas+15 de Dano de Ataque+200 de saúdeReceita +  +  200Custo 1200Venda 840ID2326Constrói-se no Divino Sunderer Edge of Night Experimental Hexplate Goredrinker Hullbreaker Hullmail Overlord's Bloodmail Lança de Shojin Sterak's Gage Stridebreaker Sundered Sky Titanic HydraMenu Defesa"
+  },
+  {
+    "id": "Kindlegem",
+    "nomeEn": "Kindlegem",
+    "nomePt": "Kindlegem",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Kindlegem ✎Estatísticas+10 aceleração de habilidade+175 de saúdeReceita +  500Custo 1000Venda 700ID2306Constrói Máscara Abissal Cutelo Negro Impulso Cósmico Divinizador Divino Crepúsculo e Amanhecer Ecos de Helia Eco Harmônico Heartsteel Hextech Rocketbelt Manopla Iceborn Voto do Cavaleiro Medalhão do Ferro Solari Manto da Décima Segunda Hora Bênção de Mikael Morellonomicon Projetor Psíquico Armadura de Warmog Aproximação do Inverno Armadilha Yordle Menu de Convergência de Zeke Suporte de Defesa"
+  },
+  {
+    "id": "Kircheis Shard",
+    "nomeEn": "Kircheis Shard",
+    "nomePt": "Fragmento de Kircheis",
+    "precoTotal": 800,
+    "statusPt": [],
+    "passivaPt": "Kircheis Shard ✎Estatísticas+20% de velocidade de ataquePassivoÚnico – Jolt: causa 40 de dano mágico adicional a campeões inimigos. os ataques reduzem o tempo de recarga do Jolt em 1 segundo (tempo de recarga de 25 segundos).Receita +  400Custo 800Venda 560ID2231Incorporado em Fiendhunter Bolts Canhão de Fogo Rápido Furacão de Runaan Statikk Shiv Stormrazor Yun Tal WildarrowsMenu Físico"
+  },
+  {
+    "id": "Last Whisper",
+    "nomeEn": "Last Whisper",
+    "nomePt": "Último Sussurro",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Último Sussurro ✎Estatísticas+15 de Dano de Ataque+15% de penetração de armaduraLimitaçõesLimitado a 1 item anti-armadura.Receita +  700Custo 1200Venda 840ID2225Incorporado em Lord Dominik's Regards Mortal Reminder O Rancor de SeryldaMenu Físico"
+  },
+  {
+    "id": "Lost Chapter",
+    "nomeEn": "Lost Chapter",
+    "nomePt": "Capítulo Perdido",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Capítulo Perdido ✎Estatísticas+35 de Poder de Habilidade+10 de aceleração de habilidade+200 de manaPassivoÚnico – Iluminar: Subir de nível restaura 20% do mana máximo em 3 segundosReceita +  +  400Custo 1200Venda 840ID2127Incorporado no Atualizador Cajado do Arcanjo Tocha de Fogo Negro Dawncore Eco de Luden MalignidadeMenu Suporte Mágico"
+  },
+  {
+    "id": "Mejai's Soulstealer",
+    "nomeEn": "Mejai's Soulstealer",
+    "nomePt": "Ladrão de Almas de Mejai",
+    "precoTotal": 1800,
+    "statusPt": [],
+    "passivaPt": "Ladrão de Almas de Mejai ✎Estatísticas+25 Poder de Habilidade+70 saúdePassivoÚnico – Glória: Gera (3/4) acúmulos para cada morte de campeão e 2 acúmulos para cada assistência, acumulando até 30. Perde 10 acúmulos ao morrer.Único – Medo: Para cada acúmulo de Glória você ganha 5 Poder de Habilidade, até 150. Você também ganha 10% de velocidade de movimento bônus enquanto tiver pelo menos 10 acúmulos.Receita +  1300Custo 1800Venda 1260ID2171Menu Mágico"
+  },
+  {
+    "id": "Needlessly Large Rod",
+    "nomeEn": "Needlessly Large Rod",
+    "nomePt": "Haste desnecessariamente grande",
+    "precoTotal": 1400,
+    "statusPt": [],
+    "passivaPt": "Bastão Desnecessariamente Grande ✎Estatísticas +65 poder de habilidadeReceita +  900Custo 1400Venda 980ID2124Incorporado no Orbe do Infinito Projetor Psíquico Capuz da Morte de Rabadon Cajado do Vazio Ampulheta de ZhonyaMenu Mágico"
+  },
+  {
+    "id": "Negatron Cloak",
+    "nomeEn": "Negatron Cloak",
+    "nomePt": "Manto Negatron",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Capa Negatron ✎Estatísticas + 40 resistência mágicaReceita +  400Custo 900Venda 630ID2309Incorpora-se à Máscara Abissal Guarda Gêmea de Amaranth Gárgula Placa de Pedra Radiância Oca Kaenic Rookern Desespero Interminável Fim da SagacidadeMenu Defesa"
+  },
+  {
+    "id": "Noonquiver",
+    "nomeEn": "Noonquiver",
+    "nomePt": "Meio-dia quiver",
+    "precoTotal": 1300,
+    "statusPt": [],
+    "passivaPt": "Noonquiver ✎Estatísticas+25 de Dano de Ataque+15% de chance de acerto críticoReceita +  +  300Custo 1300Venda 910ID2233Constrói Edge of Durand Galeforce Hexoptics C44 Arco Escudo Imortal Lord Dominik's Regards Soul Weep O ColecionadorMenu Físico"
+  },
+  {
+    "id": "Oblivion Orb",
+    "nomeEn": "Oblivion Orb",
+    "nomePt": "Orbe do Esquecimento",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Orbe do Esquecimento ✎Estatísticas +35 de poder de habilidadePassivoÚnico – Feridas Dolorosas: Causar dano mágico a campeões inimigos inflige 40% de Feridas Dolorosas por 3 segundos.Receita +  400Custo 900Venda 630ID2153Incorporado em MorellonomiconMenu Suporte Mágico"
+  },
+  {
+    "id": "Phage",
+    "nomeEn": "Phage",
+    "nomePt": "Fago",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Phage ✎Estatísticas+15 de Dano de Ataque+150 de saúdePassivoÚnico – Fúria: Ataques básicos ao acertar concedem +(20/10) velocidade de movimento bônus por 2 segundos. Matar uma unidade concede +(60/30) de velocidade de movimento bônus. Os bônus não se acumulam.Receita +  500Custo 1000Venda 700ID2227Incorporado no Cutelo Negro Experimental Hexplate Goredrinker Stridebreaker Trinity ForceMenu Físico"
+  },
+  {
+    "id": "Pickaxe",
+    "nomeEn": "Pickaxe",
+    "nomePt": "Picareta",
+    "precoTotal": 800,
+    "statusPt": [],
+    "passivaPt": "Picareta ✎Estatísticas +20 de dano de ataqueReceita +  300Custo 800Venda 560ID2235Incorpora-se à Lâmina do Rei Destruído Dança da Morte Galeforce Lâmina da Fúria de Guinsoo Hexóptica C44 Gume do Infinito Faca de Statikk Hidra TitânicaMenu Físico"
+  },
+  {
+    "id": "Quicksilver Sash",
+    "nomeEn": "Quicksilver Sash",
+    "nomePt": "Faixa Mercúrio",
+    "precoTotal": 1100,
+    "statusPt": [],
+    "passivaPt": "Faixa de Mercúrio ✎Estatísticas+30 de resistência mágicaAtivoÚnico – Mercúrio: limpa todos os efeitos de controle de grupo (exceto Aerotransportado) e ganha imunidade Cc por 0,25 segundos (60 segundos de recarga).PassivoÚnico – Perseverança: após o término do Mercúrio, ganhe  30% de Tenacidade e  30% de resistência lenta por 1,5 segundos.LimitaçõesLimitado a 1 item ativo.Receita + 600Custo 1100Venda 770ID2295Construído em Mercurial ScimitarMenu Defense"
+  },
+  {
+    "id": "Recurve Bow",
+    "nomeEn": "Recurve Bow",
+    "nomePt": "Arco Recurvo",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Arco Recurvo ✎Estatísticas + 20% de velocidade de ataquePassivoÚnico – Reforçado: Ataques básicos causam 15 de dano físico adicional ao acertar.Receita +  500Custo 900Venda 630ID2206Incorporado na Lâmina do Rei Destruído Lâmina de Fúria de Guinsoo Matador de Kraken Terminus de Dente de Nashor Fim de WitMenu Físico"
+  },
+  {
+    "id": "Seeker's Armguard",
+    "nomeEn": "Seeker's Armguard",
+    "nomePt": "Armaguarda do Buscador",
+    "precoTotal": 1400,
+    "statusPt": [],
+    "passivaPt": "Armguard do Seeker ✎Estatísticas+35 Poder de Habilidade+20 armaduraAtivoÚnico – Estase: Entre em estase por 2,5 segundos (150 segundos de recarga).Estase: O alvo se torna invulnerável e inalvejável enquanto perde o controle de seus movimentos, ataques, habilidades, itens e feitiços.LimitaçõesLimitado a 1 item ativo.Receita +  +  400Custo 1400Venda 980ID2130Incorporado no HourglassMenu Magical de Zhonya"
+  },
+  {
+    "id": "Serrated Dirk",
+    "nomeEn": "Serrated Dirk",
+    "nomePt": "Punhal Serrilhado",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Punhal Serrilhado ✎Estatísticas+20 de Dano de Ataque+10 de penetração de armaduraReceita +  500Custo 1000Venda 700ID2209Constrói-se no Arco Axioma Lâmina Crepuscular de Draktharr Limite da Noite Machadinha de Fogo do Inferno Arrogância Hidra Profana Presa da Serpente Cutelo Espectral O Colecionador Youmuu's GhostbladeMenu Físico"
+  },
+  {
+    "id": "Sheen",
+    "nomeEn": "Sheen",
+    "nomePt": "Brilho",
+    "precoTotal": 800,
+    "statusPt": [],
+    "passivaPt": "Brilho ✎Estatísticas+10 aceleração de habilidadePassivoÚnico – Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa dano físico adicional ao contato igual a 100% do AD base (1,5 (pós-efeito) segundo de tempo de recarga).O dano é reduzido para 50% contra estruturas.LimitaçõesLimitado a 1 item Spellblade.Receita +  500Custo 800Venda 560ID2122Constrói-se em Divine Sunderer Dusk and Dawn Essence Reaver Iceborn Gauntlet Lich Bane Trinity ForceMenu Defesa Física Mágica"
+  },
+  {
+    "id": "Spectre's Cowl",
+    "nomeEn": "Spectre's Cowl",
+    "nomePt": "Capuz do Espectro",
+    "precoTotal": 1100,
+    "statusPt": [],
+    "passivaPt": "Capuz do Espectro ✎Estatísticas+20 de resistência mágica+175 de saúdePassivoÚnico – Visita Espectral: Concede 150% de regeneração de vida básica por 10 segundos após receber dano de um campeão inimigo.Receita +  600Custo 1100Venda 770ID2324Incorpora-se em Dawnshroud Força da Natureza Kaenic RookernMenu Suporte de Defesa"
+  },
+  {
+    "id": "Vampiric Scepter",
+    "nomeEn": "Vampiric Scepter",
+    "nomePt": "Cetro Vampírico",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Cetro Vampírico ✎Estatísticas+20 de Dano de Ataque+8% de roubo de vidaReceita +  700Custo 1200Venda 840ID2221Constrói-se na Lâmina do Rei Destruído Sede de Sangue Fome Sem Fim Cimitarra MercurialMenu Físico"
+  },
+  {
+    "id": "Verdant Barrier",
+    "nomeEn": "Verdant Barrier",
+    "nomePt": "Barreira Verdejante",
+    "precoTotal": 1600,
+    "statusPt": [],
+    "passivaPt": "Barreira Verdejante ✎Estatísticas+40 Poder de Habilidade+25 resistência mágicaPassivoÚnico – Anular: Concede um escudo de feitiço que bloqueia a habilidade do próximo campeão inimigo (65 segundos de recarga).LimitaçõesLimitado a 1 item Anular.Receita +  +  600Custo 1600Vender 1120ID2140Constrói-se no Véu da BansheeMenu Defesa Mágica"
+  },
+  {
+    "id": "Void Amethyst",
+    "nomeEn": "Void Amethyst",
+    "nomePt": "Ametista Vazia",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Ametista do Vazio ✎Estatísticas+20 Poder de Habilidade+10% de penetração mágicaLimitaçõesLimitado a 1 item de resistência antimágica.Receita +  500Custo 1000Venda 700ID2129Incorporado no Cajado do Vazio CryptbloomMenu Mágico"
+  },
+  {
+    "id": "Warden's Mail",
+    "nomeEn": "Warden's Mail",
+    "nomePt": "Correio do Diretor",
+    "precoTotal": 1050,
+    "statusPt": [],
+    "passivaPt": "Warden's Mail ✎Estatísticas +35 armaduraPassivoÚnico – Cold Steel: Quando atingido por um ataque básico, prejudica a velocidade de ataque do atacante em 15% por 1,5 segundos.Receita +  550Custo 1050Venda 735ID2323Incorpora-se ao Frozen Heart Randuin's OmenMenu Defense Support"
+  },
+  {
+    "id": "Winged Moonplate",
+    "nomeEn": "Winged Moonplate",
+    "nomePt": "Placa lunar alada",
+    "precoTotal": 900,
+    "statusPt": [],
+    "passivaPt": "Placa Lunar Alada ✎Estatísticas+150 de vida+4% de velocidade de movimentoReceita +  400Custo 900Venda 630ID2327Incorporado na Placa do Homem Morto Força da NaturezaMenu Mágico"
+  },
+  {
+    "id": "Zeal",
+    "nomeEn": "Zeal",
+    "nomePt": "Zelo",
+    "precoTotal": 1400,
+    "statusPt": [],
+    "passivaPt": "Zelo ✎Estatísticas + 15% de velocidade de ataque + 15% de chance de acerto crítico + 4% de velocidade de movimento Receita +  +  500Custo 1400Venda 980ID2222Incorporado em Fiendhunter Bolts Navori Quickblades Phantom Dancer Canhão de fogo rápido Furacão de RunaanMenu Físico"
+  },
+  {
+    "id": "Abyssal Mask",
+    "nomeEn": "Abyssal Mask",
+    "nomePt": "Máscara Abissal",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Máscara Abissal ✎Estatísticas+10 aceleração de habilidade+45 resistência mágica+350 de saúdePassivoÚnico – Desfazer: Dano mágico contra campeões inimigos dentro de 650 unidades de você é aumentado em 12%.LimitaçõesLimitado a 1 Máscara Abissal.Receita +  +  500Custo 2400Venda 1680ID2704Menu Defesa"
+  },
+  {
+    "id": "Amaranth's Twinguard",
+    "nomeEn": "Amaranth's Twinguard",
+    "nomePt": "Guarda Gêmea de Amaranto",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Guarda Gêmea de Amaranth ✎Estatísticas+50 armadura+50 resistência mágica+300 saúdePassivoÚnico – Resistência: Ganhe um acúmulo de resistência a cada segundo em combate com campeões inimigos, acumulando até 5 vezes. Com acúmulos máximos, você ganha 20% de tamanho, 20% de tenacidade e 30% de bônus de armadura e resistência mágica até o final do combate.LimitaçõesLimitado a 1 Guarda Gêmea de Amaranth.Receita +  +  +  400Custo 3200Venda 2240ID2362Menu Defesa"
+  },
+  {
+    "id": "Archangel's Staff",
+    "nomeEn": "Archangel's Staff",
+    "nomePt": "Cajado do Arcanjo",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Cajado do Arcanjo ✎Estatísticas+60 Poder de Habilidade+25 aceleração de habilidade+500 manaPassivoÚnico – Temor: Concede Poder de Habilidade bônus igual a 1% do mana máximo. Reembolsa 25% da mana gasta. Único – Carga de Mana: Gera uma carga a cada 3,3 segundos, até 3 cargas. Cada gasto de mana consome uma carga e concede +14 de mana, acumulando até 700 de mana. Transforma-se em Abraço de Serafim com +700 de mana. LimitaçõesLimitado a 1 item Lágrima da Deusa.Limitado a 1 item de Linha de Vida.Receita +  +  +  500Custo 3000Venda 2100ID2142Incorporado em Abraço do SerafimMenu Mágico"
+  },
+  {
+    "id": "Ardent Censer",
+    "nomeEn": "Ardent Censer",
+    "nomePt": "Incensário Ardente",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Incensário Ardente ✎Estatísticas+50 Poder de Habilidade+8% de poder de cura e escudo+50% de regeneração de mana base+4% de velocidade de movimentoPassivoÚnico – Incensário: quando você cura ou protege um campeão aliado que não seja você, pelos próximos 6 segundos, você e o aliado ganham 30% de velocidade de ataque adicional e causam 25 de dano mágico adicional sempre que atacarLimitaçõesLimitado a 1 Incensário Ardente.Receita +  + 750Custo 2400Venda 1680ID2352Menu Suporte Mágico"
+  },
+  {
+    "id": "Banshee's Veil",
+    "nomeEn": "Banshee's Veil",
+    "nomePt": "Véu da Banshee",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Véu da Banshee ✎Estatísticas+105 Poder de Habilidade+40 resistência mágicaPassivoÚnico – Anular: Concede um escudo de feitiço que bloqueia a habilidade do próximo campeão inimigo (30 segundos de recarga).LimitaçõesLimitado a 1 Anular item.Receita +  +  600Custo 3000Venda 2100ID2162Menu Defesa Mágica"
+  },
+  {
+    "id": "Black Cleaver",
+    "nomeEn": "Black Cleaver",
+    "nomePt": "Cutelo Preto",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Cutelo Negro ✎Estatísticas+40 de Dano de Ataque+20 de aceleração de habilidade+400 de saúdePassivoÚnico – Sunder: Causar dano físico a um campeão inimigo inflige 6% de redução de armadura por 6 segundos, atualizando em ataques subsequentes e acumulando até 5 vezes para redução de 30%.Único – Perseguição: Ataques básicos ao acertar concedem (20/10) velocidade de movimento bônus por 2 segundos. Você também ganha (40/20) velocidade de movimento bônus em direção aos inimigos com acúmulos máximos de Sunder.LimitaçõesLimitado a 1 item anti-armadura.Receita +  +  +  500Custo 3000Venda 2100ID2289Menu Físico"
+  },
+  {
+    "id": "Black Mist Scythe",
+    "nomeEn": "Black Mist Scythe",
+    "nomePt": "Foice da Névoa Negra",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Foice da Névoa Negra ✎Estatísticas + 10 aceleração de habilidadePassivoÚnico – Sentinela: Você causa 2 bônus de dano contra o Totem de Vigilância revelado por Sweeping Lens, Control Ward ou Scryer's Bloom.Único – Versátil: Ganhe 14 bônus de Dano de Ataque ou 28 de Poder de Habilidade (Adaptivo).Único – Soulcast: Gera uma acúmulo a cada 60 segundos, concedendo 60, 25 bônus de vida e 2 bônus de Dano de Ataque ou 4 de Poder de Habilidade (Adaptável).Isso acumula até 10 vezes para 750, 250 de vida adicional e 20 de Dano de Ataque adicional ou 40 de Poder de Habilidade (Adaptável).Único – Tributo: O aliado com mais acúmulos de Tributo é considerado o Parceiro Perfeito. Você ganha 10% de velocidade de movimento bônus fora de combate ao enfrentar o Parceiro Perfeito, aumentado para 30% acima do alcance de 2.500.LimitaçõesLimitado a 1 item de missão.Receita +  0Custo 500Venda 350ID2164Suporte de menu"
+  },
+  {
+    "id": "Blackfire Torch",
+    "nomeEn": "Blackfire Torch",
+    "nomePt": "Tocha de Fogo Negro",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Tocha de Fogo Negro ✎Estatísticas+80 Poder de Habilidade+20 aceleração de habilidade+500 manaPassivoÚnico – Chama Sinistra: Causar dano de habilidade queima os inimigos, fazendo com que eles recebam「 10 (+1% AP) de dano mágico adicional a cada 0,5 segundos durante 3 segundos. o dano mágico adicional é aumentado para 20 contra monstros. 」「 60 (+ 6% AP) de dano mágico total ao longo de 3 segundos, o dano mágico total aumenta para 120 contra monstros. 」Único – Fogo Negro: Para cada campeão e monstro épico afetado por sua Chama Sinistra, aumente seu Poder de Habilidade em 4%.LimitaçõesLimitado a 1 Tocha Fogo Negro.Receita +  +  700Custo 2800Venda 1960ID2804Menu Mágico"
+  },
+  {
+    "id": "Blade of the Ruined King",
+    "nomeEn": "Blade of the Ruined King",
+    "nomePt": "Lâmina do Rei Destruído",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Lâmina do Rei Destruído ✎Estatísticas+40 de Dano de Ataque+12% de roubo de vida+30% de velocidade de ataquePassivoÚnico – Golpes Arruinados: Ataques básicos causam dano físico adicional ao contato igual a (8%/6%) da vida atual do alvo, com um mínimo de 15 contra todas as unidades e um máximo de 100 contra monstros.Único – Drenar: Atingir um campeão com 3 ataques básicos ou habilidades dentro de 2 segundos retarda o alvo em 30% por 1,5 segundos (30 segundos de recarga).LimitaçõesLimitado a 1 Lâmina do Rei Destruído.Receita +  +  +  200Custo 3100Venda 2170ID2242Menu Físico"
+  },
+  {
+    "id": "Bloodletter's Curse",
+    "nomeEn": "Bloodletter's Curse",
+    "nomePt": "Maldição de Bloodletter",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Maldição de Bloodletter ✎Estatísticas+65 Poder de Habilidade+15 aceleração de habilidade+350 saúdePassivoÚnico – Vile Decay: Causar dano mágico a um campeão inimigo com habilidades aplica uma acúmulo de Vile Decay a ele por 6 segundos, acumulando até 4 vezes e até uma vez por ataque básico ou habilidade por instância de lançamento a cada 0,3 segundos. Cada acúmulo inflige 7,5% de redução de resistência mágica, até 30% em 4 acúmulos.LimitaçõesLimitado a 1 item de resistência antimágica.Receita +  +  700Custo 2900Venda 2030ID2963Menu Mágico"
+  },
+  {
+    "id": "Bloodthirster",
+    "nomeEn": "Bloodthirster",
+    "nomePt": "Sede de sangue",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Sedenta de Sangue ✎Estatísticas+75 de Dano de Ataque+15% de roubo de vidaPassivoÚnico – Ichorshield: Converte o excesso de cura de seu roubo de vida em um escudo que absorve até 165 – 345 (com base no nível) de danoLimitaçõesLimitado a 1 Sedenta de Sangue.Receita +  +  500Custo 3200Venda 2240ID2243Menu Físico"
+  },
+  {
+    "id": "Bulwark of the Mountain",
+    "nomeEn": "Bulwark of the Mountain",
+    "nomePt": "Baluarte da Montanha",
+    "precoTotal": 500,
+    "statusPt": [],
+    "passivaPt": "Baluarte da Montanha ✎Estatísticas+10 aceleração de habilidade+175 de saúdePassivoÚnico – Sentinela: Você causa 2 bônus de dano contra o Totem de Vigilância revelado por Sweeping Lens, Control Ward ou Scryer's Bloom.Único – Soulcast: Gera uma acúmulo a cada 60 segundos, concedendo 60, 25 bônus de vida e 2 bônus de Dano de Ataque ou 4 Poder de Habilidade (Adaptivo).Isso acumula até 10 vezes para 750, 250 de vida adicional e 20 de Dano de Ataque adicional ou 40 de Poder de Habilidade (adaptativo). Único – Tributo: O aliado com mais acúmulos de Tributo é considerado o Parceiro Perfeito. Você ganha 10% de velocidade de movimento bônus fora de combate ao enfrentar o Parceiro Perfeito, aumentado para 30% acima do alcance de 2.500.LimitaçõesLimitado a 1 item de missão.Receita +  0Custo 500Venda 350ID2165Suporte de menu"
+  },
+  {
+    "id": "Chempunk Chainsword",
+    "nomeEn": "Chempunk Chainsword",
+    "nomePt": "Espada Elétrica Chempunk",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Chempunk Chainsword ✎Estatísticas+45 de Dano de Ataque+15 de aceleração de habilidade+400 de saúdePassivoÚnico – Punição: Causar dano físico a campeões inimigos inflige 50% de Feridas Dolorosas por 3 segundos.LimitaçõesLimitado a 1 Chempunk Chainsword.Receita +  +  800Custo 2800Vender 1960ID2252Menu Físico"
+  },
+  {
+    "id": "Cosmic Drive",
+    "nomeEn": "Cosmic Drive",
+    "nomePt": "Impulso Cósmico",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Impulso Cósmico ✎Estatísticas+70 Poder de Habilidade+25 aceleração de habilidade+300 de vida+4% de velocidade de movimentoPassivoÚnico – Spelldance: Causar dano mágico ou verdadeiro a campeões concede 30 de velocidade de movimento bônus por 4 segundos.LimitaçõesLimitado a 1 Impulso Cósmico.Receita +  +  +  150Custo 3000Venda 2100ID2167Menu Mágico"
+  },
+  {
+    "id": "Cryptbloom",
+    "nomeEn": "Cryptbloom",
+    "nomePt": "Criptaflor",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Cryptbloom ✎Estatísticas+75 Poder de Habilidade+20 aceleração de habilidade+30% de penetração mágicaPassivoÚnico – Vida desde a Morte: Quando um campeão que você danificou em 3 segundos morre, uma nova se espalha de seu cadáver que restaura 100 (+ 20% AP) de vida aos aliados (60 segundos de recarga).LimitaçõesLimitado a 1 item de resistência antimagia.Receita +  +  +  600Custo 3000Venda 2100ID2187Menu Mágico"
+  },
+  {
+    "id": "Dawnshroud",
+    "nomeEn": "Dawnshroud",
+    "nomePt": "Mortalha do Amanhecer",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Dawnshroud ✎Estatísticas+50 armadura+30 resistência mágica+250 saúdePassivoÚnico – Dawnbringer: Se você estiver a 400 unidades de um campeão inimigo ao imobilizar um campeão inimigo ou for imobilizado por campeões inimigos, você causa 40 (+ 2,5% de bônus de vida) de dano mágico a campeões inimigos próximos e os revela por 3 segundos. Pela mesma duração, você ganha 20% de bônus de armadura e resistência mágica (3 segundos de recarga).LimitaçõesLimitado a 1 Dawnshroud.Receita +  +  700Custo 2700Venda 1890ID2361Menu Suporte de Defesa"
+  },
+  {
+    "id": "Dead Man's Plate",
+    "nomeEn": "Dead Man's Plate",
+    "nomePt": "Prato do Homem Morto",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Placa do Homem Morto ✎Estatísticas+70 armadura+350 vida+4% de velocidade de movimentoPassivoÚnico – Momentum: Seu movimento gera acúmulos de Momentum, que são todas gastas por ataques básicos e decaem enquanto o movimento é prejudicado.Cada acúmulo concede 0,4 de velocidade de movimento bônus, acumulando até 100 vezes para 40 de velocidade de movimento bônus.Único – Golpe Esmagador: Seus ataques básicos causam dano mágico bônus igual ao Momentum gasto.  Ataques básicos corpo a corpo que gastam Momentum máximo também diminuem em 75% por 1 segundo.LimitaçõesLimitado a 1 item de Momentum.Receita +  +  +  500Custo 2800Venda 1960ID2346Menu Defesa"
+  },
+  {
+    "id": "Death's Dance",
+    "nomeEn": "Death's Dance",
+    "nomePt": "Dança da Morte",
+    "precoTotal": 3300,
+    "statusPt": [],
+    "passivaPt": "Dança da Morte ✎Estatísticas+50 de Dano de Ataque+15 de aceleração de habilidade+45 de armaduraPassivoÚnico – Cauterizar: (30% / 12%) do dano físico e mágico recebido de campeões é causado como dano verdadeiro ao longo de 3 segundos, causando uma parte do dano armazenado a cada segundo.Único – Desafiar: As derrubadas de campeões removem o dano armazenado restante de Cauterize e curam você com 90% de bônus de AD ao longo de 2 segundos.LimitaçõesLimitado a 1 Dança da Morte.Receita +  +  +  400Custo 3300Venda 2310ID2257Menu Físico"
+  },
+  {
+    "id": "Diadem of Songs",
+    "nomeEn": "Diadem of Songs",
+    "nomePt": "Diadema das Canções",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Diadema das Canções ✎Estatísticas+6% de poder de cura e escudo+200 de vida+1200 de mana+50% de regeneração de mana basePassivoÚnico – Harmonia: Concede poder de cura e escudo igual a 0,25% de mana máximo.  Reembolsa 25% do mana gasto.Único – Diadema: enquanto você ou um aliado que você curou ou protegeu nos últimos 3 segundos estiver em combate com o campeão inimigo, a cada segundo, cure o campeão aliado mais próximo e mais ferido dentro de 800 unidades por 0,8% do seu mana máximo.LimitaçõesLimitado a 1 item Lágrima da Deusa.Receita +  0Custo 2.400Venda 1680ID2119Suporte Mágico de Menu"
+  },
+  {
+    "id": "Divine Sunderer",
+    "nomeEn": "Divine Sunderer",
+    "nomePt": "Divino Separador",
+    "precoTotal": 3330,
+    "statusPt": [],
+    "passivaPt": "Divine Sunderer ✎Estatísticas +25 de Dano de Ataque +25 de aceleração de habilidade +425 de saúdePassivoÚnico - Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa dano físico adicional ao acertar igual a (10% / 7%) da vida máxima do alvo, com um dano mínimo igual a 125% de AD base e um dano máximo contra monstros igual a 225% de AD base (1,5 (pós-efeito) segundo tempo de recarga).Contra campeões, você também  cura (6% / 2,5%) da vida máxima do alvo, com uma cura mínima igual a (90% / 50%) AD base.O dano é reduzido em 50% contra estruturas.LimitaçõesLimitado a 1 item Spellblade.Receita +  +  +  330Custo 3330Venda 2331ID2272Menu Físico"
+  },
+  {
+    "id": "Dusk and Dawn",
+    "nomeEn": "Dusk and Dawn",
+    "nomePt": "Crepúsculo e amanhecer",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Crepúsculo e Amanhecer ✎Estatísticas+60 Poder de Habilidade+20 aceleração de habilidade+20% velocidade de ataque+300 saúdePassivoÚnico – Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa 75% de AD base (+ 10% AP) de dano mágico adicional e cura você em 10% AP (+ 3% de bônus de vida) ao acertar, e aplica efeitos ao acertar o alvo novamente após um atraso de 0,2 segundos, começa após usar o ataque fortalecido) (1,5 (pós-efeito) segundo tempo de recarga).O dano é reduzido para 50% contra estruturas.LimitaçõesLimitado a 1 item Spellblade.Receita +  +  +  500Custo 3100Venda 2170ID2185Menu Suporte de Defesa"
+  },
+  {
+    "id": "Duskblade of Draktharr",
+    "nomeEn": "Duskblade of Draktharr",
+    "nomePt": "Lâmina Crepuscular de Draktharr",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Duskblade of Draktharr ✎Estatísticas+55 de Dano de Ataque+10 de aceleração de habilidade+18 de penetração de armaduraPassivoÚnico – Nightstalker: seu próximo ataque básico contra um campeão inimigo causa 60 – 160 (com base no nível) de dano físico adicional e reduz a velocidade em 99% por 0,35 segundos (10 segundos de recarga). Draktharr.Recipe +  +  800Custo 3000Venda 2100ID2256Menu Físico"
+  },
+  {
+    "id": "Echoes of Helia",
+    "nomeEn": "Echoes of Helia",
+    "nomePt": "Ecos de Hélia",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Ecos de Helia ✎Estatísticas+40 Poder de Habilidade+20 aceleração de habilidade+200 de vida+50% de regeneração de mana basePassivoÚnico – Sifão de Alma: Ganhe 30% do dano pré-mitigação causado aos campeões como Cargas de Alma, até 80 – 250 (com base no nível).  Curar ou proteger um campeão aliado (exceto você) consome todas as cargas para curá-lo igual à quantidade consumidaLimitaçõesLimitado a 1 Ecos de Helia.Receita +  +  500Custo 2400Venda 1680ID2188Menu Suporte Mágico"
+  },
+  {
+    "id": "Eclipse",
+    "nomeEn": "Eclipse",
+    "nomePt": "Eclipse",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Eclipse ✎Estatísticas+60 de Dano de Ataque+20 de aceleração de habilidadePassivoÚnico – Lua Sempre Nascente: Atingir um campeão inimigo infligirá um acúmulo por 1,8 segundos, até um por ataque ou lançado por campeão. Infligir 2 acúmulos consumirá todos eles para causar dano físico bônus igual a (6% / 3%) da vida máxima do alvo e conceder a você um escudo igual a (140/70) (+ (35% / 18%) bônus AD) com duração de 2 segundos (6 segundos de recarga). Eclipse.Receita +  +  600Custo 3000Venda 2100ID2286Menu Físico"
+  },
+  {
+    "id": "Edge of Night",
+    "nomeEn": "Edge of Night",
+    "nomePt": "Margem da Noite",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Edge of Night ✎Estatísticas+50 de Dano de Ataque+12 de penetração de armadura+250 de saúdePassivoÚnico – Anular: Concede um escudo mágico que bloqueia a próxima habilidade do inimigo.LimitaçõesLimitado a 1 item de anulação.Receita +  +  +  300Custo 3000Venda 2100ID2161Menu Físico"
+  },
+  {
+    "id": "Essence Reaver",
+    "nomeEn": "Essence Reaver",
+    "nomePt": "Recuperador de Essência",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Essence Reaver ✎Estatísticas+55 de Dano de Ataque+20 de aceleração de habilidade+25% de chance de acerto críticoPassivoÚnico – Spellblade: Usar uma habilidade faz com que seu próximo ataque cause 135% de AD base (+ 0 – 80 com base na chance de acerto crítico) de dano físico adicional e restaura mana igual a「 50% dessa quantidade 」「 67,5% de AD base (+ 0 - 25 com base no acerto crítico chance) 」 (tempo de recarga de 1,5 segundo).LimitaçõesLimitado a 1 item Spellblade.Receita +  +  +  500Custo 3000Venda 2100ID2267Menu Físico"
+  },
+  {
+    "id": "Experimental Hexplate",
+    "nomeEn": "Experimental Hexplate",
+    "nomePt": "Placa Experimental",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Hexplate Experimental ✎Estatísticas+35 de Dano de Ataque+20% de velocidade de ataque+400 de saúdePassivoÚnico – Hexcarregado: +20 de aceleração final.Único – Overdrive: Ao lançar sua habilidade final, entre em Overdrive para ganhar 40% de velocidade de ataque bônus e 20% de velocidade de movimento bônus por 8 segundos (30 segundos de tempo de recarga).LimitaçõesLimitado a 1 Hexplate Experimental.Receita +  +  + 400Custo 3000Venda 2100ID2806Menu Físico"
+  },
+  {
+    "id": "Fiendhunter Bolts",
+    "nomeEn": "Fiendhunter Bolts",
+    "nomePt": "Parafusos do Caçador de Demônios",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Fiendhunter Bolts ✎Estatísticas+45% de velocidade de ataque+25% de chance de acerto crítico+4% de velocidade de movimentoPassivoÚnico – Vigília Noturna: +20 de aceleração final.Único – Barragem de Abertura: Depois de lançar sua habilidade final, seus próximos 3 ataques básicos em ataque dentro de 8 segundos ganham 50% de velocidade de ataque bônus e são capacitados para atacar criticamente para「 (70% +  25,5%) de dano adicional. 」「  85% do dano crítico total. 」Se um ataque já tivesse atingido criticamente, em vez disso ele ataca criticamente por「 (100% +  30%) de dano bônus 」「  100% do dano crítico total 」e causa dano verdadeiro bônus igual a 17,5% da pré-mitigação de dano do ataque desencadeador (45 segundos de recarga).LimitaçõesLimitado a 1 Fiendhunter Parafusos.Receita +  +  450Custo 2650Venda 1855ID2239Menu Físico"
+  },
+  {
+    "id": "Fimbulwinter",
+    "nomeEn": "Fimbulwinter",
+    "nomePt": "Fimbul inverno",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Fimbulwinter ✎Estatísticas+15 aceleração de habilidade+500 vida+1200 manaPassivoÚnico – Awe: Concede bônus de vida igual a 10% do mana máximo. Reembolsa 15% do mana gasto.Único – Colosso Congelado: Ao imobilizar ou retardar um campeão inimigo, ganhe um escudo por (120 (+ 4,5% de mana máximo) \\ 60 (+ 2,25% de mana máximo)) com duração de 3 segundos. A força do escudo aumenta para 180% se 2 ou mais campeões inimigos estiverem próximos (8 segundos de recarga).LimitaçõesLimitado a 1 item Lágrima da Deusa.Receita +  0Custo 2600Venda 1820ID2356"
+  },
+  {
+    "id": "Force of Nature",
+    "nomeEn": "Force of Nature",
+    "nomePt": "Força da Natureza",
+    "precoTotal": 2750,
+    "statusPt": [],
+    "passivaPt": "Força da Natureza ✎Estatísticas+60 de resistência mágica+400 de vida+4% de velocidade de movimentoPassivoÚnico – Absorver: Receber dano de habilidade gerará uma acúmulo de Steadfast com duração de 7 segundos, que pode ser acumulada até 4 vezes. Acertos subsequentes e dano causado contra campeões atualizarão as acúmulos.No máximo de acúmulos, você ganha 6% de velocidade de movimento bônus e 70 de resistência mágica bônus.LimitaçõesLimitado a 1 Força da Natureza.Receita +  +  750Custo 2750Venda 1925ID2358Menu Defesa"
+  },
+  {
+    "id": "Frozen Heart",
+    "nomeEn": "Frozen Heart",
+    "nomePt": "Coração Congelado",
+    "precoTotal": 2550,
+    "statusPt": [],
+    "passivaPt": "Coração Congelado ✎Estatísticas+25 aceleração de habilidade+80 armadura+200 manaPassivoÚnico – Carícia de Inverno: Reduz em 25% a velocidade de ataque de campeões inimigos dentro de 650 unidades.LimitaçõesLimitado a 1 Coração Congelado.Receita +  +  500Custo 2550Venda 1785ID2357Menu Suporte de Defesa"
+  },
+  {
+    "id": "Galeforce",
+    "nomeEn": "Galeforce",
+    "nomePt": "Força Galega",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Galeforce ✎Estatísticas+60 de Dano de Ataque+25% de chance de acerto crítico+4% de velocidade de movimentoAtivoÚnico – Cloudburst: Corra na direção do alvo (alcance 325), disparando três mísseis contra o inimigo mais ferido, priorizando campeões inimigos (alcance 600) (tempo de recarga de 60 segundos). no nível) (+ 35% de bônus AD).LimitaçõesLimitado a 1 item ativo.Receita +  +  +  500Custo 3100Venda 2170ID2296Menu Físico"
+  },
+  {
+    "id": "Gargoyle Stoneplate",
+    "nomeEn": "Gargoyle Stoneplate",
+    "nomePt": "Placa de Pedra Gárgula",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Placa de pedra de gárgula ✎Estatísticas+10 aceleração de habilidade+45 de armadura+45 de resistência mágica+200 de saúdeAtivoÚnico – Placa de pedra: Ganhe um escudo igual a 100 (+9% de bônus de vida) decaindo ao longo de 2,5 segundos (60 segundos de tempo de recarga).LimitaçõesLimitado a 1 item ativo.Receita +  +  +  600Custo 2900Vender 2030ID2383Suporte de defesa de menu"
+  },
+  {
+    "id": "Goredrinker",
+    "nomeEn": "Goredrinker",
+    "nomePt": "Bebedor Gordo",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Goredrinker ✎Estatísticas+45 de Dano de Ataque+15 de aceleração de habilidade+400 de saúdeAtivoÚnico – Corte Sede: Causa 175% de dano físico de AD básico a inimigos próximos, curando 20% de AD (+ 10% de vida perdida) para cada campeão atingido (12 segundos de recarga; 400 de alcance).PassivoÚnico – Goredrink: +8% omnivamp.LimitaçõesLimitado a 1 Ativo item.Receita +  +  +  600Custo 3100Venda 2170ID2293Menu Físico"
+  },
+  {
+    "id": "Guardian Angel",
+    "nomeEn": "Guardian Angel",
+    "nomePt": "Anjo da Guarda",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Anjo da Guarda ✎Estatísticas+45 de Dano de Ataque+40 de armaduraPassivoÚnico – Ressuscitar: Ao receber dano letal, você entra em ressurreição por 4 segundos, passando por estase (tempo de recarga de 180 segundos).Depois, você  cura 50% da vida base e restaura 100% da mana máxima.LimitaçõesLimitado a 1 Anjo da Guarda.Receita +  +  800Custo 3200Venda 2240ID2259Menu Defesa"
+  },
+  {
+    "id": "Guinsoo's Rageblade",
+    "nomeEn": "Guinsoo's Rageblade",
+    "nomePt": "Lâmina da Fúria de Guinsoo",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Rageblade de Guinsoo ✎Estatísticas+35 de Dano de Ataque+30 de Poder de Habilidade+30% de velocidade de ataquePassivoÚnico – Ira: Ataques básicos causam 30 de dano mágico adicional ao contato.Único – Golpe Fervente: Ataques básicos concedem 8% de velocidade de ataque bônus por 3 segundos, acumulando até 32%. Com acúmulos máximos, os ataques básicos no ataque também geram um acúmulo Fantasma por 6 segundos, acumulando até 3 vezes, após o qual são consumidos no ataque para acionar um Golpe Fantasma que aplica efeitos ao acertar o alvo após um atraso de 0,15 segundo.LimitaçõesLimitado a 1 Lâmina de Fúria de Guinsoo.Receita +  +  +  800Custo 3000Venda 2100ID2291Menu Físico Mágico"
+  },
+  {
+    "id": "Harmonic Echo",
+    "nomeEn": "Harmonic Echo",
+    "nomePt": "Eco Harmônico",
+    "precoTotal": 2500,
+    "statusPt": [],
+    "passivaPt": "Eco Harmônico ✎Estatísticas+40 Poder de Habilidade+20 aceleração de habilidade+200 de vida+50% de regeneração de mana basePassivoÚnico – Eco Harmônico: Curar ou proteger um campeão aliado encadeia o efeito para o outro campeão aliado mais próximo e mais ferido dentro de 800 unidades dele (excluindo você), concedendo-lhes 30% da cura ou 35% da força inicial do escudo. Se nenhum outro campeão aliado estiver no raio, conceda ao mesmo alvo 30% de cura adicional ou 35% de escudo.LimitaçõesLimitado a 1 Eco Harmônico.Receita +  +  600Custo 2500Venda 1750ID2155Suporte de menu"
+  },
+  {
+    "id": "Heartsteel",
+    "nomeEn": "Heartsteel",
+    "nomePt": "Aço Coração",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Heartsteel ✎Estatísticas+25 aceleração de habilidade+700 de vida+150% de regeneração de vida basePassivoÚnico – Consumo Colossal: Campeões inimigos dentro de 700 unidades gerarão acúmulos ao longo de 2,5 segundos, acumulando até 6 vezes. Seu próximo ataque básico contra um alvo com acúmulo máximo consumirá todos eles para causar 140 (+ 3,5% de vida máxima) de dano físico adicional ao acertar e conceder a você bônus de vida permanente igual para「 15% de quantidade 」「 21 (+ 0,525% da vida máxima) 」 (20 segundos de recarga por alvo).LimitaçõesLimitado a 1 Heartsteel.Receita +  +  +  300Custo 2800Venda 1960ID2366Menu Defesa"
+  },
+  {
+    "id": "Hexoptics C44",
+    "nomeEn": "Hexoptics C44",
+    "nomePt": "Hexópticos C44",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Hexóptica C44 ✎Estatísticas+55 de Dano de Ataque+25% de chance de acerto críticoPassivoÚnico – Ampliação: Causa 0% – 10% (com base na distância até o alvo) de aumento de dano básico. A distância é calculada da borda da sua posição atual até a borda da posição do alvo no momento em que ele sofre dano.Único – Mira Arcana: marcar um nocaute contra um campeão inimigo dentro de 3 segundos após danificá-lo concede a você 100 de alcance de ataque adicional por 8 segundos.LimitaçõesLimitado a 1 Hexóptico C44.Receita +  +  +  300Custo 2900Venda 2030ID2237Menu Físico"
+  },
+  {
+    "id": "Hextech Rocketbelt",
+    "nomeEn": "Hextech Rocketbelt",
+    "nomePt": "Cinto Foguete Hextec",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Hextech Rocketbelt ✎Estatísticas+70 Poder de Habilidade+20 aceleração de habilidade+300 de saúdeAtivoÚnico – Protocinto: avança e libera um cone de mísseis que causa 100 (+15% AP) de dano mágico (alcance de 1075) (tempo de recarga de 30 segundos; alcance de 325).Os mísseis subsequentes causam 10% de dano contra o mesmo campeão ou monstro.LimitaçõesLimitado a 1 Ativo item.Receita +  +  +  50Custo 2650Venda 1855ID2385Menu Suporte de defesa"
+  },
+  {
+    "id": "Hollow Radiance",
+    "nomeEn": "Hollow Radiance",
+    "nomePt": "Radiância Oca",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Hollow Radiance ✎Estatísticas+15 aceleração de habilidade+40 resistência mágica+400 saúdePassivoÚnico – Imolar: Durante o combate, causa 20 – 30 (com base no nível) (+ 1% de bônus de vida) de dano mágico a cada segundo a inimigos próximos, aumentado para 130% contra monstros e 200% contra tropas (alcance de 325).Único – Desolado: Matar um inimigo fará com que ele exploda, causando 30 (+ 2% de bônus de vida) dano mágico a inimigos próximos (alcance de 350).LimitaçõesLimitado a 1 item Imolar.Receita +  +  700Custo 2800Venda 1960ID2183Menu Físico"
+  },
+  {
+    "id": "Horizon Focus",
+    "nomeEn": "Horizon Focus",
+    "nomePt": "Foco Horizonte",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Horizon Focus ✎Estatísticas+80 Poder de Habilidade+25 aceleração de habilidadePassivoÚnico – Hypershot: Seu dano de habilidade contra campeões irá infligir-lhes Hypershot se for lançado a pelo menos 600 unidades de distância. O alvo é revelado e você causa 10% a mais de dano contra ele por 8 segundos. Único – Foco: infligir o Hypershot revelará campeões inimigos próximos em um raio de 1.200 unidades por 3 segundos (tempo de recarga de 12 segundos)."
+  },
+  {
+    "id": "Hullbreaker",
+    "nomeEn": "Hullbreaker",
+    "nomePt": "Quebra-casco",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Hullbreaker ✎Estatísticas+50 de Dano de Ataque+400 de vida+5% de velocidade de movimentoPassivoÚnico – Skipper: Ataques básicos contra um determinado alvo gerarão uma acúmulo de até 4 vezes, após a qual todos serão consumidos para causar dano físico adicional, reduzido para 40% em usuários de longo alcance. Campeões ou monstros épicos: 160% AD base (+ 5% da vida máxima). Torretas: 240% de AD base (+ 9% da vida máxima).Único – Grupo de Abordagem: Cerco aliado próximo e superminions ganham 20 – 130 (com base no nível) AR e 10 – 120 (com base no nível) MR, reduzido para「 25% dessa quantidade 」「 20 - 130 (com base no nível) AR e 10 - 120 (com base no nível) MR 」em usuários de longo alcance.LimitaçõesLimitado a 1 Hullbreaker.Receita +  +  700Custo 3100Venda 2170ID2375Menu Físico"
+  },
+  {
+    "id": "Iceborn Gauntlet",
+    "nomeEn": "Iceborn Gauntlet",
+    "nomePt": "Manopla Glacinata",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Iceborn Gauntlet ✎Estatísticas+30 aceleração de habilidade+50 armadura+250 vida+250 manaPassivoÚnico – Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa dano físico adicional ao contato igual a 100% AD base (+ 25% armadura bônus), e o mesmo dano aos inimigos próximos dentro do alcance de 180. Ele também cria um campo de gelo com raio de 180 (+ 55% de armadura bônus) sob eles por 2 segundos, o que retarda os inimigos em 30% (1,5 (pós-efeito) segundo tempo de recarga). O dano é reduzido em 50% contra estruturas. LimitaçõesLimitado a 1 item Spellblade."
+  },
+  {
+    "id": "Immortal Shieldbow",
+    "nomeEn": "Immortal Shieldbow",
+    "nomePt": "Arco Escudo Imortal",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Arco Escudo Imortal ✎Estatísticas+55 de Dano de Ataque+25% de chance de acerto críticoPassivoÚnico – Linha de vida: se você sofrer dano que reduziria sua vida abaixo de 35% do máximo, você primeiro ganha um escudo de (350 – 650 / 300 – 550) (com base no nível) com duração de 3 segundos (70 segundos de recarga).LimitaçõesLimitado a 1 item de Linha de Vida.Receita +  +  + 700Custo 3000Venda 2100ID2279Menu Físico"
+  },
+  {
+    "id": "Imperial Mandate",
+    "nomeEn": "Imperial Mandate",
+    "nomePt": "Mandato Imperial",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Mandato Imperial ✎Estatísticas+60 Poder de Habilidade+15 aceleração de habilidade+50% de regeneração de mana basePassivoÚnico – Controle: suas habilidades de controle de multidão ganham 20 de aceleração de habilidade.Único – Comando: Habilidades que imobilizam um campeão inimigo os marcam por 4 segundos. fazendo com que eles sofram 7% de dano aumentadoLimitaçõesLimitado a 1 Mandato Imperial.Receita +  +  900Custo 2600Venda 1820ID2163Suporte de menu"
+  },
+  {
+    "id": "Infinity Edge",
+    "nomeEn": "Infinity Edge",
+    "nomePt": "Borda do Infinito",
+    "precoTotal": 3400,
+    "statusPt": [],
+    "passivaPt": "Gume do Infinito ✎Estatísticas+75 de Dano de Ataque+25% de chance de acerto críticoPassivoÚnico – Infinito: +30% de Dano de Ataque crítico.LimitaçõesLimitado a 1 Gume do Infinito.Receita +  +  +  600Custo 3400Venda 2380ID2245Menu Físico"
+  },
+  {
+    "id": "Infinity Orb",
+    "nomeEn": "Infinity Orb",
+    "nomePt": "Orbe Infinito",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Orbe do Infinito ✎Estatísticas+110 de Poder de Habilidade+15 de penetração mágicaPassivoÚnico – Morte Inevitável: Habilidades e ataques fortalecidos causarão dano crítico de 20% a mais contra inimigos com menos de 40% de vida.LimitaçõesLimitado a 1 Orbe do Infinito.Receita +  +  600Custo 3100Venda 2170ID2158Menu Mágico"
+  },
+  {
+    "id": "Kaenic Rookern",
+    "nomeEn": "Kaenic Rookern",
+    "nomePt": "Kaenic Rookern",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Kaenic Rookern ✎Estatísticas+75 de resistência mágica+350 de vida+100% de regeneração de vida basePassivoÚnico – Magebane: Após 12 segundos sem receber dano mágico, você ganha um escudo de dano mágico igual a 70 – 180 (com base no nível) (+ 10% de vida máxima) que dura até ser destruído.LimitaçõesLimitado a 1 Kaenic Rookern.Receita +  +  800Custo 2800Venda 1960ID2373Menu Defesa"
+  },
+  {
+    "id": "Knight's Vow",
+    "nomeEn": "Knight's Vow",
+    "nomePt": "Voto do Cavaleiro",
+    "precoTotal": 2450,
+    "statusPt": [],
+    "passivaPt": "Voto do Cavaleiro ✎Estatísticas+10 aceleração de habilidade+40 armadura+200 vida+100% de regeneração de vida basePassivoÚnico – Juramento: Após a compra, você pode eleger um campeão aliado considerado Digno, formando uma ligação entre você e eles. Os campeões podem estar sob um juramento por vez.Único – Sacrifício: Enquanto o Digno estiver amarrado a você e você estiver com mais de 30% de vida, redirecione 12% do dano físico e mágico pré-mitigado que eles causam a você como o respectivo tipo de dano. Além disso, você cura 10% do dano pós-mitigação causado pelos Dignos contra campeões (alcance de 1200).LimitaçõesLimitado a 1 Voto de Cavaleiro.Receita +  +  550Custo 2450Venda 1715ID2379Menu Suporte de Defesa"
+  },
+  {
+    "id": "Kraken Slayer",
+    "nomeEn": "Kraken Slayer",
+    "nomePt": "Matador de Krakens",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Kraken Slayer ✎Estatísticas+45 de Dano de Ataque+35% de velocidade de ataque+4% de velocidade de movimentoPassivoÚnico – Derrubá-lo: Ataques básicos ao acertar concedem uma acúmulo por 3 segundos, acumulando até 3 vezes após serem consumidos para causar (150 – 210/120 – 168) (com base no nível) bônus de dano físico ao acertar, aumentado em 0% – 75% (com base na vida perdida do alvo), por até (255 – 357/204 – 285,6) (com base no nível) bônus de dano físico.LimitaçõesLimitado a 1 Kraken Slayer.Receita +  +  +  300Custo 2900Venda 2030ID2292Menu Físico"
+  },
+  {
+    "id": "Liandry's Torment",
+    "nomeEn": "Liandry's Torment",
+    "nomePt": "O Tormento de Liandry",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Tormento de Liandry ✎Estatísticas+60 Poder de Habilidade+300 de saúdePassivoÚnico – Tormento: Dano de habilidade e ataques fortalecidos infligem uma queimadura, causando dano mágico igual a 2% da vida máxima do alvo ao longo de 3 segundos.Único – Loucura: Causa 2% a mais de dano por cada segundo em combate contra campeões inimigos, limitado a 6% após 3 segundos.LimitaçõesLimitado a 1 Liandry's Tormento.Receita +  +  800Custo 3000Venda 2100ID2141Menu Mágico"
+  },
+  {
+    "id": "Lich Bane",
+    "nomeEn": "Lich Bane",
+    "nomePt": "Lich Banimento",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Lich Bane ✎Estatísticas+100 Poder de Habilidade+10 aceleração de habilidade+6% de velocidade de movimentoPassivoÚnico – Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa dano mágico adicional ao contato igual a 75% AD base (+ 50% AP) (1,5 (pós-efeito) segundo tempo de recarga).O dano é reduzido para 50% contra estruturas.LimitaçõesLimitado a 1 Spellblade item.Receita +  +  +  550Custo 2800Venda 1960ID2143Menu Mágico"
+  },
+  {
+    "id": "Locket of the Iron Solari",
+    "nomeEn": "Locket of the Iron Solari",
+    "nomePt": "Medalhão dos Solari de Ferro",
+    "precoTotal": 2500,
+    "statusPt": [],
+    "passivaPt": "Medalhão dos Solari de Ferro ✎Estatísticas+10 aceleração de habilidade+30 armadura+30 resistência mágica+300 saúdeAtivoÚnico – Medalhão: protege a si mesmo e aos campeões aliados próximos por 250 – 370 (com base no nível do alvo) com duração de 2,5 segundos (alcance de 1000) (tempo de recarga de 60 segundos).Este efeito é reduzido para 50% de força se o alvo tiver sido afetado por outro Medalhão dentro de 20 segundos.LimitaçõesLimitado a 1 item ativo.Receita +  +  +  500Custo 2500Venda 1750ID2380Suporte de defesa de menu"
+  },
+  {
+    "id": "Lord Dominik's Regards",
+    "nomeEn": "Lord Dominik's Regards",
+    "nomePt": "Atenciosamente, Lorde Dominik",
+    "precoTotal": 3300,
+    "statusPt": [],
+    "passivaPt": "Atenciosamente, Lord Dominik ✎Estatísticas+35 de Dano de Ataque+35% de penetração de armadura+25% de chance de acerto críticoPassivoÚnico – Matador de Gigantes: Causa 0% – 12% (com base no bônus de vida do alvo) de aumento de dano contra campeões inimigos.LimitaçõesLimitado a 1 item anti-armadura.Receita +  +  800Custo 3300Vender 2310ID2278Menu Físico"
+  },
+  {
+    "id": "Luden's Echo",
+    "nomeEn": "Luden's Echo",
+    "nomePt": "Eco de Luden",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Eco de Luden ✎Estatísticas+100 Poder de Habilidade+10 aceleração de habilidade+500 manaPassivoÚnico – Eco: sua próxima habilidade de dano ou ataques fortalecidos causam 80 (+ 9% AP) de dano mágico ao alvo primário e até 4 inimigos ao redor (9 segundos de recarga). Para cada alvo secundário menor que o máximo atingido, cause outros 22,2 (+ 1,4% AP) de dano mágico ao alvo primário. Echo.Recipe de Luden +  +  500Custo 2800Venda 1960ID2148Menu Mágico"
+  },
+  {
+    "id": "Malignance",
+    "nomeEn": "Malignance",
+    "nomePt": "Malignidade",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Malignidade ✎Estatísticas+90 Poder de Habilidade+15 aceleração de habilidade+500 manaPassivoÚnico – Desprezo: +20 aceleração final.Único – Ódiofog: Seu dano de habilidade final contra campeões queimará o chão abaixo deles por 3 segundos, infligindo uma queimadura aos inimigos que causam「 180 (+ 15% AP) de dano mágico total ao longo da duração 」「 15 (+ 1,25% AP) de magia dano a cada 0,25 segundos 」 e reduz sua resistência mágica em 10 (3 (por alvo, começa na criação da zona) segundo tempo de recarga).LimitaçõesLimitado a 1 Malignidade.Receita +  +  700Custo 2700Venda 1890ID2180Menu Mágico"
+  },
+  {
+    "id": "Manamune",
+    "nomeEn": "Manamune",
+    "nomePt": "Manamune",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Manamune ✎Estatísticas+40 de Dano de Ataque+15 de aceleração de habilidade+500 de manaPassivoÚnico – Awe: Concede Dano de Ataque adicional igual a 1,5% de mana máximo. Reembolsa 15% da mana gasta. Único – Carga de Mana: Gera uma carga a cada 3,3 segundos, acumulando até 3 cargas. Cada ataque básico ao acertar ou gasto de mana consome uma carga e concede +20 de mana, acumulando até 700 de mana. Transforma-se em Muramana com +700 de mana. LimitaçõesLimitado a 1 item Lágrima da Deusa."
+  },
+  {
+    "id": "Mantle of the Twelfth Hour",
+    "nomeEn": "Mantle of the Twelfth Hour",
+    "nomePt": "Manto da Décima Segunda Hora",
+    "precoTotal": 2550,
+    "statusPt": [],
+    "passivaPt": "Manto da Décima Segunda Hora ✎Estatísticas+20 aceleração de habilidade+600 de saúdePassivoÚnico – Linha de vida: Ao receber dano que o reduziria abaixo de 30% da vida máxima, você ganha vida base igual a 200 – 300 (com base no nível) de vida bônus ao longo de 5 segundos, bem como 20% de tenacidade e 10% de velocidade de movimento bônus (70 segundos de recarga). 400 (com base no nível) (+120% de armadura bônus) (+120% de resistência mágica bônus) (+15% de vida máxima).LimitaçõesLimitado a 1 item Lifeline.Receita +  +  550Custo 2550Venda 1785ID2363Menu Defesa"
+  },
+  {
+    "id": "Maw of Malmortius",
+    "nomeEn": "Maw of Malmortius",
+    "nomePt": "Gorja de Malmortius",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Gorja de Malmortius ✎Estatísticas+55 de Dano de Ataque+10 de aceleração de habilidade+45 de resistência mágicaPassivoÚnico – Linha de vida: Se você sofrer dano mágico que reduziria sua vida para menos de 35%, você primeiro ganha um escudo que absorve 220 – 530 (com base no nível) de dano mágico por 3 segundos. Você também ganha  10% de omnivamp até o final do combate (70 segundos de recarga).LimitaçõesLimitado a 1 item Lifeline.Receita +  +  600Custo 3000Venda 2100ID2246Menu Físico"
+  },
+  {
+    "id": "Mercurial Scimitar",
+    "nomeEn": "Mercurial Scimitar",
+    "nomePt": "Cimitarra Mercurial",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Cimitarra Mercurial ✎Estatísticas+45 de Dano de Ataque+12% de roubo de vida+30 de resistência mágicaAtivoÚnico – Mercúrio: Limpa todos os efeitos de controle de grupo (exceto Aerotransportado) e ganha imunidade Cc por 0,25 segundos (60 segundos de recarga).PassivoÚnico – Perseverança: Após o término do Mercúrio, ganhe 30% de Tenacidade e 30% de resistência lenta por 1,5 segundos.LimitaçõesLimitado a 1 item ativo.Receita +  +  +  300Custo 3100Venda 2170ID2297Defesa de menu"
+  },
+  {
+    "id": "Mikael's Blessing",
+    "nomeEn": "Mikael's Blessing",
+    "nomePt": "Bênção de Mikael",
+    "precoTotal": 2500,
+    "statusPt": [],
+    "passivaPt": "Bênção de Mikael ✎Estatísticas+15 aceleração de habilidade+9% de poder de cura e escudo+300 de vida+50% de regeneração de mana baseAtivoÚnico – Purificar: Remova todos os debuffs de controle de multidão (exceto Aerotransportado e Supressão) do campeão aliado alvo e cure o alvo em 150 – 250 (com base no nível do alvo) (75 segundos de recarga).LimitaçõesLimitado a 1 Ativo item.Receita +  +  800Custo 2500Venda 1750ID2381Menu Suporte de Defesa"
+  },
+  {
+    "id": "Morellonomicon",
+    "nomeEn": "Morellonomicon",
+    "nomePt": "Morellonomicon",
+    "precoTotal": 2550,
+    "statusPt": [],
+    "passivaPt": "Morellonomicon ✎Estatísticas+75 Poder de Habilidade+15 aceleração de habilidade+300 de saúdePassivoÚnico – Aflição: Causar dano mágico a campeões inimigos inflige 50% de Feridas Dolorosas por 3 segundos.LimitaçõesLimitado a 1 Morellonomicon.Receita +  +  +  150Custo 2550Venda 1785ID2149Menu Suporte Mágico"
+  },
+  {
+    "id": "Mortal Reminder",
+    "nomeEn": "Mortal Reminder",
+    "nomePt": "Lembrete Mortal",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Lembrete Mortal ✎Estatísticas+35 de Dano de Ataque+30% de penetração de armadura+25% de chance de acerto críticoPassivoÚnico – Sepse: Causar dano físico a campeões inimigos inflige 50% de Feridas Dolorosas por 3 segundos.LimitaçõesLimitado a 1 item anti-armadura.Receita +  +  +  500Custo 3000Venda 2100ID2249Menu Físico"
+  },
+  {
+    "id": "Muramana",
+    "nomeEn": "Muramana",
+    "nomePt": "Muramana",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Muramana ✎Estatísticas+40 Dano de Ataque+15 aceleração de habilidade+1200 manaPassivoÚnico – Awe: Concede Dano de Ataque bônus igual a 2% do mana máximo. Reembolsa 15% da mana gasta.Único – Choque: Seus ataques básicos contra campeões causam dano físico adicional igual a 1,5% da mana máxima e consomem a mesma mana. Seu dano de habilidade contra campeões causa dano físico adicional igual a 3,5% do mana máximo e consome o mesmo mana. Este efeito ocorre uma vez por instância.LimitaçõesLimitado a 1 item Lágrima da Deusa.Receita +  0Custo 2700Venda 1890ID2263Menu Físico"
+  },
+  {
+    "id": "Nashor's Tooth",
+    "nomeEn": "Nashor's Tooth",
+    "nomePt": "Dente de Nashor",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Dente de Nashor ✎Estatísticas+80 Poder de Habilidade+15 aceleração de habilidade+50% de velocidade de ataquePassivoÚnico – Roer: Ataques básicos contra campeões causam 15 (+ 20% AP) de dano mágico adicional.LimitaçõesLimitado a 1 Dente de Nashor.Receita +  +  +  300Custo 2900Venda 2030ID2151Menu Mágico"
+  },
+  {
+    "id": "Navori Quickblades",
+    "nomeEn": "Navori Quickblades",
+    "nomePt": "Lâminas Rápidas Navori",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Navori Quickblades ✎Estatísticas + 40% de velocidade de ataque + 25% de chance de acerto crítico + 4% de velocidade de movimentoPassivoÚnico – Golpes hábeis: Ataques básicos no ataque reduzem os tempos de recarga restantes de suas habilidades básicas em 15%.LimitaçõesLimitado a 1 Navori Quickblades.Receita +  +  +  450Custo 2650Vender 1855ID2271Menu Físico"
+  },
+  {
+    "id": "Oceanid's Trident",
+    "nomeEn": "Oceanid's Trident",
+    "nomePt": "Tridente da Oceanida",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Tridente de Oceanid ✎Estatísticas+80 Poder de Habilidade+10 aceleração de habilidade+200 de saúdePassivoÚnico – Arma letal: Causar dano de habilidade a um campeão inimigo o aflige por 3 segundos, reduzindo a força de seus escudos ativos, bem como quaisquer outros que eles ganhem. Habilidades de alvo único infligem 40% (+ 5% por 100 AP) de redução, limitado a 60%. Habilidades de área de efeito infligem 25% (+ 5% por 100 AP) de redução, limitado a 45%.LimitaçõesLimitado a 1 Tridente da Oceanid.Receita +  +  +  400Custo 2600Venda 1820ID2170Menu Suporte Mágico"
+  },
+  {
+    "id": "Overlord's Bloodmail",
+    "nomeEn": "Overlord's Bloodmail",
+    "nomePt": "Correio de Sangue do Overlord",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Correio de Sangue do Overlord ✎Estatísticas+30 de Dano de Ataque+450 de saúdePassivoÚnico – Tirania: ganha Dano de Ataque adicional igual a 2,5% de bônus de vida.Único – Retribuição: ganha Dano de Ataque adicional igual a 0% – 9% (com base na vida perdida) do seu AD total de outras fontes.LimitaçõesLimitado a 1 Correio de Sangue do Overlord.Receita +  +  800Custo 3200Venda 2240ID2378Menu Defesa Física"
+  },
+  {
+    "id": "Phantom Dancer",
+    "nomeEn": "Phantom Dancer",
+    "nomePt": "Dançarina Fantasma",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Dançarina Fantasma ✎Estatísticas+40% de velocidade de ataque+25% de chance de acerto crítico+7% de velocidade de movimentoPassivoÚnico – Valsa Espectral: Seu próximo ataque básico contra um campeão concederá acúmulo de Valsa Espectral por 6 segundos, até 5 acúmulos. Para cada acúmulo, ganhe 6% de velocidade de ataque bônus e 1% de velocidade de movimento bônus, para um total de 30% de velocidade de ataque bônus e 5% de velocidade de movimento bônus. LimitaçõesLimitado a 1 Dançarino Fantasma."
+  },
+  {
+    "id": "Rabadon's Deathcap",
+    "nomeEn": "Rabadon's Deathcap",
+    "nomePt": "Capuz da Morte de Rabadon",
+    "precoTotal": 3400,
+    "statusPt": [],
+    "passivaPt": "Capuz da Morte de Rabadon ✎Estatísticas + 130 poder de habilidadePassivoÚnico – Exagero: Aumenta o Poder de Habilidade em 30%.LimitaçõesLimitado a 1 Capuz da Morte de Rabadon.Receita +  +  600Custo 3400Venda 2380ID2145Menu Mágico"
+  },
+  {
+    "id": "Radiant Virtue",
+    "nomeEn": "Radiant Virtue",
+    "nomePt": "Virtude Radiante",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Virtude Radiante ✎Estatísticas+10 aceleração de habilidade+30 armadura+30 resistência mágica+300 saúdePassivoÚnico – Luz Guia: Ao lançar seu ultimate, você entra Transcendido por 6 segundos, aumentando sua vida máxima em 10%. Você também emite uma aura que cura campeões aliados próximos igual a「 17,5% do seu máximo de pontos de vida durante a duração. 」「 2,5% da sua vida máxima a cada segundo. 」 Campeões de longo alcance recebem cura reduzida em 50% (recarga de 60 segundos; alcance de 1200).LimitaçõesLimitado a 1 Virtude Radiante.Receita +  +  +  650Custo 2650Venda 1855ID2377Menu Defesa"
+  },
+  {
+    "id": "Randuin's Omen",
+    "nomeEn": "Randuin's Omen",
+    "nomePt": "Presságio de Randuin",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Presságio de Randuin ✎Estatísticas+75 de armadura+400 de saúdePassivoÚnico – Resiliência: Reduz em 30% o dano recebido de ataques críticos.Único – Contracorrente: Ser atingido criticamente por dano físico gerará um acúmulo por 5 segundos, sendo atualizado nos acertos subsequentes e acumulando até 4 vezes.Cada acúmulo concede 5% de velocidade de movimento adicional e 5% de resistência lenta, até um máximo de 20% de velocidade de movimento adicional e 20% Resistência lentaLimitaçõesLimitado a 1 Presságio de Randuin.Receita +  +  750Custo 2800Venda 1960ID2345Menu Defesa"
+  },
+  {
+    "id": "Rapid Firecannon",
+    "nomeEn": "Rapid Firecannon",
+    "nomePt": "Canhão de Fogo Rápido",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Canhão de Fogo Rápido ✎Estatísticas+40% de velocidade de ataque+25% de chance de acerto crítico+4% de velocidade de movimentoPassivoÚnico – Atirador de Elite: Seu movimento e ataques básicos gerarão acúmulos de Energia, acumulando até 100. Com acúmulos máximos, seu próximo ataque básico consumirá todos eles para causar 80 de dano mágico bônus e ativar todos os efeitos Energizados. Ataques energizados ganham 150 de alcance de ataque adicional.LimitaçõesLimitado a 1 canhão de fogo rápido.Receita +  +  450Custo 2650Venda 1855ID2250Menu Físico"
+  },
+  {
+    "id": "Redemption",
+    "nomeEn": "Redemption",
+    "nomePt": "Redenção",
+    "precoTotal": 2450,
+    "statusPt": [],
+    "passivaPt": "Redenção ✎Estatísticas+40 Poder de Habilidade+20 aceleração de habilidade+8% de poder de cura e escudo+50% de regeneração de mana baseAtivoÚnico – Intervenção: invoca um feixe de luz para atingir o local alvo após 2,5 segundos, concedendo visão da área durante o período. Os aliados dentro da área são curados em 150 – 350 (com base no nível do aliado), enquanto os campeões inimigos dentro da área recebem 10% da vida máxima do alvo como dano verdadeiro. Pode ser lançado enquanto estiver morto. (Recarga de 60 segundos; alcance de 3.000).LimitaçõesLimitado a 1 item ativo.Receita +  +  850Custo 2450Venda 1715ID2611Suporte de defesa de menu"
+  },
+  {
+    "id": "Riftmaker",
+    "nomeEn": "Riftmaker",
+    "nomePt": "Criador de fendas",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Riftmaker ✎Estatísticas+80 Poder de Habilidade+15 aceleração de habilidade+350 saúdePassivoÚnico – Corrupção do Vazio: Para cada segundo em combate com campeões, causa 2% de aumento de dano, acumulando até 4 vezes para um total de 8% de aumento de dano. Com acúmulos máximos, ganhe (10% / 6%) omnivamp.Único – Infusão do Vazio: Ganhe Poder de Habilidade igual a 2% de bônus de vida.LimitaçõesLimitado a 1 Riftmaker.Receita +  +  900Custo 3100Venda 2170ID2168Menu Mágico"
+  },
+  {
+    "id": "Rod of Ages",
+    "nomeEn": "Rod of Ages",
+    "nomePt": "Bastão das Eras",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Bastão das Eras ✎Estatísticas+50 Poder de Habilidade+350 de vida+400 de manaPassivoÚnico – Eternidade: restaura mana igual a 20% do dano recebido dos campeões e cura uma quantidade igual a 20% do mana gasto, até 25 por lançamento; habilidades de alternância só podem curar até 25 por segundo.Único – Veterano: Este item ganha 20 de bônus de vida, 40 de bônus de mana e 4 de Poder de Habilidade a cada 15 segundos, acumulando até 10 vezes para um máximo de 150 de bônus de vida, 300 de bônus de mana e 40 de Poder de Habilidade.LimitaçõesLimitado a 1 item de Eternidade.Receita +  +  700Custo. 2600Venda 1820ID2147Menu Mágico"
+  },
+  {
+    "id": "Runaan's Hurricane",
+    "nomeEn": "Runaan's Hurricane",
+    "nomePt": "Furacão de Runaan",
+    "precoTotal": 2650,
+    "statusPt": [],
+    "passivaPt": "Furacão de Runaan ✎Estatísticas+35% de velocidade de ataque+25% de chance de acerto crítico+4% de velocidade de movimentoPassivoÚnico – Fúria do Vento: Ataques básicos no ataque disparam raios adicionais em até 2 inimigos à sua frente (180°), cada um causando 55% de dano físico de AD. Os parafusos aplicam efeitos ao contato com 100% de eficácia e são afetados por modificadores de ataque crítico. LimitaçõesLimitado a 1 Furacão de Runaan. Só pode ser comprado por campeões de longo alcance.Receita +  +  450Custo 2650Venda 1855ID2251Menu Físico Mágico"
+  },
+  {
+    "id": "Rylai's Crystal Scepter",
+    "nomeEn": "Rylai's Crystal Scepter",
+    "nomePt": "Cetro de Cristal de Rylai",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Cetro de Cristal de Rylai ✎Estatísticas+65 Poder de Habilidade+350 de saúdePassivoÚnico – Gelado: suas habilidades ativas prejudiciais e ataques fortalecidos retardam os inimigos atingidos em 30% por 0,75 segundos.LimitaçõesLimitado a 1 Cetro de Cristal de Rylai.Receita +  +  +  400Custo 2700Vender 1890ID2146Menu Mágico"
+  },
+  {
+    "id": "Seraph's Embrace",
+    "nomeEn": "Seraph's Embrace",
+    "nomePt": "Abraço de Serafim",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Abraço do Serafim ✎Estatísticas+60 Poder de Habilidade+25 aceleração de habilidade+1200 manaPassivoÚnico – Awe: Concede Poder de Habilidade igual a 2% do mana máximo. Reembolsa 25% da mana gasta.Único – Linha de vida: se você receber dano que o reduza a menos de 35% da vida máxima, primeiro você ganha um escudo igual a (16% da mana atual) com duração de 2 segundos, que consome 15% da mana atual (tempo de recarga de 70 segundos).LimitaçõesLimitado a 1 item Lágrima da Deusa.Limitado a 1 item de Linha de vida.Receita +  0Custo 3000Venda 2100ID2154Menu Mágico"
+  },
+  {
+    "id": "Serpent's Fang",
+    "nomeEn": "Serpent's Fang",
+    "nomePt": "Presa da Serpente",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Presa da Serpente ✎Estatísticas+50 de Dano de Ataque+10 de aceleração de habilidade+15 de penetração de armaduraPassivoÚnico – Shield Reaver: Causar dano a um campeão inimigo o aflige por 3 segundos, reduzindo a força de seu escudo ativo, bem como qualquer outro que ele ganhe. Campeões corpo a corpo infligem 40% (+ 10% por 100 AD bônus) de redução, limitado a 60%.  Campeões de longo alcance infligem 25% (+ 10% por 100 AD bônus) de redução, limitado a 45%.LimitaçõesLimitado a 1 Presa de Serpente.Receita +  +  600Custo 2800Venda 1960ID2274Menu Físico"
+  },
+  {
+    "id": "Serylda's Grudge",
+    "nomeEn": "Serylda's Grudge",
+    "nomePt": "O rancor de Serylda",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Rancor de Serylda ✎Estatísticas+40 de Dano de Ataque+15 de aceleração de habilidade+35% de penetração de armaduraPassivoÚnico – Gelado: Seu dano de habilidade e ataques fortalecidos retardam unidades afetadas abaixo de 60% de sua vida máxima em 30% por 1 segundo.LimitaçõesLimitado a 1 item anti-armadura.Receita +  +  700Custo 3100Venda 2170ID2269Menu Físico"
+  },
+  {
+    "id": "Shurelya's Battlesong",
+    "nomeEn": "Shurelya's Battlesong",
+    "nomePt": "Canção de Batalha de Shurelya",
+    "precoTotal": 2500,
+    "statusPt": [],
+    "passivaPt": "Canção de Batalha de Shurelya ✎Estatísticas+55 de Poder de Habilidade+20 de aceleração de habilidade+50% de regeneração de mana base+4% de velocidade de movimentoAtivoÚnico – Discurso inspirador: concede a você e aos aliados próximos dentro de 800 unidades 30% de velocidade de movimento bônus por 4 segundos (60 segundos de recarga).LimitaçõesLimitado a 1 item ativo.Receita +  +  650Custo 2500Venda 1750ID2381Suporte de defesa de menu"
+  },
+  {
+    "id": "Spear of Shojin",
+    "nomeEn": "Spear of Shojin",
+    "nomePt": "Lança de Shojin",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Lança de Shojin ✎Estatísticas+40 de Dano de Ataque+450 de saúdePassivoÚnico – Dragonforce: +20 de aceleração de habilidade básica.Único – Vontade Focada: Causar dano contra campeões ou monstros inimigos aumentará sua habilidade e dano passivo em 3% por 6 segundos, acumulando até 12%.LimitaçõesLimitado a 1 Lança de Shojin.Receita +  +  700Custo 3100Venda 2170ID2281Menu Físico"
+  },
+  {
+    "id": "Staff of Flowing Waters",
+    "nomeEn": "Staff of Flowing Waters",
+    "nomePt": "Cajado das Águas Correntes",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Cajado das Águas Correntes ✎Estatísticas+50 de Poder de Habilidade+10 de aceleração de habilidade+8% de poder de cura e escudo+50% de regeneração de mana basePassivoÚnico – Corredeiras:  Curar ou proteger outro campeão aliado concede a ambos 15 de aceleração de habilidade e 40 de Poder de Habilidade por 6 segundos.LimitaçõesLimitado a 1 Cajado de Águas Correntes.Receita +  +  800Custo 2.400Venda 1680ID2160Suporte de menu"
+  },
+  {
+    "id": "Statikk Shiv",
+    "nomeEn": "Statikk Shiv",
+    "nomePt": "Statikk Shiv",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Statikk Shiv ✎Estatísticas+40 de Dano de Ataque+40 de Poder de Habilidade+30% de velocidade de ataque+4% de velocidade de movimentoPassivoÚnico – Eletrochoque: ataques básicos concedem 7 acúmulos energizadas extras.Único – Eletrofaísca: Seu movimento e ataques básicos gerarão acúmulos de energia, acumulando até 100. Com acúmulos máximas, seu próximo ataque básico consumirá todas elas para disparar uma cadeia de raios até 4/5/6/7 (com base no nível) alvos, causando 60 de dano mágico adicional (aumentado para 90 de dano mágico adicional contra tropas e monstros) e aplicando efeitos de contato a alvos de salto secundários. LimitaçõesLimitado a 1 Faca de Statikk."
+  },
+  {
+    "id": "Sterak's Gage",
+    "nomeEn": "Sterak's Gage",
+    "nomePt": "Gage de Sterak",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Sterak's Gage ✎Estatísticas + 400 vida + 20% tenacidadePassivoÚnico - Mão Pesada: Ganhe Dano de Ataque adicional igual a 50% AD base.Único - Linha de vida: Se você receber dano que o reduziria abaixo de 35% da vida máxima, você primeiro ganha um escudo igual a 75% de bônus de vida, decaindo ao longo de 5 segundos (70 segundos de tempo de recarga).Único - Fúria de Sterak: Acionar a Linha de Vida aumentará o tamanho e capacita você por 8 segundos.LimitaçõesLimitado a 1 item Lifeline.Receita +  +  500Custo 3200Venda 2240ID2350Defesa de menu"
+  },
+  {
+    "id": "Stormrazor",
+    "nomeEn": "Stormrazor",
+    "nomePt": "Navalha de Tempestade",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Stormrazor ✎Estatísticas+50 de Dano de Ataque+20% de velocidade de ataque+25% de chance de acerto críticoPassivoÚnico – Bolt: Seu movimento e ataques básicos gerarão acúmulos de energia, acumulando até 100.Com acúmulos máximos de energia, seu próximo ataque básico consumirá todos eles para causar 100 de dano mágico adicional e conceder a você 35% de velocidade de movimento bônus por 1,5 segundos.LimitaçõesLimitado a 1 Stormrazor.Recipe +  +  +  200Custo 3000Venda 2100ID2288Menu Físico"
+  },
+  {
+    "id": "Stormsurge",
+    "nomeEn": "Stormsurge",
+    "nomePt": "Tempestade",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Stormsurge ✎Estatísticas +90 Poder de Habilidade +15 de penetração mágica +5% de velocidade de movimentoPassivoÚnico - Stormraider: Causar dano a um campeão inimigo igual a 25% de sua vida máxima em 2,5 segundos irá infligir-lhe Squall e conceder-lhe 25% de velocidade de movimento bônus por 2,5 segundos (25 (inicia na aplicação) segundo tempo de recarga).Único - Squall: Após 2 segundos de ter aplicado Squall, atinja o alvo com um raio, causando 125 (+ 10% AP) de dano mágico a eles. Se o alvo morrer antes de ser atingido, ele emite um campo elétrico instantaneamente que choca os campeões inimigos próximos, causando o mesmo dano e concedendo a você 25.LimitaçõesLimitado a 1 Stormsurge.Receita +  +  750Custo 2800Venda 1960ID2701Menu Mágico"
+  },
+  {
+    "id": "Stridebreaker",
+    "nomeEn": "Stridebreaker",
+    "nomePt": "Quebra-passos",
+    "precoTotal": 3100,
+    "statusPt": [],
+    "passivaPt": "Stridebreaker ✎Estatísticas+40 de Dano de Ataque+25% de velocidade de ataque+400 de saúdeAtivoÚnico – Quebrando Onda de Choque: Corra na direção do alvo (alcance de 200), causando 100% de dano físico de AD e reduzindo a velocidade de inimigos próximos em 40% por 3 segundos (25 segundos de recarga; alcance de 400).PassivoÚnico – Passo: Ganhe 20 de velocidade de movimento bônus por 2 segundos ao causar dano físico.LimitaçõesLimitadas para 1 item ativo.Receita +  +  +  500Custo 3100Venda 2170ID2293Menu Físico"
+  },
+  {
+    "id": "Sundered Sky",
+    "nomeEn": "Sundered Sky",
+    "nomePt": "Céu dividido",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Céu Sundered ✎Estatísticas+40 de Dano de Ataque+15 de aceleração de habilidade+350 de saúdePassivoÚnico – Golpe do Escudo de Luz: Seu próximo ataque básico contra um campeão causará um golpe crítico, causando 160% de dano e curando você igual a 125% de AD base (+ 6% de vida perdida) (6 (por alvo) segundos de recarga).LimitaçõesLimitado a 1 Sundered Sky.Receita +  +  500Custo 2900Venda 2030ID2287Menu Físico"
+  },
+  {
+    "id": "Sunfire Aegis",
+    "nomeEn": "Sunfire Aegis",
+    "nomePt": "Égide do Fogo Solar",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Égide de Fogo Solar ✎Estatísticas+15 aceleração de habilidade+40 armadura+350 saúdePassivoÚnico – Imolar: durante o combate, causa (+1,5% de bônus de vida) dano mágico por segundo a inimigos próximos, aumentado para 130% contra monstros e 175% – 250% (com base no nível) contra tropas (alcance de 325).LimitaçõesLimitado a 1 item Imolar.Receita +  + 800Custo 2900Venda 2030ID2341Menu Defesa"
+  },
+  {
+    "id": "Terminus",
+    "nomeEn": "Terminus",
+    "nomePt": "Término",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Terminus ✎Estatísticas+35 de Dano de Ataque+35% de velocidade de ataquePassivoÚnico – Sombra: O ataque básico causa 30 de dano mágico adicional ao acertar. Único – Justaposição: Ataques básicos ao acertar contra campeões alternam entre golpes de Luz e Escuridão, cada um concedendo um bônus por 5 segundos que acumula até 3 vezes. de 15 a 24 (com base no nível) de resistência bônus e 30% de penetração no máximo de acúmulos de cada.LimitaçõesLimitado a 1 item antiarmadura.Limitado a 1 item de resistência antimágica.Receita +  +  900Custo 3000Venda 2100ID2285Menu Físico"
+  },
+  {
+    "id": "The Collector",
+    "nomeEn": "The Collector",
+    "nomePt": "O Colecionador",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "O Colecionador ✎Estatísticas+50 de Dano de Ataque+10 de penetração de armadura+25% de chance de acerto críticoPassivoÚnico – Morte e Impostos: Quando você causa dano que reduziria um campeão abaixo de 5% de sua vida máxima, você os executa. As mortes de campeões concedem 25 adicionais e aumentam permanentemente o limite de execução em 0,1%. LimitaçõesLimitadas a 1 O Colecionador.Receita +  +  700Custo 3000Venda 2100ID2280Menu Físico"
+  },
+  {
+    "id": "Thornmail",
+    "nomeEn": "Thornmail",
+    "nomePt": "Cota de Espinheiro",
+    "precoTotal": 2850,
+    "statusPt": [],
+    "passivaPt": "Thornmail ✎Estatísticas+75 armadura+200 saúdePassivoÚnico – Espinhos: Quando atingido por um ataque básico ao acertar, causa 20 (+ 6% de bônus de armadura) (+ 1% de bônus de vida) de dano mágico ao atacante. Único – Entwine: Quando atingido por um ataque básico de um campeão inimigo, ou causando qualquer dano a ele, você inflige 50% de Feridas Dolorosas por 3 segundos.LimitaçõesLimitado a 1 Espinhos item.Receita +  +  950Custo 2850Venda 1995ID2348Menu Defesa"
+  },
+  {
+    "id": "Titanic Hydra",
+    "nomeEn": "Titanic Hydra",
+    "nomePt": "Hidra Titânica",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Hidra Titânica ✎Estatísticas+40 Dano de Ataque+450 saúdePassivoÚnico – Cutilar: Seu próximo ataque básico ao acertar causará dano físico adicional igual a 25 (+ 3% de bônus de vida) e 80 (+ 10% de bônus de vida) de dano físico a outros inimigos em um cone de alcance de 550 na direção do alvo principal.  Usuários de longo alcance causam 75% de dano (1,75 segundo de recarga).LimitaçõesLimitado a 1 Hidra Titânica.Receita +  +  +  500Custo 3000Venda 2100ID2367Menu Defesa Física"
+  },
+  {
+    "id": "Trinity Force",
+    "nomeEn": "Trinity Force",
+    "nomePt": "Força da Trindade",
+    "precoTotal": 3333,
+    "statusPt": [],
+    "passivaPt": "Trinity Force ✎Estatísticas+36 de Dano de Ataque+15 de aceleração de habilidade+35% de velocidade de ataque+333 de saúdePassivoÚnico – Spellblade: Depois de usar uma habilidade, seu próximo ataque básico dentro de 10 segundos causa dano físico bônus ao acertar igual a 200% AD base (1,5 (pós-efeito) segundo tempo de recarga).O dano é reduzido para 50% contra estruturas.Único – Valor: Ataques básicos ao acertar concedem (20/10) velocidade de movimento bônus por 2 segundos.LimitaçõesLimitado a 1 item Spellblade.Receita +  +  +  333Custo 3333Venda 2333.1ID2244Menu Físico"
+  },
+  {
+    "id": "Unending Despair",
+    "nomeEn": "Unending Despair",
+    "nomePt": "Desespero sem fim",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Desespero Interminável ✎Estatísticas+45 armadura+45 resistência mágica+200 saúdePassivoÚnico – Angústia: A cada 4 segundos no combate de campeões, você enfraquece campeões inimigos próximos, causando dano mágico igual a 3% de seu bônus de vida e curando 250% do dano pós-mitigação causado.LimitaçõesLimitado a 1 Desespero Interminável.Receita +  +  +  700Custo 3000Venda 2100ID2803Menu Defesa"
+  },
+  {
+    "id": "Void Staff",
+    "nomeEn": "Void Staff",
+    "nomePt": "Cajado do Vazio",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Cajado do Vazio ✎Estatísticas+95 de Poder de Habilidade+40% de penetração mágicaLimitaçõesLimitado a 1 item de resistência antimágica.Receita +  +  600Custo 3000Venda 2100ID2144Menu Mágico"
+  },
+  {
+    "id": "Warmog's Armor",
+    "nomeEn": "Warmog's Armor",
+    "nomePt": "Armadura de Warmog",
+    "precoTotal": 2850,
+    "statusPt": [],
+    "passivaPt": "Armadura de Warmog ✎Estatísticas+20 aceleração de habilidade+700 de vida+100% de regeneração de vida basePassivoÚnico: Concede o Coração de Warmog se você tiver pelo menos 1250 pontos de vida bônus.Único – Coração de Warmog: após 5 segundos sem receber dano, você  regenera 3,5% do máximo de vida a cada segundo.Único – Abençoado: efeitos de cura, proteção, regeneração de vida e drenagem recebidos são aumentados em 30%.LimitaçõesLimitado a 1 Armadura de Warmog.Receita +  +  850Custo 2850Venda 1995ID2344Menu Defesa"
+  },
+  {
+    "id": "Whispering Circlet",
+    "nomeEn": "Whispering Circlet",
+    "nomePt": "Círculo Sussurrante",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Círculo Sussurrante ✎Estatísticas+6% de poder de cura e escudo+200 de vida+500 de mana+50% de regeneração de mana basePassivoÚnico – Harmonia: Concede poder de cura e escudo igual a 0,25% de mana máximo.  Reembolsa 25% da mana gasta. Único – Carga de Mana: Gera uma carga a cada 3,3 segundos, até 3 cargas. Cada gasto de mana consome uma carga e concede +14 de mana, acumulando até 700 de mana. Transforma-se em Diadem of Songs com 700 de mana bônus. LimitaçõesLimitado a 1 item Tear of the Goddess."
+  },
+  {
+    "id": "Winter's Approach",
+    "nomeEn": "Winter's Approach",
+    "nomePt": "Abordagem do inverno",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Aproximação do Inverno ✎Estatísticas+15 aceleração de habilidade+500 de vida+500 de manaPassivoÚnico – Awe: Concede bônus de vida igual a 15% do mana máximo. Reembolsa 15% da mana gasta. Único – Carga de Mana: Gera uma carga a cada 3,3 segundos, acumulando até 3 cargas. Cada ataque básico ao acertar, gasto de mana ou dano de campeões, monstros épicos ou torres consome uma carga e concede +30 de mana máximo, acumulando até 700 de mana.Transforma-se em Fimbulwinter com +700 de mana.LimitaçõesLimitado a 1 item Lágrima da Deusa.Receita +  +  +  200Custo 2600Vender 1820ID2355Incorporado no FimbulwinterMenu Defense"
+  },
+  {
+    "id": "Wit's End",
+    "nomeEn": "Wit's End",
+    "nomePt": "Fim da inteligência",
+    "precoTotal": 2800,
+    "statusPt": [],
+    "passivaPt": "Wit's End ✎Estatísticas +45 de resistência mágica +50% de velocidade de ataque +20% de tenacidadePassivoÚnico - No Wit's End: Seus ataques básicos causam 40 de dano mágico adicional ao acertar.LimitaçõesLimitado a 1 Wit's End.Receita +  +  +  600Custo 2800Venda 1960ID2266Menu Físico"
+  },
+  {
+    "id": "Yordle Trap",
+    "nomeEn": "Yordle Trap",
+    "nomePt": "Armadilha Yordle",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Armadilha Yordle ✎Estatísticas+15 aceleração de habilidade+20 armadura+20 resistência mágica+200 saúdePassivoÚnico – Apanhador: Ao desacelerar ou imobilizar um campeão inimigo, você fica fortalecido por (8/4) segundos, ganhando 20 de velocidade de movimento bônus. Enquanto estiver fortalecido, você e os campeões aliados próximos ganham (30% / 20%) de velocidade de ataque. Se um campeão inimigo morrer enquanto estiver fortalecido, você ganha 20 de ouro bônus.LimitaçõesLimitado a 1 Yordle Trap.Receita +  +  +  400Custo 2400Venda 1680ID2374Menu Suporte de Defesa"
+  },
+  {
+    "id": "Youmuu's Ghostblade",
+    "nomeEn": "Youmuu's Ghostblade",
+    "nomePt": "Lâmina Fantasma de Youmuu",
+    "precoTotal": 2900,
+    "statusPt": [],
+    "passivaPt": "Lâmina Fantasma de Youmuu ✎Estatísticas+55 de Dano de Ataque+15 de aceleração de habilidade+15 de penetração de armadura+4% de velocidade de movimentoPassivoÚnico – Momentum: Ganhe (30/20) velocidade de movimento fora de combate.LimitaçõesLimitado a 1 item de Momentum.Receita +  +  700Custo 2900Venda 2030ID2255Menu Físico"
+  },
+  {
+    "id": "Yun Tal Wildarrows",
+    "nomeEn": "Yun Tal Wildarrows",
+    "nomePt": "Yun Tal Flechas Selvagens",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Yun Tal Wildarrows ✎Estatísticas+55 de Dano de Ataque+35% de velocidade de ataque+0% de chance de acerto críticoPassivoÚnico – A prática torna letal: ataques básicos no ataque concedem (0,4% / 0,2%) chance de acerto crítico permanentemente, acumulando até (63/125) vezes (limitado a 25% de chance de acerto crítico).Único – Flurry: lançar um ataque básico contra um campeão inimigo concede 35% de velocidade de ataque adicional por 6 segundos (tempo de recarga de 25 segundos, reduzido em 1 segundo ao acertar e 2 segundos se o ataque acertar criticamente).LimitaçõesLimitado a 1 Yun Tal Wildarrows.Receita +  +  700Custo 3000Venda 2100ID2238Menu Físico"
+  },
+  {
+    "id": "Zeke's Convergence",
+    "nomeEn": "Zeke's Convergence",
+    "nomePt": "Convergência de Zeke",
+    "precoTotal": 2400,
+    "statusPt": [],
+    "passivaPt": "Convergência de Zeke ✎Estatísticas+10 aceleração de habilidade+25 armadura+25 resistência mágica+300 saúdePassivoÚnico – Convergência: +10 aceleração finalÚnico – Tempestade Fogo Gelado: Lançar sua habilidade final criará uma aura ao seu redor que dura 5s. se um inimigo estiver dentro de seu alcance de 350 unidades, a aura invocará uma tempestade que causará dano aos inimigos próximos, causando 150 de dano mágico a cada 0,5 segundos durante 5 segundos e diminuindo sua velocidade em 30% (30 (no lançamento) segundo de recarga).LimitaçõesLimitado a 1 Convergência de Zeke.Receita +  +  +  400Custo 2.400Venda 1680ID2372Menu Suporte de Defesa"
+  },
+  {
+    "id": "Zhonya's Hourglass",
+    "nomeEn": "Zhonya's Hourglass",
+    "nomePt": "Ampulheta de Zhonya",
+    "precoTotal": 3300,
+    "statusPt": [],
+    "passivaPt": "Ampulheta de Zhonya ✎Estatísticas+110 Poder de Habilidade+40 armaduraAtivoÚnico – Estase: Entre em estase por 2,5 segundos (90 segundos de recarga).Estase: O alvo se torna invulnerável e inalvejável enquanto perde o controle de seus movimentos, ataques, habilidades, itens e feitiços.LimitaçõesLimitado a 1 item ativo.Receita +  +  500Custo 3300Venda 2310ID2386Menu Defesa Mágica"
+  },
+  {
+    "id": "Sweeping Lens",
+    "nomeEn": "Sweeping Lens",
+    "nomePt": "Lente arrebatadora",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Lente Varredora ✎AtivaExamina os arredores por 10 segundos, concedendo visão obscurecida de unidades inimigas que não estão visíveis (75 segundos de recarga; 600 de alcance).São reveladas proteções furtivas e armadilhas. Sentinelas furtivas também são desativadas, permanecendo por 2 segundos após não serem mais reveladas.LimitaçõesMudar para outro berloque transferirá o tempo de espera restante.RecipeCost 0Sell 0ID"
+  },
+  {
+    "id": "Warding Totem",
+    "nomeEn": "Warding Totem",
+    "nomePt": "Totem de Proteção",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Totem de Vigilância ✎AtivoColoque uma proteção invisível que conceda visão de seus arredores por 90 segundos (1 segundo de recarga; 120 segundos de tempo de recarga; 2 cargas; 500 de alcance).O lançamento rápido prioriza a colocação de proteções no mato que você está dentro do alcance ou caminhando em direção.PassivoÚnico: após decorrido 11:00, o tempo de recarga é reduzido em 10 segundos.LimitaçõesMudar para outro berloque transferirá o restante tempo de recarga. Um jogador pode ter apenas 2 Stealth Wards implantadas ao mesmo tempo.RecipeCost 0Sell 0ID"
+  },
+  {
+    "id": "Armorcrusher Boots",
+    "nomeEn": "Armorcrusher Boots",
+    "nomePt": "Botas Esmagadoras de Armadura",
+    "precoTotal": 2200,
+    "statusPt": [],
+    "passivaPt": "Botas Armorcrusher ✎Estatísticas+20 Poder de Habilidade+6% de penetração de armadura+10 de penetração de armadura+45 de velocidade de movimentoPassivoÚnico – Cloudwalker: Ganhe 20 de velocidade de movimento bônus fora de combate.LimitaçõesLimitado a 1 item de botas.Receita +  1000Custo 2200Venda 1540ID2418Botas de menu"
+  },
+  {
+    "id": "Armored Advance",
+    "nomeEn": "Armored Advance",
+    "nomePt": "Avanço Blindado",
+    "precoTotal": 2200,
+    "statusPt": [],
+    "passivaPt": "Avanço Blindado ✎Estatísticas+35 armadura+150 vida+45 velocidade de movimentoPassivoÚnico – Bloqueio: Reduz o dano de ataques de campeões em 10%Único – Resistência Noxiana: Receber dano físico de campeões concede a você um escudo que absorve 20 – 140 (com base no nível) (+ 5% da vida máxima) de dano físico por 5 segundos (12 segundos de recarga).LimitaçõesLimitado a 1 item de Botas.Receita + 1000Custo 2200Venda 1540ID2414Botas de menu"
+  },
+  {
+    "id": "Berserker's Greaves",
+    "nomeEn": "Berserker's Greaves",
+    "nomePt": "Grevas do Berserker",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Grevas do Berserker ✎Estatísticas+35% de velocidade de ataque+45 de velocidade de movimentoPassivoÚnico – Lâmina Abençoada: Ataques básicos curam 10 ao acertar.LimitaçõesLimitado a 1 item de botas.Receita +  +  400Custo 1200Venda 840ID2403Incorporado em Grevas de GunmetalMenu Boots"
+  },
+  {
+    "id": "Boots of Dynamism",
+    "nomeEn": "Boots of Dynamism",
+    "nomePt": "Botas do Dinamismo",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Botas do Dinamismo ✎Estatísticas+15 de Dano de Ataque+10 de penetração de armadura+45 de velocidade de movimentoLimitaçõesLimitado a 1 item de botas.Receita +  800Custo 1200Venda 840ID2410Incorporado em Botas ArmorcrusherMenu Botas"
+  },
+  {
+    "id": "Boots of Mana",
+    "nomeEn": "Boots of Mana",
+    "nomePt": "Botas de Mana",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Botas de Mana ✎Estatísticas+25 de Poder de Habilidade+8 de penetração mágica+75% de regeneração de mana base+45 de velocidade de movimentoPassivoÚnico – Big Bully: Seus ataques e habilidades causam 18 de dano verdadeiro bônus contra tropas.Único – Equilíbrio: Ganhe +50% de regeneração de vida base se você não usar mana.LimitaçõesLimitado a 1 item de Botas.Receita +  +  300Custo 1200Venda 840ID2409Incorporado nas botas do menu Spellslinger's Shoes"
+  },
+  {
+    "id": "Boots of Speed",
+    "nomeEn": "Boots of Speed",
+    "nomePt": "Botas de velocidade",
+    "precoTotal": 400,
+    "statusPt": [],
+    "passivaPt": "Botas de Velocidade ✎Estatísticas + 25 de velocidade de movimentoLimitaçõesLimitado a 1 item de botas.ReceitaCusto 400Vender 280ID2601Incorporado em Grevas de Berserker Botas de Dinamismo Botas de Mana Grevas Glutões Botas Iônicas de Lucidez Passos de Mercúrio Capas de Aço BanhadasBotas de Menu"
+  },
+  {
+    "id": "Chainlaced Crushers",
+    "nomeEn": "Chainlaced Crushers",
+    "nomePt": "Trituradores de corrente",
+    "precoTotal": 2200,
+    "statusPt": [],
+    "passivaPt": "Esmagadores Chainlaced ✎Estatísticas+35 de resistência mágica+150 de vida+45 de velocidade de movimento+30% de tenacidadePassivoÚnico – Persistência Noxiana: Receber dano mágico de campeões concede a você um escudo que absorve 20 – 140 (com base no nível) (+ 5% de vida máxima) de dano mágico por 5 segundos (12 segundos de recarga).LimitaçõesLimitado a 1 item de Botas.Receita + 1000Custo 2200Venda 1540ID2413Botas de menu"
+  },
+  {
+    "id": "Crimson Lucidity",
+    "nomeEn": "Crimson Lucidity",
+    "nomePt": "Lucidez Carmesim",
+    "precoTotal": 2000,
+    "statusPt": [],
+    "passivaPt": "Lucidez Carmesim ✎Estatísticas+25 aceleração de habilidade+75% de regeneração de mana base+45 velocidade de movimentoPassivoÚnico – Convocado: Reduz o tempo de recarga de feitiços em 20%.Único – Aceleração Noxiana: Curar, proteger ou buffar um aliado, causar dano a habilidades contra campeões e usar feitiços de invocador concede a você (10% / 8%) velocidade de movimento bônus por 4 segundos. Isso pode ser acionado a partir da mesma instância de lançamento apenas uma vez a cada 4 segundos.LimitaçõesLimitado a 1 item de botas.Receita +  1000Custo 2000Venda 1400ID2415Botas de menu"
+  },
+  {
+    "id": "Gluttonous Greaves",
+    "nomeEn": "Gluttonous Greaves",
+    "nomePt": "Grevas Glutonas",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Grevas Gluttonous ✎Estatísticas +45 de velocidade de movimentoPassivoÚnico – Equilíbrio de poder: +12 de Dano de Ataque ou +20 de Poder de Habilidade.Único – Conversão: +5% de omnivamp. Botas TreadsMenu"
+  },
+  {
+    "id": "Gunmetal Greaves",
+    "nomeEn": "Gunmetal Greaves",
+    "nomePt": "Grevas de metal",
+    "precoTotal": 2200,
+    "statusPt": [],
+    "passivaPt": "Grevas de Gunmetal ✎Estatísticas+5% de roubo de vida+50% de velocidade de ataque+45 de velocidade de movimentoPassivoÚnico – Marcha Noxiana: Ataques básicos contra campeões inimigos concedem uma velocidade de movimento adicional decrescente (10% / 8%) ao longo de 2 segundos.Único – Lâmina Abençoada: Ataques básicos curam 12 ao acertar.LimitaçõesLimitado a 1 item de Botas.Receita +  1000Custo 2200Venda 1540ID2412Botas de menu"
+  },
+  {
+    "id": "Immortal Treads",
+    "nomeEn": "Immortal Treads",
+    "nomePt": "Passos Imortais",
+    "precoTotal": 2000,
+    "statusPt": [],
+    "passivaPt": "Passos Imortais ✎Estatísticas+45 de velocidade de movimentoPassivoÚnico – Equilíbrio de poder: +12 de Dano de Ataque ou +20 de Poder de Habilidade.Único – Conversão: +5% de omnivamp. Enquanto estiver abaixo de 50% da sua vida máxima, você ganha 12% de aumento na cura e na proteção.LimitaçõesLimitado a 1 item de Botas.Receita +  1000Custo 2000Venda 1400ID2416Menu Botas"
+  },
+  {
+    "id": "Ionian Boots of Lucidity",
+    "nomeEn": "Ionian Boots of Lucidity",
+    "nomePt": "Botas Jônicas da Lucidez",
+    "precoTotal": 1000,
+    "statusPt": [],
+    "passivaPt": "Botas Iônicas da Lucidez ✎Estatísticas+15 de aceleração de habilidade+50% de regeneração de mana base+45 de velocidade de movimentoPassivoÚnico – Convocado: Reduz o tempo de recarga do feitiço em 15%.LimitaçõesLimitado a 1 item de Botas.Receita +  +  300Custo 1000Venda 700ID2407Incorpora-se em Botas de Menu de Lucidez Carmesim"
+  },
+  {
+    "id": "Mercury's Treads",
+    "nomeEn": "Mercury's Treads",
+    "nomePt": "Passos de Mercúrio",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Passos de Mercúrio ✎Estatísticas+25 de resistência mágica+150 de vida+45 de velocidade de movimento+30% de tenacidadeLimitaçõesLimitado a 1 item de botas.Receita +  +  300Custo 1200Venda 840ID2405Incorporado em Trituradores de correnteMenu Botas"
+  },
+  {
+    "id": "Plated Steelcaps",
+    "nomeEn": "Plated Steelcaps",
+    "nomePt": "Steelcaps chapeados",
+    "precoTotal": 1200,
+    "statusPt": [],
+    "passivaPt": "Chapeado Steelcaps ✎Estatísticas+20 armadura+150 vida+50% de regeneração de vida base+45 velocidade de movimentoPassivoÚnico – Bloqueio: Reduz o dano de ataques de campeões em 10%LimitaçõesLimitado a 1 item de Botas.Receita +  +  300Custo 1200Venda 840ID2406Incorpora-se em Botas Blindadas do Menu Avançado"
+  },
+  {
+    "id": "Spellslinger's Shoes",
+    "nomeEn": "Spellslinger's Shoes",
+    "nomePt": "Sapatos do Spellslinger",
+    "precoTotal": 2200,
+    "statusPt": [],
+    "passivaPt": "Sapatos do Spellslinger ✎Estatísticas+35 Poder de Habilidade+8% de penetração mágica+18 de penetração mágica+100% de regeneração de mana base+45 de velocidade de movimentoPassivoÚnico – Big Bully: seus ataques e habilidades causam 18 de dano verdadeiro adicional contra tropas.Único – Equilíbrio: Ganhe +50% de regeneração de vida base se você não usar  mana.LimitaçõesLimitado a 1 item de Botas.Receita + 1000Custo 2200Venda 1540ID2417Botas de menu"
+  },
+  {
+    "id": "Actualizer",
+    "nomeEn": "Actualizer",
+    "nomePt": "Atualizador",
+    "precoTotal": 100,
+    "statusPt": [],
+    "passivaPt": "Atualizador ✎Estatísticas+80 Poder de Habilidade+10 aceleração de habilidade+400 manaAtivoÚnico – Reino do Imperador Celestial: Por 8 segundos, seus feitiços custam 100% mais mana; você ganha 15% (+0,3% por 100 de mana bônus) de aumento de dano de habilidade, cura e escudo; e o tempo de espera de suas habilidades básicas progride 30% mais rápido (tempo de espera de 60 segundos).LimitaçõesLimitado a 1 item ativo.Receita +  +  1000Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Atma's Reckoning",
+    "nomeEn": "Atma's Reckoning",
+    "nomePt": "O cálculo do Atma",
+    "precoTotal": 2600,
+    "statusPt": [],
+    "passivaPt": "Cálculo do Atma ✎Estatísticas+25% de chance de acerto crítico+500 de saúdePassivoÚnico – Mãos Grandes: Ganhe  0% – 30% (com base no bônus de vida) de chance de acerto crítico.LimitaçõesLimitado a 1 Cálculo do Atma.Receita +  +  +  600Custo 2600Venda 1820ID0Menu Físico"
+  },
+  {
+    "id": "Awakened Soulstealer",
+    "nomeEn": "Awakened Soulstealer",
+    "nomePt": "Ladrão de Almas Desperto",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Ladrão de Almas Desperto ✎Estatísticas+80 Poder de Habilidade+20 Aceleração de Habilidade+150 VidaPassivoÚnico – Alma Errante: Conseguir derrubar um Campeão dentro de 3 segundos após danificá-lo reduzirá os tempos de recarga restantes de suas habilidades em 25%. Você também ganha 10% de sua velocidade de movimento base e 50% de sua aceleração de habilidade até que eles reapareçam. Esta aceleração de habilidade pode ser acumulada.LimitaçõesLimitado a 1 Ladrão de Almas Desperto.Receita +  +  +  1000Custo 3000Venda 2100ID2178Menu Mágico"
+  },
+  {
+    "id": "Axiom Arc",
+    "nomeEn": "Axiom Arc",
+    "nomePt": "Arco Axioma",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Arco Axiom ✎Estatísticas+55 de Dano de Ataque+20 de aceleração de habilidade+18 de penetração de armaduraPassivoÚnico – Fluxo: marcar uma derrubada de campeão dentro de 3 segundos após danificá-lo reembolsa 15% (+ 2% por 10 Pens de Armadura) do tempo de recarga total da sua habilidade final.LimitaçõesLimitado a 1 Arco Axiom.Receita +  +  1000Custo 3200Venda 2240ID0Menu Físico"
+  },
+  {
+    "id": "Dawncore",
+    "nomeEn": "Dawncore",
+    "nomePt": "Dawncore",
+    "precoTotal": 2700,
+    "statusPt": [],
+    "passivaPt": "Dawncore ✎Estatísticas+60 Poder de Habilidade+15 aceleração de habilidade+400 manaPassivoÚnico – Primeira Luz: Ganhe 0,7% de poder de cura e escudo e 1 Poder de Habilidade por 100 de mana máximo.LimitaçõesLimitado a 1 Dawncore.Receita +  +  300Custo 2700Venda 1890ID0Menu Suporte Mágico"
+  },
+  {
+    "id": "Edge of Durand",
+    "nomeEn": "Edge of Durand",
+    "nomePt": "Borda de Durand",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Edge of Durand ✎Estatísticas+25 de Dano de Ataque+25% de velocidade de ataque+25% de chance de acerto críticoPassivoÚnico – Quebra de Barreira: Seus ataques e habilidades de dano causam 15 (+ 40% de AD) de dano físico adicional contra campeões inimigos protegidos; este dano é afetado por modificadores de acerto crítico. Você também ganha um escudo igual a 50% do dano causado com duração de 3 segundos.LimitaçõesLimitado a 1 Edge de Durand.Receita +  1700Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Endless Hunger",
+    "nomeEn": "Endless Hunger",
+    "nomePt": "Fome sem fim",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Fome sem fim ✎Estatísticas+65 de Dano de Ataque+8% de omnivamp+20% de tenacidadePassivoÚnico – Fome: ganha 5 (+20% de bônus de AD) de aceleração de habilidade.Único – Banquete: marcar um nocaute contra um campeão inimigo dentro de 3 segundos após danificá-lo concede a você 15% de omnivamp por 8 segundos.LimitaçõesLimitado a 1 Fome Sem Fim.Receita +  +  500Custo 3200Venda 2240ID0Menu Físico"
+  },
+  {
+    "id": "Gambler's Blade",
+    "nomeEn": "Gambler's Blade",
+    "nomePt": "Lâmina do Jogador",
+    "precoTotal": 1700,
+    "statusPt": [],
+    "passivaPt": "Lâmina do Jogador ✎Estatísticas+10 aceleração de habilidade+20 velocidade de movimentoPassivoÚnico – Dinheiro no Banco: Ataques e habilidades que atingem um inimigo gerarão 2 a 50 acúmulos (com base no nível). Este efeito só pode ser ativado uma vez a cada 6 segundos. Ao matar um campeão inimigo, você consome todas as acúmulos para gerar uma quantidade igual de ouro. Você perde 80% dos acúmulos ao morrer.LimitaçõesLimitado a 1 Lâmina do Jogador.ReceitaCusto 1700Venda 1190ID0Menu Físico Mágico"
+  },
+  {
+    "id": "Hellfire Hatchet",
+    "nomeEn": "Hellfire Hatchet",
+    "nomePt": "Machadinha do Fogo do Inferno",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Hellfire Hatchet ✎Estatísticas+55 de Dano de Ataque+15 de aceleração de habilidadePassivoÚnico – Singe: +15% de penetração de armadura. Único – Char: Suas habilidades e ataques de dano curam você igual a 1,5% da vida atual do alvo e infligem uma acúmulo de Queimadura a eles, causando dano físico igual a 1% (+ 0,4% por 100 de Dano de Ataque bônus) (+ 6% por 100 de penetração de armadura) da vida máxima do alvo acima 2s.LimitaçõesLimitado a 1 Machadinha Fogo do Inferno.Receita +  +  800Custo 3.000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Hubris",
+    "nomeEn": "Hubris",
+    "nomePt": "Arrogância",
+    "precoTotal": 3888,
+    "statusPt": [],
+    "passivaPt": "Arrogância ✎Estatísticas+65 de Dano de Ataque+15 de aceleração de habilidade+18 de penetração de armaduraPassivoÚnico – Eminência: marcar uma derrubada de campeão dentro de 3 segundos após danificá-lo gerará uma acúmulo permanente e concederá a você 10 (+ 2 por acúmulo) de Dano de Ataque adicional por 70 segundos.LimitaçõesLimitado a 1 arrogância.Receita +  +  +  688Custo 3888Vender 2721.6ID0Menu Físico"
+  },
+  {
+    "id": "Mogul's Mail",
+    "nomeEn": "Mogul's Mail",
+    "nomePt": "Correio do Mogul",
+    "precoTotal": 2500,
+    "statusPt": [],
+    "passivaPt": "Mogul's Mail ✎Estatísticas + 40 armadura + 400 vida + 100% de regeneração de vida basePassivoÚnico - Depósito: Armazene 3 - 8 (com base na vida perdida por acerto) de ouro ao receber dano de campeões ou torres inimigos (1 segundo de recarga). 120% do ouro total ganho com a retirada.LimitaçõesLimitado a 1 Correio do Mogul.Receita +  +  600Custo 2500Venda 1750ID0Menu Físico"
+  },
+  {
+    "id": "Perplexity",
+    "nomeEn": "Perplexity",
+    "nomePt": "Perplexidade",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Perplexidade ✎Estatísticas +85 de poder de habilidadePassivoÚnico - Aceleração: +5% de velocidade de movimento.Único - Matador de Gigantes: Você causa 0% - 30% (com base no bônus de vida do alvo) de dano aumentado contra campeões.LimitaçõesLimitado a 1 Perplexidade.Receita +  +  1250Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Profane Hydra",
+    "nomeEn": "Profane Hydra",
+    "nomePt": "Hidra Profana",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Hidra Profana ✎Estatísticas+55 de Dano de Ataque+10 de aceleração de habilidade+18 de penetração de armaduraPassivoÚnico – Anel Espectral: Ataques básicos causam 40% de dano físico de AD como dano espalhado a inimigos próximos.Único – Cutilada Herege: Causa um adicional de 120% de dano físico de AD como dano espalhado a inimigos próximos (8 segundos de recarga).Ataques fortalecidos ignoram esse tempo de recarga passivo.LimitaçõesLimitado a 1 Hidra Profana.Receita +  + 800Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Psychic Projector",
+    "nomeEn": "Psychic Projector",
+    "nomePt": "Projetor Psíquico",
+    "precoTotal": 3200,
+    "statusPt": [],
+    "passivaPt": "Projetor Psíquico ✎Estatísticas+70 de Poder de Habilidade+15 de aceleração de habilidade+300 de saúdePassivoÚnico – Conversão: Ganhe Poder de Habilidade igual a 3,5% de bônus de vida, até 400.Único – Projeção: quando você tiver pelo menos 950 de bônus de vida, ganhe armadura bônus igual a 20% de AP e  resistência mágica bônus igual a 10% de AP, acumulando até 80 AR e 40 MR.LimitaçõesLimitado a 1 Projetor Psíquico.Receita +  +  800Custo 3200Venda 2240ID2177Menu Defesa Mágica"
+  },
+  {
+    "id": "Rite of Ruin",
+    "nomeEn": "Rite of Ruin",
+    "nomePt": "Rito da Ruína",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Rito da Ruína ✎Estatísticas+60 Poder de Habilidade+20 aceleração de habilidade+25% de chance de acerto críticoPassivoÚnico – Ira e Ruína: lançar uma habilidade concede 2,5% de chance de acerto crítico por 6 segundos, acumulando até 8 vezes para um máximo de 20%.Único – Salvar os Destroços: lançar uma habilidade tem de 0% a 100% (com base na chance de acerto crítico) de conceder a você ou seu aliado um escudo por 3 segundos que absorve 30 (+ 50% AP) de dano.LimitaçõesLimitado a 1 Rito de Ruína.Receita +  +  +  700Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Soul Weep",
+    "nomeEn": "Soul Weep",
+    "nomePt": "Choro da Alma",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Soul Weep ✎Estatísticas+40 de Dano de Ataque+25% de velocidade de ataque+25% de chance de acerto críticoPassivoÚnico – Tiro Destruidor de Almas: seus ataques básicos contra campeões inimigos têm 25% de chance de converter 45% – 75% (com base na taxa crítica) de dano em dano verdadeiro.Único – Dignidade: Enquanto estiver fora de combate, seu primeiro ataque básico contra um campeão inimigo ganha 100% de velocidade de ataque bônus.LimitaçõesLimitado a 1 Soul Weep.Receita +  +  500Custo 3000Venda 2100ID2904Menu Físico"
+  },
+  {
+    "id": "Spectral Cutlass",
+    "nomeEn": "Spectral Cutlass",
+    "nomePt": "Cutelo Espectral",
+    "precoTotal": 3000,
+    "statusPt": [],
+    "passivaPt": "Cutelo Espectral ✎Estatísticas+55 de Dano de Ataque+20 de penetração de armaduraAtivoÚnico – Âncora de Alma: Marque sua localização atual e corra para frente. Após 4 segundos, você pisca automaticamente para o local marcado após um atraso de 0,5 segundos. Soul Anchor pode ser relançado dentro de sua duração para piscar manualmente para o local marcado após o mesmo atraso (45 segundos de tempo de recarga).LimitaçõesLimitado a 1 item ativo.Receita +  +  +  1000Custo 3000Venda 2100ID0Menu Físico"
+  },
+  {
+    "id": "Adaptive Helm",
+    "nomeEn": "Adaptive Helm",
+    "nomePt": "Elmo Adaptativo",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V2.2."
+  },
+  {
+    "id": "Amaranth's Twinguard (Ruin)",
+    "nomeEn": "Amaranth's Twinguard (Ruin)",
+    "nomePt": "Guarda Gêmea de Amaranth (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Ancient Coin",
+    "nomeEn": "Ancient Coin",
+    "nomePt": "Moeda Antiga",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Athene's Unholy Grail",
+    "nomeEn": "Athene's Unholy Grail",
+    "nomePt": "O Graal Profano de Atena",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.4."
+  },
+  {
+    "id": "Bandle Fantasy",
+    "nomeEn": "Bandle Fantasy",
+    "nomePt": "Fantasia de Bandópolis",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Blade of the Ruined King (Ruin)",
+    "nomeEn": "Blade of the Ruined King (Ruin)",
+    "nomePt": "Lâmina do Rei Destruído (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Boots of Furor",
+    "nomeEn": "Boots of Furor",
+    "nomePt": "Botas do Furor",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V4.3."
+  },
+  {
+    "id": "Cloak of Agility",
+    "nomeEn": "Cloak of Agility",
+    "nomePt": "Manto da Agilidade",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Crown of the Shattered Queen",
+    "nomeEn": "Crown of the Shattered Queen",
+    "nomePt": "Coroa da Rainha Despedaçada",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Crystalline Reflector",
+    "nomeEn": "Crystalline Reflector",
+    "nomePt": "Refletor Cristalino",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Dawnshroud (Light)",
+    "nomeEn": "Dawnshroud (Light)",
+    "nomePt": "Mortalha do Amanhecer (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Dream Maker",
+    "nomeEn": "Dream Maker",
+    "nomePt": "Criador de Sonhos",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Frozen Mallet",
+    "nomeEn": "Frozen Mallet",
+    "nomePt": "Marreta Congelada",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V2.4."
+  },
+  {
+    "id": "Glorious Enchant",
+    "nomeEn": "Glorious Enchant",
+    "nomePt": "Encantamento Glorioso",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Harmonic Echo (Light)",
+    "nomeEn": "Harmonic Echo (Light)",
+    "nomePt": "Eco Harmônico (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Harrowing Crescent",
+    "nomeEn": "Harrowing Crescent",
+    "nomePt": "Crescente Angustiante",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V4.3."
+  },
+  {
+    "id": "Hextech Black Cleaver",
+    "nomeEn": "Hextech Black Cleaver",
+    "nomePt": "Cutelo Negro Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.0."
+  },
+  {
+    "id": "Hextech Gunblade",
+    "nomeEn": "Hextech Gunblade",
+    "nomePt": "Pistola Laminar Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.4."
+  },
+  {
+    "id": "Hextech Megadrive",
+    "nomeEn": "Hextech Megadrive",
+    "nomePt": "Megadrive Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.4."
+  },
+  {
+    "id": "Hextech Revolver",
+    "nomeEn": "Hextech Revolver",
+    "nomePt": "Revólver Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.4."
+  },
+  {
+    "id": "Hextech Soulstealer",
+    "nomeEn": "Hextech Soulstealer",
+    "nomePt": "Ladrão de Almas Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.0."
+  },
+  {
+    "id": "Hextech Stormrazor",
+    "nomeEn": "Hextech Stormrazor",
+    "nomePt": "Navalha Tempestuosa Hextec",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.0."
+  },
+  {
+    "id": "Hextech Zeke's Convergence",
+    "nomeEn": "Hextech Zeke's Convergence",
+    "nomePt": "Convergência do Hextec Zeke",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.0."
+  },
+  {
+    "id": "Horizon Focus (Light)",
+    "nomeEn": "Horizon Focus (Light)",
+    "nomePt": "Foco Horizonte (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Infinity Edge (Ruin)",
+    "nomeEn": "Infinity Edge (Ruin)",
+    "nomePt": "Gume do Infinito (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Infinity Orb (Light)",
+    "nomeEn": "Infinity Orb (Light)",
+    "nomePt": "Orbe do Infinito (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Ixtali Seedjar",
+    "nomeEn": "Ixtali Seedjar",
+    "nomePt": "Sementeira Ixtali",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Ixtali Seedjar✎Path SorcerySlot4DescriptionPassivo: Quando você ou um aliado atinge uma planta próxima, ela deixa cair uma semente que você coleta automaticamente, substituindo sua bugiganga por 60 segundos. Implantar a semente fará com que a planta cresça ao longo de 1 segundo e a destruirá automaticamente, após o qual você não poderá coletar o mesmo tipo de semente por 30 segundos."
+  },
+  {
+    "id": "Locket Enchant",
+    "nomeEn": "Locket Enchant",
+    "nomePt": "Encantamento de medalhão",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Magnetic Blaster",
+    "nomeEn": "Magnetic Blaster",
+    "nomePt": "Blaster Magnético",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Magnetron Enchant",
+    "nomeEn": "Magnetron Enchant",
+    "nomePt": "Encantamento Magnetron",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.3."
+  },
+  {
+    "id": "Meteor Enchant",
+    "nomeEn": "Meteor Enchant",
+    "nomePt": "Encantamento de Meteoro",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.3."
+  },
+  {
+    "id": "Nashor's Talon",
+    "nomeEn": "Nashor's Talon",
+    "nomePt": "Garra de Nashor",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Ninja Tabi",
+    "nomeEn": "Ninja Tabi",
+    "nomePt": "Tabi Ninja",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V2.2."
+  },
+  {
+    "id": "Prophet's Pendant",
+    "nomeEn": "Prophet's Pendant",
+    "nomePt": "Pingente do Profeta",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Protect Enchant",
+    "nomeEn": "Protect Enchant",
+    "nomePt": "Proteger Encantar",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V4.3."
+  },
+  {
+    "id": "Protector's Vow",
+    "nomeEn": "Protector's Vow",
+    "nomePt": "Voto do Protetor",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.1."
+  },
+  {
+    "id": "Protobelt Enchant",
+    "nomeEn": "Protobelt Enchant",
+    "nomePt": "Encantamento do Protocinto",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Quicksilver Enchant",
+    "nomeEn": "Quicksilver Enchant",
+    "nomePt": "Encantamento de Mercúrio",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Rabadon's Deathcap (Ruin)",
+    "nomeEn": "Rabadon's Deathcap (Ruin)",
+    "nomePt": "Capuz da Morte de Rabadon (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Ravenous Hydra",
+    "nomeEn": "Ravenous Hydra",
+    "nomePt": "Hidra Voraz",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.3."
+  },
+  {
+    "id": "Repulsor Enchant",
+    "nomeEn": "Repulsor Enchant",
+    "nomePt": "Encantamento Repulsor",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.3."
+  },
+  {
+    "id": "Revitalizing Enchant",
+    "nomeEn": "Revitalizing Enchant",
+    "nomePt": "Encantamento Revitalizante",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.0."
+  },
+  {
+    "id": "Riftmaker (Light)",
+    "nomeEn": "Riftmaker (Light)",
+    "nomePt": "Criador de Fenda (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Sapphire Crystal",
+    "nomeEn": "Sapphire Crystal",
+    "nomePt": "Cristal de Safira",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Searing Crown",
+    "nomeEn": "Searing Crown",
+    "nomePt": "Coroa Abrasadora",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch v7.3."
+  },
+  {
+    "id": "Shadows Enchant",
+    "nomeEn": "Shadows Enchant",
+    "nomePt": "Encantamento das Sombras",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.3."
+  },
+  {
+    "id": "Shimmering Spark",
+    "nomeEn": "Shimmering Spark",
+    "nomePt": "Faísca Cintilante",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Solari Chargeblade",
+    "nomeEn": "Solari Chargeblade",
+    "nomePt": "Lâmina de carga Solari",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V6.2."
+  },
+  {
+    "id": "Soul Transfer",
+    "nomeEn": "Soul Transfer",
+    "nomePt": "Transferência de Alma",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Spirit Visage",
+    "nomeEn": "Spirit Visage",
+    "nomePt": "Visão Espiritual",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Stasis Enchant",
+    "nomeEn": "Stasis Enchant",
+    "nomePt": "Encantamento de Estase",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Sterak's Gage (Ruin)",
+    "nomeEn": "Sterak's Gage (Ruin)",
+    "nomePt": "Gage de Sterak (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Stinger",
+    "nomeEn": "Stinger",
+    "nomePt": "Ferrão",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Stoneplate Enchant",
+    "nomeEn": "Stoneplate Enchant",
+    "nomePt": "Encantamento de Placa de Pedra",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Sunfire Cape",
+    "nomeEn": "Sunfire Cape",
+    "nomePt": "Capa de Fogo Solar",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V2.2."
+  },
+  {
+    "id": "Surging Scales",
+    "nomeEn": "Surging Scales",
+    "nomePt": "Escalas crescentes",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.3."
+  },
+  {
+    "id": "Talisman of Ascension",
+    "nomeEn": "Talisman of Ascension",
+    "nomePt": "Talismã da Ascensão",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Targon's Buckler",
+    "nomeEn": "Targon's Buckler",
+    "nomePt": "Broquel de Targon",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V4.3."
+  },
+  {
+    "id": "Umbral Glaive",
+    "nomeEn": "Umbral Glaive",
+    "nomePt": "Glaive Umbral",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V3.4."
+  },
+  {
+    "id": "Veil Enchant",
+    "nomeEn": "Veil Enchant",
+    "nomePt": "Encantamento do Véu",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.2."
+  },
+  {
+    "id": "Warmog's Armor (Ruin)",
+    "nomeEn": "Warmog's Armor (Ruin)",
+    "nomePt": "Armadura de Warmog (Ruína)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  },
+  {
+    "id": "Yordle Duskblade of Draktharr",
+    "nomeEn": "Yordle Duskblade of Draktharr",
+    "nomePt": "Yordle Lâmina Crepuscular de Draktharr",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Harmonic Echo",
+    "nomeEn": "Yordle Harmonic Echo",
+    "nomePt": "Eco Harmônico Yordle",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Infinity Orb",
+    "nomeEn": "Yordle Infinity Orb",
+    "nomePt": "Orbe do Infinito Yordle",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Liandry's Torment",
+    "nomeEn": "Yordle Liandry's Torment",
+    "nomePt": "Tormento de Yordle Liandry",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Redemption",
+    "nomeEn": "Yordle Redemption",
+    "nomePt": "Redenção Yordle",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Runaan's Hurricane",
+    "nomeEn": "Yordle Runaan's Hurricane",
+    "nomePt": "Furacão de Yordle Runaan",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Serylda's Grudge",
+    "nomeEn": "Yordle Serylda's Grudge",
+    "nomePt": "O rancor de Yordle Serylda",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Yordle Sunfire Aegis",
+    "nomeEn": "Yordle Sunfire Aegis",
+    "nomePt": "Égide do Fogo Solar Yordle",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V7.0."
+  },
+  {
+    "id": "Youmuu's Ghostblade (Light)",
+    "nomeEn": "Youmuu's Ghostblade (Light)",
+    "nomePt": "Lâmina Fantasma de Youmuu (Luz)",
+    "precoTotal": 0,
+    "statusPt": [],
+    "passivaPt": "Este artigo ou seção pode conter informações obsoletas, mas existe aqui para fins históricos. Este item foi removido no patch V5.2."
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "Heal": {
+    "id": "Heal",
+    "nomeEn": "Heal",
+    "nomePt": "Curar",
+    "descPt": "Cura✎ Cure 110 – 400 (com base no nível) para você e o campeão aliado próximo mais ferido, e ambos ganham 30% de velocidade de movimento bônus por 1 segundo. Campeões afetados pela Cura em 35 segundos receberão 50% da quantidade de cura."
+  },
+  "Ghost": {
+    "id": "Ghost",
+    "nomeEn": "Ghost",
+    "nomePt": "Fantasma",
+    "descPt": "Fantasma✎Ganhe uma explosão de velocidade de movimento que decai para 25% de velocidade de movimento bônus por 8 segundos. Marcar uma queda de campeão estenderá a duração em 6 segundos e atualizará os efeitos, até a duração original.Cooldown90 segundosAlcanceSelfBreaks stealthNoMaps"
+  },
+  "Barrier": {
+    "id": "Barrier",
+    "nomeEn": "Barrier",
+    "nomePt": "Barreira",
+    "descPt": "Barreira✎ Proteja seu campeão de 120 a 560 (com base no nível) por 2,5 segundos.Recarga100 segundosAlcanceSelfBreaks furtividadeNoMaps"
+  },
+  "Exhaust": {
+    "id": "Exhaust",
+    "nomeEn": "Exhaust",
+    "nomePt": "Escape",
+    "descPt": "Exaustão✎Exausta o campeão inimigo alvo por 2,5 segundos, reduzindo o dano causado em 40% e desacelerando-o em 35%, decaindo ao longo da duração.Recarga100 segundosAlcance 600Quebra furtividadeSimMapas"
+  },
+  "Ignite": {
+    "id": "Ignite",
+    "nomeEn": "Ignite",
+    "nomePt": "Inflamar",
+    "descPt": "Incendiar✎Incendiar o campeão inimigo alvo por 5 segundos, revelando-o, infligindo 60% de Feridas Dolorosas e causando 72 – 380 (com base no nível) de dano verdadeiro ao longo da duração. O primeiro tique de dano ocorre brevemente após o lançamento, então os tiques subsequentes ocorrem a cada 1.056 segundos."
+  },
+  "Cleanse": {
+    "id": "Cleanse",
+    "nomeEn": "Cleanse",
+    "nomePt": "Limpar",
+    "descPt": "Limpeza✎Remove todas as desabilitações (excluindo Visão de Perto e Supressão) e debuffs de feitiço (excluindo Marca) que afetam seu campeão, e concede imunidade de controle de multidão por 0,25 segundos.Recarga110 segundosAlcanceSelfBreaks stealthNoMaps"
+  },
+  "Flash": {
+    "id": "Flash",
+    "nomeEn": "Flash",
+    "nomePt": "Clarão",
+    "descPt": "Flash✎ Pisque seu campeão uma curta distância para frente ou em direção à direção alvo.Flash é desativado enquanto você não consegue lançar habilidades.Recarga150 segundosAlcance400Quebra furtividadeNoMaps"
+  },
+  "Smite": {
+    "id": "Smite",
+    "nomeEn": "Smite",
+    "nomePt": "Ferir",
+    "descPt": "Golpear✎Cause 600 de dano verdadeiro ao monstro ou tropa grande ou épico alvo e cure 70 + (10% da vida máxima). Transforma-se em Chilling Smite após 3 usos.Passivo - Jungle Expertise:Ganhe 20% de bônus de experiência e ouro de monstros; o bônus de ouro é desativado após as 11h. Ganhe 60% de redução de experiência e ouro de tropas até o final das 06:00. Contra monstros, seus ataques causam 15% de dano físico adicional e suas habilidades causam 30% de dano físico adicional. Ao matar um monstro grande ou épico, consuma todas as acúmulos para ganhar 1 por acúmulo. A geração aumenta para 12 acúmulos a cada 5 segundos se o ouro total do seu time for menor que o do inimigo em pelo menos 10%, e seu ouro total for menor que o ouro total médio dos seus aliados em pelo menos 5%.Recarga10 segundosTempo de recarga90 segundosCargas2Alcance500Quebra furtividadeSimMapas"
+  },
+  "Teleport": {
+    "id": "Teleport",
+    "nomeEn": "Teleport",
+    "nomePt": "Teleporte",
+    "descPt": "Ativo: Após canalizar por 3 segundos, remova qualquer buff de homestart ou homeguard e pisque para o campeão ou sentinela alvo. Seu destino será visivelmente marcado.Passivo - [0–6:00 decorrido]: Você também pode mirar em torres aliadas.Recarga150 segundosInterrompe a furtividadeSimMapas"
+  }
+}

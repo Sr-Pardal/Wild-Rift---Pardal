@@ -1,0 +1,896 @@
+[
+  {
+    "id": "Aatrox",
+    "nomeEn": "Aatrox",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ahri",
+    "nomeEn": "Ahri",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Akali",
+    "nomeEn": "Akali",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Akshan",
+    "nomeEn": "Akshan",
+    "tituloPt": "",
+    "classesRiot": [
+      "Assassin"
+    ]
+  },
+  {
+    "id": "Alistar",
+    "nomeEn": "Alistar",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ambessa",
+    "nomeEn": "Ambessa",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Amumu",
+    "nomeEn": "Amumu",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Annie",
+    "nomeEn": "Annie",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ashe",
+    "nomeEn": "Ashe",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Aurelion Sol",
+    "nomeEn": "Aurelion Sol",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Aurora",
+    "nomeEn": "Aurora",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Bard",
+    "nomeEn": "Bard",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Blitzcrank",
+    "nomeEn": "Blitzcrank",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Brand",
+    "nomeEn": "Brand",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Braum",
+    "nomeEn": "Braum",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Caitlyn",
+    "nomeEn": "Caitlyn",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Camille",
+    "nomeEn": "Camille",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Cho'Gath",
+    "nomeEn": "Cho'Gath",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Corki",
+    "nomeEn": "Corki",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Darius",
+    "nomeEn": "Darius",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Diana",
+    "nomeEn": "Diana",
+    "tituloPt": "",
+    "classesRiot": [
+      "Assassin"
+    ]
+  },
+  {
+    "id": "Dr. Mundo",
+    "nomeEn": "Dr. Mundo",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Draven",
+    "nomeEn": "Draven",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ekko",
+    "nomeEn": "Ekko",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Evelynn",
+    "nomeEn": "Evelynn",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ezreal",
+    "nomeEn": "Ezreal",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Fiddlesticks",
+    "nomeEn": "Fiddlesticks",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Fiora",
+    "nomeEn": "Fiora",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Fizz",
+    "nomeEn": "Fizz",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Galio",
+    "nomeEn": "Galio",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Garen",
+    "nomeEn": "Garen",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Gnar",
+    "nomeEn": "Gnar",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Gragas",
+    "nomeEn": "Gragas",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Graves",
+    "nomeEn": "Graves",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Gwen",
+    "nomeEn": "Gwen",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Hecarim",
+    "nomeEn": "Hecarim",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Heimerdinger",
+    "nomeEn": "Heimerdinger",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Hwei",
+    "nomeEn": "Hwei",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Irelia",
+    "nomeEn": "Irelia",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Janna",
+    "nomeEn": "Janna",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Jarvan IV",
+    "nomeEn": "Jarvan IV",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Jax",
+    "nomeEn": "Jax",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Jayce",
+    "nomeEn": "Jayce",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Jhin",
+    "nomeEn": "Jhin",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Jinx",
+    "nomeEn": "Jinx",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "K'Sante",
+    "nomeEn": "K'Sante",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kai'Sa",
+    "nomeEn": "Kai'Sa",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kalista",
+    "nomeEn": "Kalista",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Karma",
+    "nomeEn": "Karma",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Kassadin",
+    "nomeEn": "Kassadin",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Katarina",
+    "nomeEn": "Katarina",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kayle",
+    "nomeEn": "Kayle",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kayn",
+    "nomeEn": "Kayn",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kennen",
+    "nomeEn": "Kennen",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kha'Zix",
+    "nomeEn": "Kha'Zix",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kindred",
+    "nomeEn": "Kindred",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Kog'Maw",
+    "nomeEn": "Kog'Maw",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lee Sin",
+    "nomeEn": "Lee Sin",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Leona",
+    "nomeEn": "Leona",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lillia",
+    "nomeEn": "Lillia",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lissandra",
+    "nomeEn": "Lissandra",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lucian",
+    "nomeEn": "Lucian",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lulu",
+    "nomeEn": "Lulu",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Lux",
+    "nomeEn": "Lux",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Malphite",
+    "nomeEn": "Malphite",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Maokai",
+    "nomeEn": "Maokai",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Master Yi",
+    "nomeEn": "Master Yi",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Mel",
+    "nomeEn": "Mel",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Milio",
+    "nomeEn": "Milio",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Miss Fortune",
+    "nomeEn": "Miss Fortune",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Mordekaiser",
+    "nomeEn": "Mordekaiser",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Morgana",
+    "nomeEn": "Morgana",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Nami",
+    "nomeEn": "Nami",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Nasus",
+    "nomeEn": "Nasus",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Nautilus",
+    "nomeEn": "Nautilus",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Nidalee",
+    "nomeEn": "Nidalee",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Nilah",
+    "nomeEn": "Nilah",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Nocturne",
+    "nomeEn": "Nocturne",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Norra",
+    "nomeEn": "Norra",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Nunu",
+    "nomeEn": "Nunu",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Olaf",
+    "nomeEn": "Olaf",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Orianna",
+    "nomeEn": "Orianna",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ornn",
+    "nomeEn": "Ornn",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Pantheon",
+    "nomeEn": "Pantheon",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Poppy",
+    "nomeEn": "Poppy",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Pyke",
+    "nomeEn": "Pyke",
+    "tituloPt": "",
+    "classesRiot": [
+      "Assassin"
+    ]
+  },
+  {
+    "id": "Rakan",
+    "nomeEn": "Rakan",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Rammus",
+    "nomeEn": "Rammus",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Rek'Sai",
+    "nomeEn": "Rek'Sai",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Rell",
+    "nomeEn": "Rell",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Renekton",
+    "nomeEn": "Renekton",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Rengar",
+    "nomeEn": "Rengar",
+    "tituloPt": "",
+    "classesRiot": [
+      "Assassin"
+    ]
+  },
+  {
+    "id": "Riven",
+    "nomeEn": "Riven",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Rumble",
+    "nomeEn": "Rumble",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ryze",
+    "nomeEn": "Ryze",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Samira",
+    "nomeEn": "Samira",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Senna",
+    "nomeEn": "Senna",
+    "tituloPt": "",
+    "classesRiot": [
+      "Marksman"
+    ]
+  },
+  {
+    "id": "Seraphine",
+    "nomeEn": "Seraphine",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  },
+  {
+    "id": "Sett",
+    "nomeEn": "Sett",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Shen",
+    "nomeEn": "Shen",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Shyvana",
+    "nomeEn": "Shyvana",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Singed",
+    "nomeEn": "Singed",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Sion",
+    "nomeEn": "Sion",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Sivir",
+    "nomeEn": "Sivir",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Skarner",
+    "nomeEn": "Skarner",
+    "tituloPt": "",
+    "classesRiot": [
+      "Tank"
+    ]
+  },
+  {
+    "id": "Smolder",
+    "nomeEn": "Smolder",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Sona",
+    "nomeEn": "Sona",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Soraka",
+    "nomeEn": "Soraka",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Swain",
+    "nomeEn": "Swain",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Sylas",
+    "nomeEn": "Sylas",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Syndra",
+    "nomeEn": "Syndra",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Taliyah",
+    "nomeEn": "Taliyah",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Talon",
+    "nomeEn": "Talon",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Teemo",
+    "nomeEn": "Teemo",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Thresh",
+    "nomeEn": "Thresh",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Tristana",
+    "nomeEn": "Tristana",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Tryndamere",
+    "nomeEn": "Tryndamere",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Twisted Fate",
+    "nomeEn": "Twisted Fate",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Twitch",
+    "nomeEn": "Twitch",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Urgot",
+    "nomeEn": "Urgot",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Varus",
+    "nomeEn": "Varus",
+    "tituloPt": "",
+    "classesRiot": [
+      "Marksman"
+    ]
+  },
+  {
+    "id": "Vayne",
+    "nomeEn": "Vayne",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Veigar",
+    "nomeEn": "Veigar",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Vel'Koz",
+    "nomeEn": "Vel'Koz",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Vex",
+    "nomeEn": "Vex",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Vi",
+    "nomeEn": "Vi",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Viego",
+    "nomeEn": "Viego",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Viktor",
+    "nomeEn": "Viktor",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Vladimir",
+    "nomeEn": "Vladimir",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Volibear",
+    "nomeEn": "Volibear",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Warwick",
+    "nomeEn": "Warwick",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Wukong",
+    "nomeEn": "Wukong",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Xayah",
+    "nomeEn": "Xayah",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Xin Zhao",
+    "nomeEn": "Xin Zhao",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Yasuo",
+    "nomeEn": "Yasuo",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Yone",
+    "nomeEn": "Yone",
+    "tituloPt": "",
+    "classesRiot": [
+      "Assassin"
+    ]
+  },
+  {
+    "id": "Yunara",
+    "nomeEn": "Yunara",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Yuumi",
+    "nomeEn": "Yuumi",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Zed",
+    "nomeEn": "Zed",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Zeri",
+    "nomeEn": "Zeri",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Ziggs",
+    "nomeEn": "Ziggs",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Zilean",
+    "nomeEn": "Zilean",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Zoe",
+    "nomeEn": "Zoe",
+    "tituloPt": "",
+    "classesRiot": []
+  },
+  {
+    "id": "Zyra",
+    "nomeEn": "Zyra",
+    "tituloPt": "",
+    "classesRiot": [
+      "Support"
+    ]
+  }
+]
